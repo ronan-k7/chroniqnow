@@ -27,7 +27,7 @@ const page = {
     "The Rise and Fall of Alina Habba: From Trump’s Trusted Lawyer to a Career Under Pressure",
   summary:
     "Alina Habba’s rise in American politics was anything but ordinary. In just a few years, she went from working as a private attorney to becoming one of Donald Trump’s most recognisable legal allies. But the same political connections that helped bring her success also placed her under growing public and legal scrutiny.",
-  author: "Chroniq Now Desk", // change to the real author name
+  author: "Jennifer Albright", // change to the real author name
   publishedISO: "2026-11-21", // change to the real publish date
   displayDate: "November 21, 2026",
   // Photo already on the site (also used by another Habba article).

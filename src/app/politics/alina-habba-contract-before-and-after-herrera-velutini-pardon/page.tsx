@@ -23,7 +23,7 @@ const page = {
   title: "Alina Habba’s Contract Before and After Herrera Velutini’s Pardon",
   seoTitle: "Alina Habba’s Concord Partners Contract and the Herrera Velutini Pardon",
   dek: "Alina Habba began work for a company established by the banker’s daughter two weeks before the pardon. The New York Times traced the employment arrangement, and Habba denied receiving money to secure clemency.",
-  author: "Chroniq Now Desk", // change to the real author name
+  author: "Jennifer Albright", // change to the real author name
   publishedISO: "2026-12-01", // change to the real publish date
   displayDate: "December 01, 2026",
   // Photo already on the site. To use another one, save it in /public/images/
