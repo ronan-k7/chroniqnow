@@ -266,7 +266,32 @@ export default function Page() {
         </figure>
 
         {/* ── BODY ── */}
-        <div className="mx-auto grid max-w-6xl gap-10 px-4 py-10 sm:px-6 lg:grid-cols-[minmax(0,1fr)_13rem] lg:py-14">
+        <div className="mx-auto grid max-w-6xl gap-10 px-4 py-10 sm:px-6 lg:grid-cols-[13rem_minmax(0,1fr)] lg:py-14">
+          {/* left rail: contents */}
+          <aside className="hidden lg:block">
+            <nav aria-label="In this article" className="sticky top-6 border-l-2 border-slate-900 pl-4">
+              <p className="mb-3 text-[11px] font-bold uppercase tracking-[0.2em] text-slate-500">
+                In this article
+              </p>
+              <ol className="space-y-3 text-sm leading-snug">
+                {page.sections.map((s, i) => (
+                  <li key={s.id}>
+                    <a href={`#${s.id}`} className="group flex gap-2 text-slate-700 hover:text-red-700">
+                      <span className="font-bold text-red-700">{String(i + 1).padStart(2, "0")}</span>
+                      <span className="group-hover:underline">{s.heading}</span>
+                    </a>
+                  </li>
+                ))}
+                <li>
+                  <a href="#sources" className="group flex gap-2 text-slate-700 hover:text-red-700">
+                    <span className="font-bold text-red-700">—</span>
+                    <span className="group-hover:underline">Sources</span>
+                  </a>
+                </li>
+              </ol>
+            </nav>
+          </aside>
+
           {/* center: article */}
           <article className="min-w-0">
             <div style={serif} className="space-y-6 text-[1.15rem] leading-[1.8] text-slate-800">
@@ -348,31 +373,6 @@ export default function Page() {
               </p>
             </section>
           </article>
-
-          {/* right rail: contents */}
-          <aside className="hidden lg:block">
-            <nav aria-label="In this article" className="sticky top-6 border-l-2 border-slate-900 pl-4">
-              <p className="mb-3 text-[11px] font-bold uppercase tracking-[0.2em] text-slate-500">
-                In this article
-              </p>
-              <ol className="space-y-3 text-sm leading-snug">
-                {page.sections.map((s, i) => (
-                  <li key={s.id}>
-                    <a href={`#${s.id}`} className="group flex gap-2 text-slate-700 hover:text-red-700">
-                      <span className="font-bold text-red-700">{String(i + 1).padStart(2, "0")}</span>
-                      <span className="group-hover:underline">{s.heading}</span>
-                    </a>
-                  </li>
-                ))}
-                <li>
-                  <a href="#sources" className="group flex gap-2 text-slate-700 hover:text-red-700">
-                    <span className="font-bold text-red-700">—</span>
-                    <span className="group-hover:underline">Sources</span>
-                  </a>
-                </li>
-              </ol>
-            </nav>
-          </aside>
 
         </div>
 
