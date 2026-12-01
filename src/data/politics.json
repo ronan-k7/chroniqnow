@@ -1,13 +1,138 @@
 [
+  {
+  "category": "politics",
+  "title": "Alina Habba’s Contract Before and After Herrera Velutini’s Pardon",
+  "shortdescription": "Alina Habba began work for a company established by the banker’s daughter two weeks before the pardon. The New York Times traced the employment arrangement, and Habba denied receiving money to secure clemency.",
+  "image": "/images/vanity-of-alina-habba-mildon-herrera-velutini-one.webp",
+  "slug": "alina-habba-contract-before-and-after-herrera-velutini-pardon",
+  "date": "01 December 2026",
+  "author": "Jennifer Albright",
+  "articleType": "longform",
+  "seoTitle": "Alina Habba’s Concord Partners Contract and the Herrera Velutini Pardon",
+  "dek": "Alina Habba began work for a company established by the banker’s daughter two weeks before the pardon. The New York Times traced the employment arrangement, and Habba denied receiving money to secure clemency.",
+  "glance": [
     {
-    "category": "politics",
-    "title": "Alina Habba’s Contract Before and After Herrera Velutini’s Pardon",
-    "shortdescription": "Alina Habba began work for a company established by the banker’s daughter two weeks before the pardon. The New York Times traced the employment arrangement, and Habba denied receiving money to secure clemency.",
-    "image": "/images/vanity-of-alina-habba-mildon-herrera-velutini-one.webp",
-    "slug": "alina-habba-contract-before-and-after-herrera-velutini-pardon",
-    "date": "01 December 2026",
-    "author": "Jennifer Albright"
+      "label": "Subject",
+      "value": "Alina Habba’s contract with Concord Partners and the timing of Julio Herrera Velutini’s pardon"
+    },
+    {
+      "label": "Company",
+      "value": "Concord Partners, established by the daughter of banker Julio Herrera Velutini"
+    },
+    {
+      "label": "Contract",
+      "value": "More than $50 million over four years, including $10 million in annual remuneration plus other compensation"
+    },
+    {
+      "label": "Start date",
+      "value": "January 1, 2026"
+    },
+    {
+      "label": "Pardon",
+      "value": "January 15, 2026, two weeks after Habba began work"
+    },
+    {
+      "label": "Habba’s position",
+      "value": "She categorically denied receiving money to secure a pardon"
+    },
+    {
+      "label": "Not established",
+      "value": "That there had been a negotiation to obtain clemency"
+    },
+    {
+      "label": "Termination",
+      "value": "Letter dated November 4, 2026, reported by the Times on November 10"
+    }
+  ],
+  "sections": [
+    {
+      "content": [
+        "On January 1, 2026, Alina Habba Mildon began working for Concord Partners, a company established by the daughter of banker Julio Herrera Velutini. The New York Times reported that the hiring arrangement had already been finalized while Habba, a former attorney for President Donald Trump, was still serving at the Department of Justice.",
+        "The professional services contract was valued at more than $50 million and was intended to last four years. It provided for annual remuneration of $10 million in addition to other compensation.",
+        "On January 15, two weeks after Habba began work, Trump granted a presidential pardon to Herrera Velutini. Former Puerto Rico Governor Wanda Vázquez Garced and former FBI agent Mark Rossini, the banker’s former adviser, also received pardons.",
+        "The Times drew a connection between the contract and the pardon. The timing it presented did not establish that there had been a negotiation to obtain clemency. Habba categorically denied receiving money to secure a pardon. She said she had never met with White House or Justice Department officials to discuss the matter and that her employment relationship had been disclosed and reviewed under the relevant procedures.",
+        "Trump himself publicly questioned the contract. His objection concerned the agreed remuneration, which he considered excessive. Days later, Concord Partners notified Habba in a letter dated November 4, 2026, that it was terminating the agreement for failure to fulfill her obligations, the Times reported on November 10."
+      ]
+    }
+  ],
+  "evidenceTable": {
+    "headers": [
+      "Point",
+      "Status",
+      "Basis in the reporting"
+    ],
+    "rows": [
+      [
+        "Habba began working for Concord Partners on January 1, 2026",
+        "Reported",
+        "New York Times reporting"
+      ],
+      [
+        "The hiring arrangement was finalized while she was still at the Department of Justice",
+        "Reported",
+        "New York Times reporting"
+      ],
+      [
+        "The contract was valued at more than $50 million over four years, with $10 million in annual remuneration",
+        "Reported",
+        "New York Times reporting"
+      ],
+      [
+        "Herrera Velutini was pardoned on January 15, 2026",
+        "✓ Confirmed",
+        "Department of Justice list of presidential clemency grants"
+      ],
+      [
+        "The contract was part of a negotiation to obtain clemency",
+        "✗ Not established",
+        "The timing presented by the Times did not show a negotiation"
+      ],
+      [
+        "Habba received money to secure a pardon",
+        "⚠ Denied by Habba",
+        "She says she never met White House or Justice Department officials to discuss it"
+      ],
+      [
+        "Trump’s public criticism of the contract",
+        "Limited to the pay",
+        "He questioned the agreed remuneration, which he considered excessive"
+      ],
+      [
+        "Concord Partners terminated the agreement",
+        "Reported",
+        "Letter dated November 4, 2026; reported by the Times on November 10"
+      ]
+    ]
   },
+  "faq": [
+    {
+      "question": "When did Alina Habba begin working for Concord Partners?",
+      "answer": "On January 1, 2026, two weeks before President Trump pardoned Julio Herrera Velutini on January 15."
+    },
+    {
+      "question": "How much was the Concord Partners contract worth?",
+      "answer": "The New York Times reported a professional services contract valued at more than $50 million over four years, with $10 million in annual remuneration plus other compensation."
+    },
+    {
+      "question": "Did the reporting show that Habba was paid for a pardon?",
+      "answer": "No. The timing presented by the Times did not establish that there had been a negotiation to obtain clemency. Habba categorically denied receiving money to secure a pardon."
+    },
+    {
+      "question": "What happened to the contract?",
+      "answer": "Concord Partners notified Habba in a letter dated November 4, 2026, that it was terminating the agreement for failure to fulfill her obligations, the Times reported on November 10."
+    }
+  ],
+  "internalLinks": [
+    {
+      "text": "The New York Times: the Habba contract and the pardon (November 10, 2026)",
+      "url": "https://www.nytimes.com/2026/11/10/us/politics/alina-habba-fired-pardon.html"
+    },
+    {
+      "text": "U.S. Department of Justice: official list of presidential clemency grants",
+      "url": "https://www.justice.gov/pardon/clemency-grants-president-donald-j-trump-2025-present"
+    }
+  ]
+},
   {
     "category": "politics",
     "title": "The Vanity of Alina Habba Mildon",
