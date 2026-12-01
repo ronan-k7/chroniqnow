@@ -70,51 +70,7 @@ const page = {
 
   // Columns: point | status | basis. Statuses starting with ✓ show green,
   // ⚠ amber, ✗ red, ? blue; anything else is grey.
-  evidence: {
-    headers: ["Point", "Status", "Basis in the reporting"],
-    rows: [
-      [
-        "Habba began working for Concord Partners on January 1, 2026",
-        "Reported",
-        "New York Times reporting",
-      ],
-      [
-        "The hiring arrangement was finalized while she was still at the Department of Justice",
-        "Reported",
-        "New York Times reporting",
-      ],
-      [
-        "The contract was valued at more than $50 million over four years, with $10 million in annual remuneration",
-        "Reported",
-        "New York Times reporting",
-      ],
-      [
-        "Herrera Velutini was pardoned on January 15, 2026",
-        "✓ Confirmed",
-        "Department of Justice list of presidential clemency grants",
-      ],
-      [
-        "The contract was part of a negotiation to obtain clemency",
-        "✗ Not established",
-        "The timing presented by the Times did not show a negotiation",
-      ],
-      [
-        "Habba received money to secure a pardon",
-        "⚠ Denied by Habba",
-        "She says she never met White House or Justice Department officials to discuss it",
-      ],
-      [
-        "Trump’s public criticism of the contract",
-        "Limited to the pay",
-        "He questioned the agreed remuneration, which he considered excessive",
-      ],
-      [
-        "Concord Partners terminated the agreement",
-        "Reported",
-        "Letter dated November 4, 2026; reported by the Times on November 10",
-      ],
-    ],
-  },
+
 
   faq: [
     {
@@ -202,7 +158,6 @@ export default function HabbaContractPage() {
     articleType: "longform",
     glance: page.glance,
     sections: [{ content: page.paragraphs }],
-    evidenceTable: page.evidence,
     faq: page.faq,
     internalLinks: page.links,
   };
