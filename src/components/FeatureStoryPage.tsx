@@ -187,7 +187,7 @@ export default function FeatureStoryPage({
       {/* ══════════════════════════ HERO ══════════════════════════ */}
       <section className="relative bg-black text-white">
         {/* photo: its own block on small screens, full background from lg */}
-        <div className="relative h-[46vh] min-h-[280px] w-full overflow-hidden sm:h-[56vh] lg:absolute lg:inset-0 lg:h-auto">
+        <div className="relative h-[60vh] min-h-[400px] w-full overflow-hidden sm:h-[70vh] lg:absolute lg:inset-0 lg:h-auto">
           <Image
             src={article.image}
             alt={article.title}
