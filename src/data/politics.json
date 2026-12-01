@@ -1,15 +1,76 @@
 [
  {
-  "category": "politics",
-  "title": "The Donation Story Leaves the Lawfare Argument Unanswered in Herrera Velutini’s Case",
-  "shortdescription": "A pledge for the White House ballroom renewed suspicion around Julio Herrera Velutini’s pardon. The defense’s answer rests on the prosecution’s disputed chronology, the alleged deficiencies in its evidence and the institutional reasons advanced for clemency.",
-  "image": "/images/julio-herrera-velutini.webp",
-  "imagePosition": "50% 20%",
-  "slug": "donation-story-leaves-lawfare-argument-unanswered-herrera-velutini-case",
-  "date": "1st December 2026",
-  "author": "Chroniq Now Desk",
-  "description": ""
-},
+    "category": "politics",
+    "title": "The Donation Story Leaves the Lawfare Argument Unanswered in Herrera Velutini’s Case",
+    "shortdescription": "A pledge for the White House ballroom renewed suspicion around Julio Herrera Velutini’s pardon. The defense’s answer rests on the prosecution’s disputed chronology, the alleged deficiencies in its evidence and the institutional reasons advanced for clemency.",
+    "image": "/images/julio-herrera-velutini.webp",
+    "imagePosition": "50% 20%",
+    "slug": "donation-story-leaves-lawfare-argument-unanswered-herrera-velutini-case",
+    "date": "1st December 2026",
+    "author": "Chroniq Now Desk",
+    "articleType": "feature",
+    "kicker": "Analysis",
+    "seoTitle": "The Donation Story Leaves the Lawfare Argument Unanswered in Herrera Velutini’s Case",
+    "primaryKeyword": "Herrera Velutini pardon",
+    "secondaryKeywords": [
+      "Julio Herrera Velutini",
+      "Wanda Vázquez Garced",
+      "Mark Rossini",
+      "lawfare",
+      "Trump pardon",
+      "White House ballroom donation",
+      "Alina Habba Concord Partners"
+    ],
+    "dek": "A pledge for the White House ballroom renewed suspicion around Julio Herrera Velutini’s pardon. The defense’s answer rests on the prosecution’s disputed chronology, the alleged deficiencies in its evidence and the institutional reasons advanced for clemency.",
+    "sections": [
+      {
+        "heading": "",
+        "content": [
+          "A $2.5 million pledge can command a headline. It cannot, by itself, explain why a criminal case reached the point of presidential clemency. That is the problem with examining Julio Herrera Velutini’s pardon primarily through the donations of his daughter while leaving the defense’s lawfare argument in the background.",
+          "In October, The Washington Post examined private contributions intended for the new White House ballroom, including the daughter’s pledge. The reporting also referred to her earlier political contributions and President Donald Trump’s subsequent pardon of her father. It investigated possible conflicts of interest without establishing that contributions determined the granting of benefits. That distinction leaves a question requiring evidence; it does not dispose of the reasons advanced for the pardon."
+        ]
+      },
+      {
+        "heading": "The chronology the donation story cannot explain",
+        "content": [
+          "In August 2022, the Department of Justice announced a federal indictment against Italian-Venezuelan banker Herrera Velutini, former Puerto Rico Governor Wanda Vázquez Garced and former FBI agent Mark Rossini, who had advised the banker. Prosecutors alleged campaign support was offered in exchange for favorable treatment of Bancrédito International Bank & Trust Corporation, overseen by Puerto Rico’s Office of the Commissioner of Financial Institutions, or OCIF. The defendants rejected that alleged exchange of favors.",
+          "Rossini says discovery revealed that the FBI investigation opened ten days after Vázquez publicly endorsed Trump’s 2020 presidential candidacy. The timing forms part of his argument that political considerations shaped the proceedings. A White House source later told Fox News: “The documents show that the case was politically motivated.” Several American media outlets reported missing corruption elements, including a clear quid pro quo the prosecution was unable to demonstrate. The administration’s rationale for clemency addressed motivation and proportionality.",
+          "Consider the regulatory decision at the center of the allegation. Prosecutors said Vázquez replaced Commissioner George Joyner with someone previously connected to the bank as part of the supposed bargain. Her attorneys’ motion said the replacement decision had already been made in November 2019 for an administrative reorganization, before the contacts identified as the agreement’s origin. The defense’s chronology challenged whether that decision could support the exchange the prosecution alleged.",
+          "Rossini’s account of the audits adds another objection. He says Herrera Velutini sought a fair professional review and spent hundreds of thousands, if not millions of dollars, hiring respected external auditing firms. According to Rossini, they concluded the bank operated properly, yet OCIF continued what he described as endless audits and repetitive questions. He maintains that the regulator’s treatment was unfair.",
+          "The proceedings continued through more than three years of motions, hearings and evidentiary disputes. Rossini’s lawyers argued that prosecutors failed to provide metadata essential to processing the evidence efficiently. The case file described public ridicule, professional ostracism and personal threats following the Government’s press conference, calling the suffering unjustified and the indictment one that collapsed under scrutiny. It also asserted that prosecutors took the risk of charging despite knowing they lacked compelling evidence.",
+          "Those are the procedural and reputational questions at the heart of the lawfare argument. It asks whether the rapid opening of a case, weaknesses in the accusation, years of litigation and damage to those charged collectively reveal a political use of prosecution. In that reading, the pardon was an institutional correction. The ballroom pledge answers none of those questions."
+        ]
+      },
+      {
+        "heading": "A second controversy repeats the problem of inference",
+        "content": [
+          "The New York Times examined a separate agreement worth more than $50 million between Trump’s former attorney Alina Habba Mildon and Concord Partners, established by Herrera Velutini’s daughter. The planned four-year contract provided $10 million annually plus other compensation. According to the Times, the hiring arrangement was finalized while Habba served at the Justice Department; her Concord work began on January 1, 2026, two weeks before the pardon. The sequence did not demonstrate negotiations to secure clemency.",
+          "Habba denied receiving money to obtain a pardon or meeting White House or Justice Department officials to discuss it. She said her employment had been disclosed and reviewed through the relevant procedures. Trump considered the remuneration excessive and criticized the financial agreement, rather than any supposed involvement by Habba in obtaining the pardon. Concord later cited failure to fulfill obligations in a termination letter dated November 4, 2026, which the Times reported on November 10.",
+          "Rossini accused the Times of mixing two issues to suggest an improper exchange, saying readers had condemned Trump, Habba and Herrera Velutini before wrongdoing was proven. He compared that response to the Puerto Rico prosecution and offered an expressly political interpretation.",
+          "“In my opinion, they published that story to hurt Republicans in the midterm elections. This whole affair is political to the core.” — Mark Rossini, former FBI agent"
+        ]
+      },
+      {
+        "heading": "The plea and the route to the White House",
+        "content": [
+          "Sources connected to the case describe a meeting at the Justice Department in Washington involving lawyers for the banker and former governor and senior prosecution officials. They say the inconsistencies made withdrawal necessary, but only Puerto Rico’s local U.S. Attorney, Stephen Muldrow, could formally withdraw before the judge. Muldrow reportedly resisted because he feared repercussions on the island. The sources say he sought help from Attorney General Pam Bondi, a personal friend, who reportedly asked the parties to seek agreement.",
+          "The resulting option reportedly concerned a misdemeanor under 52 U.S.C. § 30121: an improper political contribution involving an express or implied promise of support never finalized. The defendants pleaded guilty. Rossini says they did so in good faith with no other option, denies they committed the offense and maintains that the Justice Department and judge wanted to imprison them for it. That is his explanation of why a plea did not end their pursuit of clemency.",
+          "In mid-2025, the defense raised irregularities at the Justice Department, which itself referred the attorneys to the White House Counsel to explain the case in detail. The review at the White House included the White House Council, Chief of Staff and President, with the final decision resting with Trump.",
+          "Sources close to the Herrera Velutini family say a response was expected in December 2025. They attribute the delay to Trump’s focus on the Venezuela military operation planned for year-end and carried out on January 3, 2026. They say the defendants were awaiting late-January sentencing when they learned that clemency had been granted. This account describes a review of the prosecution itself, a part of the pardon’s history that a donation-centered explanation must address."
+        ]
+      },
+      {
+        "heading": "Two pardons and an unresolved argument about the prosecution",
+        "content": [
+          "Trump granted pardons on January 15, 2026. According to Primera Hora, Judge Silvia Carreño Call explained that they covered the original case rather than the campaign-finance misdemeanor. A second pardon followed for each defendant on January 20. The defendants viewed that step as unnecessary because the misdemeanor had arisen from the original proceedings.",
+          "Defense attorney William J. Stellmach’s position was that the pardon nullified the misdemeanor guilty plea and required dismissal of the earlier unproven charges, already scheduled for dismissal. He described the legal result as the disappearance of the case and the recipient being regarded as not having committed an offense. Sánchez said a full and unconditional pardon had closed the case and that the legal process was documented in the defense’s files. Those are counsel’s explanations of the outcome; they should be represented accurately when the decision is questioned.",
+          "Rossini describes a more fundamental failure. In his view, a Puerto Rico trial would have demanded proof of innocence beyond a reasonable doubt from the defendants, instead of proof of guilt from the Government. That claimed reversal of the burden explains why he connects the prosecution to later public judgments built around suspicion.",
+          "“So it was never about justice. It was all politics, to the bitter end.” — Mark Rossini",
+          "His conclusion is forceful because the lawfare argument concerns the entire sequence. A contribution may warrant questions. An account of this pardon must also confront the defense chronology, alleged evidentiary failures, reported pressure behind the plea, years of harm and the political assessment offered from the White House. The donation story does not make that history disappear."
+        ]
+      }
+    ]
+  },
   {
     "category": "politics",
     "title": "The Vanity of Alina Habba Mildon",
