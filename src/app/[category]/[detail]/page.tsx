@@ -1,3 +1,5 @@
+import fs from "fs";
+import path from "path";
 import Image from "next/image";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
@@ -213,13 +215,23 @@ export async function generateStaticParams() {
 
   const articles = categories.flatMap((cat) => getArticlesByCategory(cat));
 
+  // If an article has its OWN hand-built page at
+  // src/app/<category>/<slug>/page.tsx, do NOT also generate it from this
+  // template. Both would write the same /<category>/<slug>/index.html on
+  // build, and the generic template could overwrite the custom design.
+  const hasCustomPage = (category: string, slug: string) =>
+    fs.existsSync(
+      path.join(process.cwd(), "src", "app", category, slug, "page.tsx")
+    );
+
   return articles
     .filter(
       (article) =>
         typeof article.category === "string" &&
         article.category.trim() !== "" &&
         typeof article.slug === "string" &&
-        article.slug.trim() !== ""
+        article.slug.trim() !== "" &&
+        !hasCustomPage(article.category, article.slug)
     )
     .map((article) => ({
       category: article.category,
