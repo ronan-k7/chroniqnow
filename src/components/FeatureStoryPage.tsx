@@ -7,21 +7,15 @@ import NytCoverageCard, { hasNytCoverage } from "@/components/NytCoverageCard";
 
 /* ─────────────────────────────────────────────────────────────────────────────
    FEATURE STORY PAGE
-   A fourth detail-page design (next to "standard", "longform" and "spotlight").
    Used when an article's JSON has  "articleType": "feature".
 
    The route file ( src/app/[category]/[detail]/page.tsx ) renders <Navbar />
    and <Footer /> around this component, so only the page body lives here.
 
-   Layout (magazine / profile style, built around one strong photo)
-   ├─ Reading-progress bar   : thin red bar fixed to the top of the screen
-   ├─ Cinematic hero         : full-bleed photo fading to black.
-   │                            lg+  → headline sits ON the photo
-   │                            < lg → headline sits directly UNDER the photo
-   ├─ Centered reading column: byline, "In Brief" box, serif body copy with
-   │                            drop cap, numbered chapters, pull quotes,
-   │                            dark timeline, editor's note
-   └─ Bottom band            : "More in <category>" cards + "Latest News" list
+   FIX in this version: the headline is no longer absolutely positioned at the
+   bottom of the photo. It sits in normal flow (with top padding that clears the
+   breadcrumb), so a long title makes the hero taller instead of overlapping the
+   breadcrumb and the navbar.
 ───────────────────────────────────────────────────────────────────────────── */
 
 /* ─────────────────────────────────────────────────────────────────────────────
@@ -192,8 +186,8 @@ export default function FeatureStoryPage({
 
       {/* ══════════════════════════ HERO ══════════════════════════ */}
       <section className="relative bg-black text-white">
-        {/* photo */}
-        <div className="relative h-[46vh] min-h-[280px] w-full overflow-hidden sm:h-[56vh] lg:h-[80vh] lg:max-h-[800px]">
+        {/* photo: its own block on small screens, full background from lg */}
+        <div className="relative h-[46vh] min-h-[280px] w-full overflow-hidden sm:h-[56vh] lg:absolute lg:inset-0 lg:h-auto">
           <Image
             src={article.image}
             alt={article.title}
@@ -204,39 +198,41 @@ export default function FeatureStoryPage({
             className="object-cover"
             style={imgPos(heroPosition)}
           />
-          {/* fades: top (for breadcrumb) + bottom (into the headline) */}
+          {/* fades: bottom (into the headline) + top (behind the breadcrumb) */}
           <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-black/10 lg:via-black/30" />
           <div className="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-black/70 to-transparent" />
-
-          {/* breadcrumb */}
-          <nav
-            aria-label="Breadcrumb"
-            className="absolute inset-x-0 top-0 px-4 pt-4 text-xs font-bold text-gray-300 sm:px-8 sm:pt-6 sm:text-sm md:px-20"
-          >
-            <ol className="flex flex-wrap items-center gap-x-1 gap-y-1">
-              <li>
-                <Link title="Home" href="/" className="text-red-500 hover:underline">
-                  HOME
-                </Link>
-              </li>
-              <li aria-hidden="true" className="mx-1">
-                »
-              </li>
-              <li>
-                <Link
-                  title={`${article.category} news`}
-                  href={`/${article.category}/`}
-                  className="text-red-500 hover:underline"
-                >
-                  {article.category.replace(/-/g, " ").toUpperCase()}
-                </Link>
-              </li>
-            </ol>
-          </nav>
         </div>
 
-        {/* headline: under the photo on small screens, over it from lg */}
-        <div className="relative -mt-24 px-4 pb-8 sm:-mt-28 sm:px-8 sm:pb-10 lg:absolute lg:inset-x-0 lg:bottom-0 lg:mt-0 lg:px-20 lg:pb-14">
+        {/* breadcrumb */}
+        <nav
+          aria-label="Breadcrumb"
+          className="absolute inset-x-0 top-0 z-10 px-4 pt-4 text-xs font-bold text-gray-300 sm:px-8 sm:pt-6 sm:text-sm md:px-20"
+        >
+          <ol className="flex flex-wrap items-center gap-x-1 gap-y-1">
+            <li>
+              <Link title="Home" href="/" className="text-red-500 hover:underline">
+                HOME
+              </Link>
+            </li>
+            <li aria-hidden="true" className="mx-1">
+              »
+            </li>
+            <li>
+              <Link
+                title={`${article.category} news`}
+                href={`/${article.category}/`}
+                className="text-red-500 hover:underline"
+              >
+                {article.category.replace(/-/g, " ").toUpperCase()}
+              </Link>
+            </li>
+          </ol>
+        </nav>
+
+        {/* headline: under the photo on small screens, over it from lg.
+            It sits in normal flow, so a long title grows the hero instead of
+            overlapping the breadcrumb. lg:pt-24 keeps it clear of the breadcrumb. */}
+        <div className="relative z-10 -mt-24 px-4 pb-8 sm:-mt-28 sm:px-8 sm:pb-10 lg:mt-0 lg:flex lg:min-h-[80vh] lg:items-end lg:px-20 lg:pb-14 lg:pt-24">
           <div className="max-w-4xl">
             <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
               <Link
@@ -248,7 +244,7 @@ export default function FeatureStoryPage({
               </Link>
             </div>
 
-            <h1 className="mt-4 font-serif text-[2rem] font-bold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-6xl">
+            <h1 className="mt-4 font-serif text-[2rem] font-bold leading-[1.1] tracking-tight text-white sm:text-4xl lg:text-5xl">
               {article.title}
             </h1>
 
@@ -261,7 +257,7 @@ export default function FeatureStoryPage({
         </div>
 
         {article.imageCaption && (
-          <p className="px-4 pb-4 text-xs text-gray-400 sm:px-8 md:px-20">
+          <p className="relative z-10 px-4 pb-4 text-xs text-gray-400 sm:px-8 md:px-20">
             {article.imageCaption}
           </p>
         )}
@@ -322,7 +318,7 @@ export default function FeatureStoryPage({
               <section key={si} className={section.heading ? "mt-12 sm:mt-14" : "mt-8"}>
                 {section.heading && (
                   <h2 className="mb-6 border-t border-gray-200 pt-6 font-serif text-2xl font-bold leading-snug text-gray-900 sm:text-3xl">
-                    <span className="mb-2 block font-sans text-xs font-bold tracking-[0.22em] text-red-600">
+                    <span className="mr-3 inline-block align-baseline font-sans text-xl font-bold text-red-600">
                       {String(number).padStart(2, "0")}
                     </span>
                     {section.heading}
