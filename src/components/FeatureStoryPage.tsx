@@ -194,7 +194,7 @@ export default function FeatureStoryPage({
             title={article.title}
             fill
             priority
-            sizes="100vw"
+            sizes="200vw"
             className="object-cover"
             style={imgPos(heroPosition)}
           />
