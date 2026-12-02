@@ -1,3 +1,4 @@
+import { articleTimestamp, newestFirst } from "@/lib/articleDates";
 import fs from "fs";
 import path from "path";
 import Image from "next/image";
@@ -30,7 +31,7 @@ import { notFound } from "next/navigation";
 
 function safeISOString(value: string | undefined | null): string {
   if (!value) return new Date().toISOString();
-  const d = new Date(value);
+  const d = new Date(articleTimestamp(value));
   return isNaN(d.getTime()) ? new Date().toISOString() : d.toISOString();
 }
 
@@ -42,12 +43,13 @@ function capitalize(text: string) {
 
 function formatDisplayDate(value: string | undefined | null): string {
   if (!value) return "";
-  const d = new Date(value);
+  const d = new Date(articleTimestamp(value));
   if (isNaN(d.getTime())) return "";
   return d.toLocaleDateString("en-US", {
     year: "numeric",
     month: "long",
     day: "numeric",
+    timeZone: "UTC",
   });
 }
 
@@ -256,13 +258,7 @@ export default async function DetailPage({ params }: DetailPageProps) {
 
   const moreArticles = categoryArticles
     .filter((item) => item.slug !== slug)
-    .sort((a, b) => {
-      const dateA = new Date(a.date).getTime();
-      const dateB = new Date(b.date).getTime();
-      const timeA = isNaN(dateA) ? 0 : dateA;
-      const timeB = isNaN(dateB) ? 0 : dateB;
-      return timeB - timeA;
-    })
+    .sort(newestFirst)
     .slice(0, 4);
 
   const articleUrl = `https://www.chroniqnow.com/${category}/${slug}/`;

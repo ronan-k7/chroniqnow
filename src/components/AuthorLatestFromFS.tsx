@@ -1,14 +1,18 @@
 // Server Component (Next.js 15 + Tailwind v4)
 // Reads every *.json in src/data (or data/ as fallback) and
-// shows the latest 2 posts for the given author.
-// Uses ONLY: title, image, date, shortdescription, author.
+// shows the latest 4 posts for the given author.
+// Uses article metadata and links to the original article.
 import Image from "next/image";
+import Link from "next/link";
+import { newestFirst } from "@/lib/articleDates";
 import { promises as fs } from "node:fs";
 import path from "node:path";
 import { cache } from "react";
 
 type Post = {
   title: string;
+  category: string;
+  slug: string;
   image?: string;
   date: string; // e.g., "16th july 2025"
   shortdescription?: string;
@@ -23,27 +27,6 @@ async function resolveDataDir() {
     if (st.isDirectory()) return a;
   } catch {}
   return b;
-}
-
-// tolerant date parser for strings like "16th july 2025"
-function parseLooseDate(input: string): number {
-  if (!input) return 0;
-  const s = String(input).trim().toLowerCase().replace(/,/g, "");
-  const m1 = s.match(/^(\d{1,2})(?:st|nd|rd|th)?\s+([a-z]+)\s+(\d{4})$/);
-  if (m1) {
-    const day = Number(m1[1]);
-    const monthName = m1[2];
-    const year = Number(m1[3]);
-    const months =
-      "january february march april may june july august september october november december".split(
-        " "
-      );
-    const idx = months.indexOf(monthName);
-    if (idx >= 0) return new Date(year, idx, day).getTime();
-  }
-  const cleaned = s.replace(/\b(\d{1,2})(st|nd|rd|th)\b/g, "$1");
-  const t = Date.parse(cleaned);
-  return Number.isNaN(t) ? 0 : t;
 }
 
 function normName(v: string) {
@@ -81,13 +64,15 @@ const readAllPosts = cache(async (): Promise<Post[]> => {
         const p = it as any;
         const post: Post = {
           title: String(p.title ?? ""),
+          category: String(p.category ?? ""),
+          slug: String(p.slug ?? ""),
           image: typeof p.image === "string" ? p.image : undefined,
           date: String(p.date ?? ""),
           shortdescription:
             typeof p.shortdescription === "string" ? p.shortdescription : undefined,
           author: String(p.author ?? ""),
         };
-        if (post.title && post.author && post.date) all.push(post);
+        if (post.title && post.author && post.date && post.category && post.slug) all.push(post);
       }
     } catch {
       // ignore file if invalid
@@ -105,8 +90,8 @@ export default async function AuthorLatestFromFS({
 
   const latest = posts
     .filter((p) => p.author && sameAuthor(p.author, authorName))
-    .sort((a, b) => parseLooseDate(b.date) - parseLooseDate(a.date))
-    .slice(0, 2);
+    .sort(newestFirst)
+    .slice(0, 4);
 
   const headingFirst = firstName(authorName);
 
@@ -125,7 +110,7 @@ export default async function AuthorLatestFromFS({
         <div className="mt-5 grid gap-4 sm:gap-6 md:grid-cols-2">
           {latest.map((p, i) => (
             <article
-              key={`${p.title}-${i}`}
+              key={`${p.category}-${p.slug}-${i}`}
               className="rounded-2xl border border-neutral-200 bg-white p-5 sm:p-6 transition hover:shadow-sm"
             >
               {/* Classic image block using next/image */}
@@ -147,7 +132,7 @@ export default async function AuthorLatestFromFS({
               </div>
 
               <h3 className="mt-4 text-lg sm:text-xl font-semibold leading-snug">
-                {p.title}
+                <Link href={`/${p.category}/${p.slug}/`} className="hover:underline">{p.title}</Link>
               </h3>
 
               {p.shortdescription ? (

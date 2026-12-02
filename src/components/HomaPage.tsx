@@ -5,53 +5,44 @@ import FiveCardsSection from "@/components/FiveCardsSection";
 import ThreeColSection from "@/components/ThreeColSection";
 import Footer from "@/components/Footer";
 
-import { getLatestArticles } from "@/lib/readAlljsonfiles";
-import type { ArticleWithCategory, Article } from "@/types/homepage";
-
-import businessJson from "@/data/business.json";
-import politicsJson from "@/data/politics.json";
-import worldJson from "@/data/world.json";
-import healthJson from "@/data/health.json";
-import sportsJson from "@/data/sports.json";
-import scienceJson from "@/data/science.json";
-import technologyJson from "@/data/technology.json";
-import puertoricoJson from "@/data/puerto-rico.json";
+import { getLatestArticles, getArticlesByCategory } from "@/lib/readAlljsonfiles";
+import type { ArticleWithCategory } from "@/types/homepage";
 
 export default function HomePage() {
-  const latestArticles = getLatestArticles() as ArticleWithCategory[];
+  const latestArticles = getLatestArticles(20) as ArticleWithCategory[];
 
   const businessSection: CategoryData = {
     category: "business",
-    articles: businessJson as Article[],
+    articles: getArticlesByCategory("business"),
   };
   const politicsSection: CategoryData = {
     category: "politics",
-    articles: politicsJson as Article[],
+    articles: getArticlesByCategory("politics"),
   };
   const worldSection: CategoryData = {
     category: "world",
-    articles: worldJson as unknown as Article[],
+    articles: getArticlesByCategory("world"),
   };
   const healthSection: CategoryData = {
     category: "health",
-    articles: healthJson as Article[],
+    articles: getArticlesByCategory("health"),
   };
   const sportsSection: CategoryData = {
     category: "sports",
-    articles: sportsJson as Article[],
+    articles: getArticlesByCategory("sports"),
   };
 const puertoricoSection: CategoryData = {
   category: "puerto-rico",
   label: "Puerto Rico",
-  articles: puertoricoJson as Article[],
+  articles: getArticlesByCategory("puerto-rico"),
 };
   const scienceSection: CategoryData = {
     category: "science",
-    articles: scienceJson as Article[],
+    articles: getArticlesByCategory("science"),
   };
   const technologySection: CategoryData = {
     category: "technology",
-    articles: technologyJson as Article[],
+    articles: getArticlesByCategory("technology"),
   };
 
   return (

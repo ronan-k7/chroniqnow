@@ -1,6 +1,7 @@
 import fs from "fs";
 import path from "path";
 import { Article } from "@/types/homepage";
+import { newestFirst } from "@/lib/articleDates";
 
 const dataDir = path.join(process.cwd(), "src", "data");
 
@@ -29,18 +30,8 @@ export function getAllArticles(): Article[] {
 export function getLatestArticles(limit = 5): Article[] {
   return getAllArticles()
     .filter((article) => article.slug !== "wanda-vazquez-julio-herrera-velutini-and-mark-rossini-from-federal-indictments-to-misdemeanor-plea-in-campaign-finance-case")
-    .sort((a, b) => parseDateDesc(a.date, b.date))
+    .sort(newestFirst)
     .slice(0, limit);
-}
-
-
-// helper function to strip ordinal suffix and sort by date descending
-function parseDateDesc(a: string, b: string): number {
-  const parse = (dateStr: string): number => {
-    const clean = dateStr.replace(/(\d+)(st|nd|rd|th)/, '$1'); // e.g., 10th → 10
-    return new Date(clean).getTime();
-  };
-  return parse(b) - parse(a);
 }
 
 
@@ -53,5 +44,5 @@ export function getArticleBySlug(slug: string): Article | undefined {
 //filter articles by category.
 
 export function getArticlesByCategory(category: string): Article[] {
-  return getAllArticles().filter((article) => article.category === category);
+  return getAllArticles().filter((article) => article.category === category).sort(newestFirst);
 }

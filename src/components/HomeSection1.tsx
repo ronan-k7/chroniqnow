@@ -1,3 +1,4 @@
+import { newestFirst } from "@/lib/articleDates";
 import Image from "next/image";
 import Link from "next/link";
 import { ArticleWithCategory } from "@/types/homepage";
@@ -15,9 +16,7 @@ export default function HomeSection1({
   const { category, articles } = categoryData;
 
   // sort by date descending
-  const sorted = [...articles].sort(
-    (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()
-  );
+  const sorted = [...articles].sort(newestFirst);
   const featured = sorted[0]!;
   const small1 = sorted[1]!;
   const small2 = sorted[2]!;
@@ -113,7 +112,7 @@ export default function HomeSection1({
           >
             <div className="relative space-y-6 pt-2 pb-4">
               <div className="absolute top-10 bottom-0 left-10 w-0.5 bg-red-500 z-0" />
-              {latestArticles.slice(0, 10).map((item, index) => (
+              {latestArticles.map((item, index) => (
                 <Link
                   title={item.title}
                   key={`${item.category}-${item.slug}-${index}`}

@@ -1,6 +1,99 @@
 [
   {
     "category": "world",
+    "title": "Marco Rubio Heads to NATO Talks as Ukraine Support Strains US–Europe Relations",
+    "shortdescription": "The December 2 meeting comes amid European concern over Washington’s approach to Moscow and uncertainty about US military posture.",
+    "image": "/images/marco-rubio-nato-meeting-ukraine-war-european-security-concerns.webp",
+    "slug": "marco-rubio-nato-meeting-ukraine-war-european-security-concerns",
+    "date": "2nd December 2026",
+    "author": "Arthur A. Johnson",
+    "articleType": "longform",
+    "seoTitle": "Marco Rubio Heads to NATO Talks as Ukraine Support Strains US–Europe Relations",
+    "primaryKeyword": "Marco Rubio NATO meeting",
+    "secondaryKeywords": [
+      "Ukraine war",
+      "European security",
+      "US NATO relations"
+    ],
+    "sections": [
+      {
+        "heading": "A difficult meeting for the alliance",
+        "content": [
+          "US Secretary of State Marco Rubio was heading to NATO talks on December 2 amid growing European frustration with the Trump administration's handling of Russia's war in Ukraine, Reuters reported. Diplomats and Ukrainian officials are looking for clarity about Washington's continued engagement as the conflict continues into winter.",
+          "The report describes concern among European supporters of Ukraine about the US approach to Moscow. It also notes that Russia denies European accusations of a sabotage campaign. The diplomatic disagreements come at a moment when alliance members are reviewing their own defense requirements."
+        ]
+      },
+      {
+        "heading": "Why military posture matters",
+        "content": [
+          "The United States has been reviewing its military presence in Europe, and Reuters reported that the results were not yet ready for publication. European officials are watching for potential changes in troop deployments and basing arrangements. A senior US official told reporters that major changes were not anticipated.",
+          "Military posture is not simply a question of total troop numbers. Logistics, air defense, command infrastructure and the location of forces also determine how quickly allies can respond to an emergency. Changes in these arrangements can affect planning even when an alliance's formal commitments remain unchanged."
+        ]
+      },
+      {
+        "heading": "Diplomatic signals versus binding commitments",
+        "content": [
+          "NATO discussions can provide political reassurance, but individual statements should not be confused with a formally agreed security arrangement. Ukraine's relationship with NATO is distinct from the collective-defense obligations that apply to the alliance's members.",
+          "The immediate questions are what Rubio communicates about US policy, whether allies produce a shared position and how Washington's European force review develops. Because the meeting was still ahead when Reuters published its report, there was no basis yet to claim a particular outcome or a new collective-defense commitment for Ukraine."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Reuters – Rubio heads to NATO amid Ukraine tensions (December 2)](https://www.reuters.com/world/rubio-heads-nato-amid-growing-frustration-over-us-handling-ukraine-war-2026-12-02/)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "world",
+    "title": "Gaza Faces Renewed Violence as Foreign Stabilization Force Plans Advance",
+    "shortdescription": "The proposed initial foreign force deployment faces uncertainty as the ceasefire remains fragile and reconstruction is unresolved.",
+    "image": "/images/gaza-ceasefire-stabilization-force-pilot-deployment-humanitarian-concerns.webp",
+    "slug": "gaza-ceasefire-stabilization-force-pilot-deployment-humanitarian-concerns",
+    "date": "2nd December 2026",
+    "author": "Chelsea M. Wheatley",
+    "articleType": "longform",
+    "seoTitle": "Gaza Faces Renewed Violence as Foreign Stabilization Force Plans Advance",
+    "primaryKeyword": "Gaza stabilization force",
+    "secondaryKeywords": [
+      "Gaza ceasefire",
+      "international peacekeepers",
+      "humanitarian reconstruction"
+    ],
+    "sections": [
+      {
+        "heading": "The ceasefire remains under pressure",
+        "content": [
+          "Israeli strikes killed Palestinians in Gaza on December 1, according to local health officials cited by Reuters, as plans for an international stabilization mission moved forward. The violence underscores the gap between diplomatic arrangements for the territory and conditions experienced by residents on the ground.",
+          "Reuters reported that Israel had approved an initial, limited deployment of a foreign force envisaged under the US-backed postwar plan. The proposed pilot could begin as early as January, but the timetable is not a guarantee that personnel will deploy on that date."
+        ]
+      },
+      {
+        "heading": "The dispute over implementation",
+        "content": [
+          "The October 2025 ceasefire set out a framework involving Israeli withdrawals, the disarmament of Hamas and reconstruction. Israel and Hamas continue to accuse each other of violating the arrangement and disagree over which commitments must be implemented first. The sequencing dispute complicates negotiations about the next stage.",
+          "For civilians, the uncertainty has implications beyond the security arrangements themselves. Recovery requires access to shelter, sanitation, healthcare and supplies, as well as safe conditions for rebuilding. An international force, even if deployed, would not automatically resolve all of those needs."
+        ]
+      },
+      {
+        "heading": "Questions surrounding the foreign mission",
+        "content": [
+          "Indonesia was seeking additional clarity about the limited mission on December 2, Reuters reported. Participating countries need to understand the scope of any deployment, the authority under which personnel would operate and the responsibilities they would assume.",
+          "The important distinction is between approval of an initial concept and a force that is actually deployed and able to operate. The next developments to verify are the participating governments' decisions, formal operating arrangements and any measurable improvement in implementation of the ceasefire. Claims about permanent peace or completed reconstruction would be premature."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Reuters – Gaza violence and foreign peacekeeper plan (December 1)](https://www.reuters.com/world/middle-east/israeli-fire-kills-four-gaza-despite-deal-send-foreign-peacekeepers-2026-12-01/)",
+          "• [Reuters – Indonesia seeks clarity on limited Gaza mission (December 2)](https://www.reuters.com/world/asia-pacific/indonesia-awaits-clarity-after-israel-approves-limited-gaza-force-mission-2026-12-02/)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "world",
     "title": "Trump, Xi and Putin Meet in Shenzhen in First Three-Way Summit of the World’s Biggest Nuclear Powers",
     "shortdescription": "President Donald Trump met Vladimir Putin and Xi Jinping in Shenzhen on the sidelines of APEC, with nuclear arms control, Ukraine and Iran expected on the agenda.",
     "image": "/images/trump-xi-putin-shenzhen-apec-trilateral-summit-2026.webp",

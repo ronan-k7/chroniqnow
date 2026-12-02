@@ -1,3 +1,4 @@
+import { articleTimestamp, newestFirst } from "@/lib/articleDates";
 import { promises as fs } from "fs";
 import path from "path";
 import { notFound } from "next/navigation";
@@ -15,7 +16,7 @@ import type { Metadata } from "next";
 
 function safeISOString(value: string | undefined | null): string {
   if (!value) return new Date().toISOString();
-  const d = new Date(value);
+  const d = new Date(articleTimestamp(value));
   return isNaN(d.getTime()) ? new Date().toISOString() : d.toISOString();
 }
 
@@ -31,11 +32,7 @@ async function loadArticles(category: string): Promise<Article[] | null> {
     const raw = await fs.readFile(dataPath, "utf8");
     const data = JSON.parse(raw) as Article[];
     // Pre-sort articles by date so metadata and page content always match
-    return data.sort((a, b) => {
-      const timeA = new Date(a.date).getTime();
-      const timeB = new Date(b.date).getTime();
-      return (isNaN(timeB) ? 0 : timeB) - (isNaN(timeA) ? 0 : timeA);
-    });
+    return data.sort(newestFirst);
   } catch {
     return null;
   }
