@@ -1,6 +1,100 @@
 [
   {
     "category": "puerto-rico",
+    "title": "Puerto Rico Advanced Studies Center Faces Accreditation Withdrawal in March 2027",
+    "shortdescription": "Middle States Commission on Higher Education announced the decision on December 1, with the institution retaining the right to appeal.",
+    "image": "/images/puerto-rico-advanced-studies-center-middle-states-accreditation-withdrawal.webp",
+    "slug": "puerto-rico-advanced-studies-center-middle-states-accreditation-withdrawal",
+    "date": "3rd December 2026",
+    "author": "Antonio M. Davis",
+    "articleType": "longform",
+    "seoTitle": "Puerto Rico Advanced Studies Center Faces Accreditation Withdrawal in March 2027",
+    "primaryKeyword": "Puerto Rico accreditation withdrawal",
+    "secondaryKeywords": [
+      "Centro de Estudios Avanzados",
+      "MSCHE",
+      "higher education"
+    ],
+    "sections": [
+      {
+        "heading": "Accrediting body announces adverse action",
+        "content": [
+          "The Middle States Commission on Higher Education announced on December 1 that it had decided to withdraw accreditation from the Centro de Estudios Avanzados de Puerto Rico y el Caribe. The decision, taken on November 19, is scheduled to take effect on March 31, 2027.",
+          "The commission’s published statement identifies shortcomings concerning institutional planning, resources, governance and administration. El Nuevo Día reported on December 2 that the concerns had been identified since 2025."
+        ]
+      },
+      {
+        "heading": "An appeal remains possible",
+        "content": [
+          "The commission stated that the institution may appeal under its procedures and would remain accredited while an appeal is pending, provided it complies with specified conditions. The effective date can therefore change depending on the process.",
+          "Accreditation provides an external assessment of an institution’s compliance with established standards. Withdrawal is distinct from an immediate order closing the institution, and the precise consequences for individual students depend on their circumstances and any approved arrangements."
+        ]
+      },
+      {
+        "heading": "Students need clear information on next steps",
+        "content": [
+          "The accreditor directed implementation of a teach-out plan and said information about approved arrangements would be made available. Such plans are intended to help students complete their education if an institution cannot continue its existing programs.",
+          "Students and prospective applicants should consult the commission’s status listing and official institutional communications for current details about programs, credits and transition arrangements."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [MSCHE – accreditation withdrawal notice (December 1)](https://www.msche.org/2026/12/01/msche-withdraws-accreditation-from-centro-de-estudios-avanzados-de-puerto-rico-y-el-caribe/)",
+          "• [MSCHE – institution status listing](https://www.msche.org/institution/0635/)",
+          "• [El Nuevo Día – local coverage (December 2)](https://www.elnuevodia.com/english/news/story/the-center-for-advanced-studies-of-puerto-rico-and-the-caribbean-loses-its-accreditation/)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "puerto-rico",
+    "title": "Para la Naturaleza Selects Carmen Guerrero as Its Next President",
+    "shortdescription": "The Puerto Rican conservation organization selected the former natural resources secretary to assume its presidency in April 2027.",
+    "image": "/images/para-la-naturaleza-carmen-guerrero-next-president-puerto-rico-conservation.webp",
+    "slug": "para-la-naturaleza-carmen-guerrero-next-president-puerto-rico-conservation",
+    "date": "3rd December 2026",
+    "author": "Chelsea M. Wheatley",
+    "articleType": "longform",
+    "seoTitle": "Para la Naturaleza Selects Carmen Guerrero as Its Next President",
+    "primaryKeyword": "Para la Naturaleza Carmen Guerrero",
+    "secondaryKeywords": [
+      "Puerto Rico conservation",
+      "environmental leadership",
+      "Carmen Guerrero"
+    ],
+    "sections": [
+      {
+        "heading": "Conservation organization announces leadership succession",
+        "content": [
+          "Puerto Rico conservation organization Para la Naturaleza selected Carmen Guerrero as its next president, El Nuevo Día reported on December 2. Its board determined that she would take office on April 5, 2027. Guerrero currently directs the US Environmental Protection Agency’s Puerto Rico and Caribbean division, according to the report.",
+          "She previously served as secretary of Puerto Rico’s Department of Natural and Environmental Resources. She will succeed Fernando Lloveras San Miguel, who has led Para la Naturaleza and the Conservation Trust of Puerto Rico for more than two decades."
+        ]
+      },
+      {
+        "heading": "A transition between environmental leadership roles",
+        "content": [
+          "Guerrero’s public-sector experience includes environmental administration. The new appointment places her in a leadership position at a conservation organization rather than a government regulatory agency. The responsibilities and authority of those institutions are different.",
+          "Conservation organizations can contribute to habitat protection, stewardship and environmental education. Their work is particularly relevant in island settings, where development pressures and natural hazards can affect ecosystems."
+        ]
+      },
+      {
+        "heading": "The appointment takes effect next year",
+        "content": [
+          "The selection establishes a planned succession, but it does not mean that Guerrero has already assumed the presidency. The reported start date is in April 2027.",
+          "The organization’s subsequent announcements and plans will provide a clearer indication of the priorities of the incoming administration. No new conservation project or funding commitment is implied by the appointment alone."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [El Nuevo Día – leadership selection (December 2)](https://www.elnuevodia.com/ciencia-ambiente/otros/notas/para-la-naturaleza-selecciona-a-carmen-guerrero-como-su-proxima-presidenta/)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "puerto-rico",
     "title": "Puerto Rico Prepares for New Power Grid Operator After LUMA Contract Ruling",
     "shortdescription": "Officials are preparing for a transition after a Supreme Court ruling invalidated the LUMA contract extension, while service continuity remains a concern.",
     "image": "/images/puerto-rico-luma-energy-contract-cancellation-new-grid-operator-transition.webp",
