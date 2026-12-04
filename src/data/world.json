@@ -1,6 +1,53 @@
 [
   {
     "category": "world",
+    "title": "Haitian and Salvadoran Forces Report Recovery of Key Infrastructure Near Port-au-Prince",
+    "shortdescription": "Haitian authorities and El Salvador reported progress in Carrefour on December 3, as efforts to restore public security continued.",
+    "image": "/images/haiti-el-salvador-forces-recover-infrastructure-carrefour-port-au-prince.webp",
+    "slug": "haiti-el-salvador-forces-recover-infrastructure-carrefour-port-au-prince",
+    "date": "4th December 2026",
+    "author": "Arthur A. Johnson",
+    "articleType": "longform",
+    "seoTitle": "Haitian and Salvadoran Forces Report Recovery of Key Infrastructure Near Port-au-Prince",
+    "primaryKeyword": "Haiti Carrefour security operation",
+    "secondaryKeywords": [
+      "Haiti security crisis",
+      "El Salvador",
+      "Port-au-Prince"
+    ],
+    "sections": [
+      {
+        "heading": "Authorities announce progress in Carrefour",
+        "content": [
+          "Haitian security personnel and Salvadoran forces regained control of important infrastructure in Carrefour, near the Haitian capital, according to reports by Reuters and the Associated Press on December 3. El Salvador President Nayib Bukele said a power facility and coast guard headquarters had been secured.",
+          "The announcements concern a particular area of the capital region, rather than the end of the wider security crisis. Carrefour has experienced prolonged gang control and disruption to normal civilian activity."
+        ]
+      },
+      {
+        "heading": "Why infrastructure matters to residents",
+        "content": [
+          "Carrefour is an important connection between Port-au-Prince and the southern part of the country. In a community where insecurity has interrupted essential services, restoring public access to infrastructure can have consequences beyond security operations themselves.",
+          "The Associated Press also reported that violence in the area had previously affected medical facilities and humanitarian assistance. Physical access to a public facility, however, does not establish that all of its services are already functioning normally. Repairs, staffing and safe access may still be necessary."
+        ]
+      },
+      {
+        "heading": "A longer challenge for Haitian institutions",
+        "content": [
+          "The operation forms part of a broader effort involving Haitian authorities and international partners. The reports describe progress in particular locations, but do not establish a lasting restoration of security across the capital region.",
+          "The meaningful test for civilians will be whether public institutions can maintain access, basic services resume and humanitarian organizations can work safely. The immediate announcements should therefore be understood as a reported advance in an ongoing crisis rather than evidence that the problem has been resolved."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Reuters — December 3 report on Carrefour](https://www.reuters.com/world/americas/salvadoran-troops-haiti-secure-strategic-facilities-gangs-2026-12-03/)",
+          "• [Associated Press — Haitian and international forces recover territory](https://apnews.com/article/7d4647ddcf91ad5b21fff99c6585379b)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "world",
     "title": "UAE Withdraws From Sudan Peace Group Amid Disagreement Over Ceasefire Approach",
     "shortdescription": "Abu Dhabi announced its departure from the four-country mediation group on December 2, while pledging continued humanitarian support.",
     "image": "/images/uae-withdraws-sudan-quad-peace-mediation-ceasefire-disagreement.webp",

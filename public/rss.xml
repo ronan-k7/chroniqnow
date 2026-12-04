@@ -6,11 +6,83 @@
     <description>Chroniq Now - your trusted source for breaking global news, in-depth analysis and up-to-the-minute coverage of politics, business, culture and more.</description>
     <language>en-US</language>
     <copyright>© Chroniq Now 2026. All rights reserved</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>Static HTML RSS Feed</generator>
     <managingEditor>chroniqnow@chroniqnow.com (Chroniq Now Editor)</managingEditor>
     <webMaster>chroniqnow@chroniqnow.com (Chroniq Now Webmaster)</webMaster>
     <atom:link href="https://www.chroniqnow.com/rss.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>US Jobless Claims Fall to 181,000 as Continuing Claims Rise</title>
+      <link>https://www.chroniqnow.com/business/us-weekly-jobless-claims-fall-181000-continuing-claims-rise/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/business/us-weekly-jobless-claims-fall-181000-continuing-claims-rise/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>New unemployment benefit applications fell to their lowest level since 1969, while the number of people continuing to receive benefits increased.</description>
+      <category>Business</category>
+    </item>
+
+    <item>
+      <title>CDC Outlines Five-Point Strategy to Regain US Measles Elimination Status</title>
+      <link>https://www.chroniqnow.com/health/cdc-five-point-strategy-restore-us-measles-elimination-status/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/health/cdc-five-point-strategy-restore-us-measles-elimination-status/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>CDC Director Erica Schwartz outlined a forthcoming strategy focused on earlier detection, vaccination and public health preparedness after the loss of US elimination status.</description>
+      <category>Health</category>
+    </item>
+
+    <item>
+      <title>US Senate Negotiators Seek Funding Deal Before December 11 Shutdown Deadline</title>
+      <link>https://www.chroniqnow.com/politics/us-senate-funding-negotiations-december-11-government-shutdown-deadline/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/politics/us-senate-funding-negotiations-december-11-government-shutdown-deadline/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Senators from both parties expressed cautious optimism on December 3 as federal funding talks continued over spending and restrictions on the Iran war.</description>
+      <category>Politics</category>
+    </item>
+
+    <item>
+      <title>Puerto Rico Adopts Five-Cent Rounding Rules for Cash Transactions</title>
+      <link>https://www.chroniqnow.com/puerto-rico/puerto-rico-law-242-cash-transaction-five-cent-rounding-penny/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/puerto-rico/puerto-rico-law-242-cash-transaction-five-cent-rounding-penny/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Governor Jenniffer González signed legislation establishing uniform rounding for cash payments as the supply of one-cent coins gradually diminishes.</description>
+      <category>Puerto Rico</category>
+    </item>
+
+    <item>
+      <title>NASA’s Europa Clipper Uses Earth Flyby to Continue Its Journey to Jupiter</title>
+      <link>https://www.chroniqnow.com/science/nasa-europa-clipper-earth-gravity-assist-flyby-jupiter-icy-moon/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/science/nasa-europa-clipper-earth-gravity-assist-flyby-jupiter-icy-moon/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>NASA’s spacecraft passed near Earth on December 3 for a gravity assist, advancing its mission to investigate the habitability of Jupiter’s icy moon Europa.</description>
+      <category>Science</category>
+    </item>
+
+    <item>
+      <title>Luka Dončić Records Historic 45-Point Triple-Double as Lakers Beat Pelicans</title>
+      <link>https://www.chroniqnow.com/sports/luka-doncic-45-point-triple-double-lakers-pelicans-comeback/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/sports/luka-doncic-45-point-triple-double-lakers-pelicans-comeback/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The Lakers rallied for a 129–123 win in New Orleans on December 2 behind a historic all-round performance from Luka Dončić.</description>
+      <category>Sports</category>
+    </item>
+
+    <item>
+      <title>Major Technology Companies Back Faster Migration to Post-Quantum Encryption</title>
+      <link>https://www.chroniqnow.com/technology/technology-companies-accelerate-post-quantum-encryption-nist-standards/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/technology/technology-companies-accelerate-post-quantum-encryption-nist-standards/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Technology companies endorsed US guidance to adopt quantum-resistant cryptography, while Cloudflare announced a faster transition timeline.</description>
+      <category>Technology</category>
+    </item>
+
+    <item>
+      <title>Haitian and Salvadoran Forces Report Recovery of Key Infrastructure Near Port-au-Prince</title>
+      <link>https://www.chroniqnow.com/world/haiti-el-salvador-forces-recover-infrastructure-carrefour-port-au-prince/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/world/haiti-el-salvador-forces-recover-infrastructure-carrefour-port-au-prince/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Haitian authorities and El Salvador reported progress in Carrefour on December 3, as efforts to restore public security continued.</description>
+      <category>World</category>
+    </item>
 
     <item>
       <title>US Private Employers Add 76,000 Jobs in November as October Hiring Is Revised Lower</title>

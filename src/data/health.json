@@ -1,6 +1,62 @@
 [
   {
     "category": "health",
+    "title": "CDC Outlines Five-Point Strategy to Regain US Measles Elimination Status",
+    "shortdescription": "CDC Director Erica Schwartz outlined a forthcoming strategy focused on earlier detection, vaccination and public health preparedness after the loss of US elimination status.",
+    "image": "/images/cdc-five-point-strategy-restore-us-measles-elimination-status.webp",
+    "slug": "cdc-five-point-strategy-restore-us-measles-elimination-status",
+    "date": "4th December 2026",
+    "author": "Chelsea M. Wheatley",
+    "articleType": "longform",
+    "seoTitle": "CDC Outlines Five-Point Strategy to Regain US Measles Elimination Status",
+    "primaryKeyword": "US measles elimination status",
+    "secondaryKeywords": [
+      "CDC measles plan",
+      "MMR vaccination",
+      "public health surveillance"
+    ],
+    "sections": [
+      {
+        "heading": "CDC sets out the framework",
+        "content": [
+          "CDC Director Erica Schwartz outlined a five-part strategy for regaining US measles elimination status at a December 2 event in Washington. Reuters and STAT reported that the full plan is expected around the end of this year or early next year.",
+          "The announcement follows the November loss of the designation. In its November 17 joint statement, CDC and its partners pledged to improve outbreak detection, close gaps in population protection and support health departments. The newly outlined approach builds on those commitments."
+        ]
+      },
+      {
+        "heading": "What the five priorities cover",
+        "content": [
+          "The strategy described by STAT includes finding infections sooner, working more effectively with communities, strengthening preparedness and the public health workforce, improving vaccination coverage and expanding international cooperation.",
+          "Earlier detection can help public health agencies identify an outbreak before it spreads further. Engagement with communities is particularly relevant where access to vaccination or trusted health information is limited. The full plan has yet to provide operational details."
+        ]
+      },
+      {
+        "heading": "Vaccination and the meaning of elimination",
+        "content": [
+          "CDC guidance estimates that one dose of measles vaccine is 93 percent effective against measles and two doses are 97 percent effective. The agency recommends two doses for children as part of routine immunization.",
+          "Elimination is a public health designation, not a claim that a disease can never enter a country. Imported infections can occur even after sustained domestic transmission has been interrupted. The goal is to prevent those infections from establishing ongoing chains of spread."
+        ]
+      },
+      {
+        "heading": "What remains uncertain",
+        "content": [
+          "Schwartz did not promise a rapid return to the designation. Reuters reported that even regaining it by 2028 would be challenging. Progress will depend on sustained surveillance, vaccination access and the ability of local health authorities to respond to outbreaks.",
+          "Publication of the full strategy will allow the public to assess its planned milestones and how federal, state and local partners intend to carry them out."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Reuters — December 2 CDC director remarks](https://www.reuters.com/legal/litigation/cdc-head-outlines-five-point-plan-restore-us-measles-elimination-status-2026-12-02/)",
+          "• [STAT — December 2 five-point strategy](https://www.statnews.com/2026/12/02/cdc-director-measles-elimination-status-remarks/)",
+          "• [CDC — November 17 joint statement](https://www.cdc.gov/media/releases/2026/loss-of-usmeasles-elimination-status.html)",
+          "• [CDC — measles vaccine recommendations](https://www.cdc.gov/measles/hcp/vaccine-considerations/index.html)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "health",
     "title": "US Agencies Propose New School Meal Standards and Ultra-Processed Food Definition",
     "shortdescription": "USDA and HHS unveiled separate proposals on December 2, covering school nutrition and a research framework for food processing.",
     "image": "/images/usda-hhs-propose-school-meal-nutrition-reforms-ultra-processed-food-research-definition.webp",

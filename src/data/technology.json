@@ -1,6 +1,62 @@
 [
   {
     "category": "technology",
+    "title": "Major Technology Companies Back Faster Migration to Post-Quantum Encryption",
+    "shortdescription": "Technology companies endorsed US guidance to adopt quantum-resistant cryptography, while Cloudflare announced a faster transition timeline.",
+    "image": "/images/technology-companies-accelerate-post-quantum-encryption-nist-standards.webp",
+    "slug": "technology-companies-accelerate-post-quantum-encryption-nist-standards",
+    "date": "4th December 2026",
+    "author": "Hope M. Pender",
+    "articleType": "longform",
+    "seoTitle": "Major Technology Companies Back Faster Migration to Post-Quantum Encryption",
+    "primaryKeyword": "post-quantum encryption",
+    "secondaryKeywords": [
+      "NIST cryptography standards",
+      "AI cybersecurity",
+      "Cloudflare"
+    ],
+    "sections": [
+      {
+        "heading": "Industry backs faster security upgrades",
+        "content": [
+          "A group of technology companies including Anthropic, Amazon, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed US guidance encouraging organizations to move to post-quantum cryptography, Reuters reported on December 3. The statement reflects growing urgency around the security of information systems as computing capabilities evolve.",
+          "The move is not an announcement that all existing encryption has failed. Rather, it concerns the transition to standards designed to withstand a broader range of future attacks."
+        ]
+      },
+      {
+        "heading": "The standards already exist",
+        "content": [
+          "The National Institute of Standards and Technology finalized its first three post-quantum standards in August 2024. FIPS 203 specifies a method for establishing shared cryptographic keys, while FIPS 204 and 205 provide approaches to digital signatures. The latter help verify the origin and integrity of digital information.",
+          "Replacing cryptographic mechanisms is more involved than simply changing a password. Organizations need to locate where older algorithms are used, determine which products support newer standards and coordinate changes across connected systems."
+        ]
+      },
+      {
+        "heading": "Cloudflare brings its target forward",
+        "content": [
+          "Cloudflare updated a technical blog post on December 3 to say it had moved its target for full post-quantum adoption from 2029 to 2027. The company said the recent mathematical research it discussed did not undermine the security of deployed post-quantum cryptosystems.",
+          "The distinction between theoretical research and a practical attack is important. The timetable change represents a decision about preparing for future risks, not proof that a specific customer system has been compromised."
+        ]
+      },
+      {
+        "heading": "What the transition means",
+        "content": [
+          "For organizations, migration is an engineering and governance project: compatible software, long-lived data and dependencies all need consideration. The pace of adoption may differ across industries because not every application has the same lifetime or technical constraints.",
+          "The new guidance and company commitments make the availability of interoperable implementations an important development to watch."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Reuters — technology companies endorse guidance, December 3](https://www.reuters.com/legal/government/anthropic-others-support-us-post-quantum-encryption-guidance-2026-12-03/)",
+          "• [Cloudflare — technical assessment and December 3 timeline update](https://blog.cloudflare.com/pq-is-still-safe/)",
+          "• [NIST — post-quantum cryptography project and standards](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography)",
+          "• [Nature — December 3 explainer](https://www.nature.com/articles/d41586-026-03971-7)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "technology",
     "title": "Nvidia’s Top Lawyer Faces Congressional Scrutiny Over AI Chip Export Controls",
     "shortdescription": "Lawmakers questioned Tim Teter on December 2 about compliance practices and possible diversion of advanced chips to China.",
     "image": "/images/nvidia-general-counsel-tim-teter-congressional-export-control-scrutiny.webp",
@@ -190,7 +246,7 @@
       }
     ]
   },
- {
+  {
     "category": "technology",
     "title": "Nvidia Board Reinstates Jensen Huang as CEO, Sending Shares Up 31% in Best Day Since 2003",
     "shortdescription": "Nvidia’s board has voted unanimously to bring Jensen Huang back as CEO less than two weeks after he resigned, triggering a 31% share surge and fresh scrutiny in Congress.",

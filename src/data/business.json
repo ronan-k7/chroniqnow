@@ -1,6 +1,54 @@
 [
   {
     "category": "business",
+    "title": "US Jobless Claims Fall to 181,000 as Continuing Claims Rise",
+    "shortdescription": "New unemployment benefit applications fell to their lowest level since 1969, while the number of people continuing to receive benefits increased.",
+    "image": "/images/us-weekly-jobless-claims-fall-181000-continuing-claims-rise.webp",
+    "slug": "us-weekly-jobless-claims-fall-181000-continuing-claims-rise",
+    "date": "4th December 2026",
+    "author": "Jennifer Albright",
+    "articleType": "longform",
+    "seoTitle": "US Jobless Claims Fall to 181,000 as Continuing Claims Rise",
+    "primaryKeyword": "US weekly jobless claims",
+    "secondaryKeywords": [
+      "unemployment insurance",
+      "US labor market",
+      "Department of Labor"
+    ],
+    "sections": [
+      {
+        "heading": "New claims decline in the Thanksgiving week",
+        "content": [
+          "The US Department of Labor reported on December 3 that seasonally adjusted applications for unemployment insurance fell to 181,000 in the week ended November 28. The revised figure for the preceding week was 191,000. Reuters described the new total as the lowest since May 1969.",
+          "The four-week average, which helps put a single weekly reading in context, moved down to 194,000 from a revised 196,500. The latest report therefore showed a decline in both the weekly figure and its smoother measure."
+        ]
+      },
+      {
+        "heading": "Continuing claims tell a different story",
+        "content": [
+          "The same release put seasonally adjusted continuing claims at 1.73 million for the week ended November 21, an increase of 44,000. The two measures cover different periods because continuing claims are published with an additional reporting lag.",
+          "Initial claims indicate new applications for benefits; continuing claims count people who remain in the insured unemployment system. A fall in the first measure need not coincide with a decline in the second. Neither series captures every person who is unemployed."
+        ]
+      },
+      {
+        "heading": "Why employers and policymakers watch the figures",
+        "content": [
+          "The figures are a timely indicator of layoffs, but they are not a direct measure of how many jobs employers are creating. Businesses may retain existing workers while reducing the number of new vacancies. That distinction matters when interpreting a labor market in which hiring and separations can move independently.",
+          "Holiday-related reporting patterns can also complicate comparisons from one week to another. Subsequent releases and employment surveys will help establish whether the decline persists. The December 3 report alone does not establish a change in the national unemployment rate or guarantee a particular monetary policy decision."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Reuters — December 3 labor market report](https://www.reuters.com/world/us/us-weekly-jobless-claims-decline-further-2026-12-03/)",
+          "• [Federal Reserve Bank of St. Louis — December 3 claims data release](https://alfred.stlouisfed.org/release?rd=2026-12-03&rid=180)",
+          "• [US Department of Labor — Employment and Training Administration releases](https://www.dol.gov/index.php/newsroom/releases/eta?lang=zh-hans)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "business",
     "title": "US Private Employers Add 76,000 Jobs in November as October Hiring Is Revised Lower",
     "shortdescription": "ADP reported modest private-sector employment growth on December 2, with hiring concentrated in services and a weaker estimate for October.",
     "image": "/images/us-private-payrolls-november-adp-hiring-october-revision.webp",
@@ -635,7 +683,7 @@
         "url": "https://ca.investing.com/news/stock-market-news/stellantis-ceo-says-global-auto-market-split-into-us-and-rest-of-world-93CH-4835562"
       }
     ]
-  },  
+  },
   {
     "category": "business",
     "title": "Nvidia Agrees to Buy Hugging Face for $12.9 Billion in Major AI Software Deal",
@@ -849,7 +897,7 @@
         "url": "https://www.cnbc.com/2026/08/21/treasury-yields-bonds-inflation-rates.html"
       }
     ]
-  }, 
+  },
   {
     "category": "business",
     "title": "Tyson Foods to Close or Sell Three US Beef Facilities Amid Historic Cattle Shortage",
@@ -1092,47 +1140,47 @@
     "author": "Marco A. Delgado"
   },
   {
-  "category": "business",
-  "title": "Wall Street Awaits Big Bank Earnings as Strong Profit Expectations Face Key Test",
-  "shortdescription": "U.S. investors are watching the start of earnings season as major banks prepare to report results, with strong corporate profit forecasts expected to drive market direction.",
-  "slug": "wall-street-big-bank-earnings-july-2026",
-  "date": "10th July 2026",
-  "author": "Jennifer Albright",
-  "image": "/images/wall-street-earnings-season-2026.webp",
-  "articleType": "longform",
-  "seoTitle": "Wall Street Awaits Big Bank Earnings as Strong Profit Expectations Face Key Test",
-  "primaryKeyword": "Wall Street earnings season 2026",
-  "secondaryKeywords": [
-  "S&P 500 earnings",
-  "bank earnings",
-  "stock market",
-  "Federal Reserve",
-  "AI stocks",
-  "corporate profits"
-  ],
-  "sections": [
-  {
-  "heading": "",
-  "content": [
-  "The S&P 500 rose to end just short of a record high on Friday, as a blockbuster Nasdaq debut of South Korea's SK Hynix fueled optimism about memory-chip makers, while investors looked ahead to quarterly earnings season kicking off next week. The artificial intelligence trade returned to the spotlight after SK Hynix ended 13% above its offering price at $170 in a high-profile U.S. listing. The semiconductor company raised over $26 billion by selling American Depositary Receipts priced at $149 each.",
-  "U.S. stocks added to gains after President Donald Trump said that Iran had asked to continue talks and the U.S. had agreed, but that the June ceasefire was 'over.' Attacks between the U.S. and Iran this week revived concerns that high energy prices could fuel more inflation and force the Federal Reserve to hike interest rates. Reports from big U.S. banks will kick off the second-quarter earnings season next week."
-  ]
-  },
-  {
-  "heading": "Earnings Season Kicks Off With High Expectations",
-  "content": [
-  "Analysts are expecting S&P 500 earnings to surge 24% from a year earlier, with technology companies driving much of the growth, according to LSEG I/B/E/S. 'This is a high-bar quarter with a narrow margin of error,' said Terry Sandven, chief equity strategist at U.S. Bank Wealth Management in Minneapolis. 'The banks will give us a good read on the underlying economic strength and what consumers and businesses are doing.'",
-  "Thanks to increased corporate profit estimates, the S&P 500 is trading at about 20 times expected earnings, down from an earnings multiple of 21 in late May, even though the benchmark is trading near record highs. Chipmakers have been among the biggest beneficiaries of this year's AI-driven rally, fueled by expectations of heavy spending by hyperscalers. But concerns over stretched valuations and profit taking have recently injected volatility into the sector."
-  ]
-  },
-  {
-  "heading": "Market Close and Weekly Performance",
-  "content": [
-  "The S&P 500 climbed 0.42% to end the session at 7,575.39 points. The Nasdaq gained 0.29% to 26,281.61 points, while the Dow Jones Industrial Average rose 0.29% to 52,637.01 points. Eight of the 11 S&P 500 sector indexes rose, led by information technology up 1.65%, followed by a 1.46% gain in consumer discretionary. The PHLX chip index gained 0.06%, up for a third straight day. For the week, the S&P 500 added 1.2%, the Nasdaq climbed 1.7% and the Dow fell 0.5%.",
-  "In individual stocks, Meta Platforms jumped 6% to its highest level since April. Moderna tumbled almost 11% in its worst day in over a year. Delta Air Lines dropped 1.8% even after forecasting third-quarter profit above expectations. Next week's June inflation data will offer fresh insight into the Fed's likely monetary policy path, while Fed Chair Kevin Warsh is also scheduled to testify before the House Committee on Financial Services."
-  ]
-  }
-  ]
+    "category": "business",
+    "title": "Wall Street Awaits Big Bank Earnings as Strong Profit Expectations Face Key Test",
+    "shortdescription": "U.S. investors are watching the start of earnings season as major banks prepare to report results, with strong corporate profit forecasts expected to drive market direction.",
+    "slug": "wall-street-big-bank-earnings-july-2026",
+    "date": "10th July 2026",
+    "author": "Jennifer Albright",
+    "image": "/images/wall-street-earnings-season-2026.webp",
+    "articleType": "longform",
+    "seoTitle": "Wall Street Awaits Big Bank Earnings as Strong Profit Expectations Face Key Test",
+    "primaryKeyword": "Wall Street earnings season 2026",
+    "secondaryKeywords": [
+      "S&P 500 earnings",
+      "bank earnings",
+      "stock market",
+      "Federal Reserve",
+      "AI stocks",
+      "corporate profits"
+    ],
+    "sections": [
+      {
+        "heading": "",
+        "content": [
+          "The S&P 500 rose to end just short of a record high on Friday, as a blockbuster Nasdaq debut of South Korea's SK Hynix fueled optimism about memory-chip makers, while investors looked ahead to quarterly earnings season kicking off next week. The artificial intelligence trade returned to the spotlight after SK Hynix ended 13% above its offering price at $170 in a high-profile U.S. listing. The semiconductor company raised over $26 billion by selling American Depositary Receipts priced at $149 each.",
+          "U.S. stocks added to gains after President Donald Trump said that Iran had asked to continue talks and the U.S. had agreed, but that the June ceasefire was 'over.' Attacks between the U.S. and Iran this week revived concerns that high energy prices could fuel more inflation and force the Federal Reserve to hike interest rates. Reports from big U.S. banks will kick off the second-quarter earnings season next week."
+        ]
+      },
+      {
+        "heading": "Earnings Season Kicks Off With High Expectations",
+        "content": [
+          "Analysts are expecting S&P 500 earnings to surge 24% from a year earlier, with technology companies driving much of the growth, according to LSEG I/B/E/S. 'This is a high-bar quarter with a narrow margin of error,' said Terry Sandven, chief equity strategist at U.S. Bank Wealth Management in Minneapolis. 'The banks will give us a good read on the underlying economic strength and what consumers and businesses are doing.'",
+          "Thanks to increased corporate profit estimates, the S&P 500 is trading at about 20 times expected earnings, down from an earnings multiple of 21 in late May, even though the benchmark is trading near record highs. Chipmakers have been among the biggest beneficiaries of this year's AI-driven rally, fueled by expectations of heavy spending by hyperscalers. But concerns over stretched valuations and profit taking have recently injected volatility into the sector."
+        ]
+      },
+      {
+        "heading": "Market Close and Weekly Performance",
+        "content": [
+          "The S&P 500 climbed 0.42% to end the session at 7,575.39 points. The Nasdaq gained 0.29% to 26,281.61 points, while the Dow Jones Industrial Average rose 0.29% to 52,637.01 points. Eight of the 11 S&P 500 sector indexes rose, led by information technology up 1.65%, followed by a 1.46% gain in consumer discretionary. The PHLX chip index gained 0.06%, up for a third straight day. For the week, the S&P 500 added 1.2%, the Nasdaq climbed 1.7% and the Dow fell 0.5%.",
+          "In individual stocks, Meta Platforms jumped 6% to its highest level since April. Moderna tumbled almost 11% in its worst day in over a year. Delta Air Lines dropped 1.8% even after forecasting third-quarter profit above expectations. Next week's June inflation data will offer fresh insight into the Fed's likely monetary policy path, while Fed Chair Kevin Warsh is also scheduled to testify before the House Committee on Financial Services."
+        ]
+      }
+    ]
   },
   {
     "category": "business",
@@ -1472,83 +1520,83 @@
     ]
   },
   {
-  "category": "business",
-  "title": "Intel Forecasts Strong Growth as AI Server Demand Fuels Semiconductor Recovery",
-  "shortdescription": "Intel reported stronger-than-expected quarterly results and raised its outlook as artificial intelligence-driven demand for server processors boosts revenue growth and strengthens its position in the competitive semiconductor market.",
-  "image": "/images/intel-q2-2026-earnings-ai-server-demand.webp",
-  "slug": "intel-q2-2026-earnings-ai-server-chip-demand-growth",
-  "date": "24th July 2026",
-  "author": "Kenneth M. Butts",
-  "articleType": "longform",
-  "seoTitle": "Intel Forecasts Strong Growth as AI Server Demand Fuels Semiconductor Recovery",
-  "primaryKeyword": "Intel Q2 2026 earnings",
-  "secondaryKeywords": [
-  "Intel AI server chips",
-  "semiconductor recovery",
-  "data center demand",
-  "Intel stock",
-  "CPU market"
-  ],
-  "sections": [
-  {
-  "heading": "",
-  "content": [
-  "Intel beat expectations for quarterly results, a sign of a rebound for the semiconductor company as demand for artificial intelligence infrastructure spurs growth across its data center business. Intel’s latest earnings report shows the chipmaker is capitalizing on the growing demand for server processors that power AI computing systems, cementing its position in a market driven by the rapid growth of artificial intelligence.",
-  "The strong results are a milestone for Intel, which has spent recent years trying to regain its competitiveness in the semiconductor business after lagging behind rivals in advanced chip making and artificial intelligence hardware. The latest results of the company show that its strategy of focusing on AI-enabled computing infrastructure is starting to pay more significant dividends.",
-  "Intel sees third-quarter revenue of $15.8 billion to $16.8 billion. Wall Street had been expecting about $15.1 billion. The company also forecast adjusted earnings of 38 cents per share, beating analysts’ estimates. The change in the outlook was due to ongoing demand for server central processing units (CPUs) as companies increase their AI data center capacity.",
-  "The earnings report comes as the global semiconductor industry is undergoing a major change. The rise of artificial intelligence has created an unprecedented demand for computing power, with technology companies, cloud providers and companies spending heavily on data centres and advanced processors. Intel wants to take a bigger slice of this opportunity, of which its server chips are a key part of the AI infrastructure.",
-  "Intel's forecast was well received by the market and shares rallied in after-hours trading. The market reaction showed that the company could ride the AI boom, rather than lag behind its competitors."
-  ]
-  },
-  {
-  "heading": "Intel to Expand with AI Data Center Build-Out",
-  "content": [
-  "One of the main reasons behind Intel’s lowered outlook is the fast growth of AI-focused data centers around the world. Companies that are embracing AI need a lot of processing power, so there is a high demand for complex processors capable of handling complex workloads.",
-  "Intel has long held the top spot in the central processing unit (CPU) market, and now is marketing those products as the essential building blocks for AI systems. GPUs might be the hardware of choice for many AI training workloads, but CPUs are still essential to orchestrate systems and power enterprise AI applications.",
-  "Industry analysts say the company has ridden the growth of “agentic AI” – where autonomous systems can code, do research and automate workflows. These new applications will be very demanding in computing resources and are driving demand for high performance server infrastructure. Intel’s data center and AI business is among the most watched areas as investors try to determine whether it can effectively compete in the growing AI hardware market. Intel is facing competition from rivals that have stronger positions in AI accelerators, and the increased demand for server chips presents an opportunity for Intel to regain its growth momentum.",
-  "The company also beefed up its investment in AI-related technology development as the company believes that the future of semiconductors will be closely tied to the adoption of artificial intelligence. Intel executives have cited the ongoing demand for AI to boost demand for computing power in cloud services, enterprise software and automation. But the competition is tough. Nvidia and AMD are slowly but surely increasing their AI computing footprint, particularly in the specialized AI accelerator chips. Intel’s challenge will be to demonstrate that its products can capture a large share of the fast-growing AI infrastructure market."
-  ]
-  },
-  {
-  "heading": "After Years of Semiconductor Woes, a Rebound in Earnings",
-  "content": [
-  "Intel’s latest earnings results are a big leap forward for a company that’s had a couple of rough years. The chip giant has faced production delays, increased competition and a shrinking share of the market in critical areas, prompting leaders to reorganize operations and reconsider the long-term strategy.",
-  "The company has tried to reinvent itself by increasing its manufacturing capacity, expanding its chip production and developing products for emerging technology markets. And artificial intelligence is the heart of this recovery strategy. The need for computing infrastructure is increasing rapidly. The strong guidance for the quarter indicates that Intel is on track to stabilize its business. Revenue growth in server chips has helped to offset weaker areas of the market such as slower growth in traditional personal computer demand.",
-  "Intel’s client computing business still brings in a lot of revenue, but the company’s future growth increasingly depends on higher-value markets such as AI servers, cloud infrastructure and advanced computing systems. These are areas in a better position in the long run as organisations invest in digital transformation and automation.",
-  "The earnings boost is also a bit of a relief to investors who have questioned Intel’s ability to effectively compete in today’s semiconductor landscape. If the firm can improve and at the same time increase its investments in AI, this can improve the perception of the future growth potential of the firm. Despite the good results, analysts said Intel still has plenty of challenges to face. Semiconductor business is still very competitive. Companies continue to race to make faster, more powerful chips. Intel has to maintain its momentum by consistently improving its product performance and manufacturing technology."
-  ]
-  },
-  {
-  "heading": "Intel to Up AI Spending in Chip War",
-  "content": [
-  "Intel also said it would spend more in coming years as it works to ramp up its AI and semiconductor capabilities after a strong forecast. The company says that continued investment is needed to keep up with growing demand for advanced computing hardware in the market. AI chip market has become one of the biggest technology battlegrounds. Nvidia is king today in many categories of AI accelerators but AMD and other semiconductor companies are also building their portfolios. Intel wants to leverage its existing CPU expertise to build products that will support a broader set of AI workloads.",
-  "The company’s investments also include upgrading manufacturing technology, expanding data center products and expanding its footprint in AI computing infrastructure. Intel is betting that these moves will allow it to be a bigger supplier to companies building next-gen AI systems. Semiconductor firms are battling to lay the groundwork for artificial intelligence, and the industry is undergoing a massive investment phase. Data centers require tremendous computing power, energy and specialized hardware, all of which are benefiting the industry’s chip makers.",
-  "How well Intel executes will determine the extent to which it can capitalise on this trend. Investors will want to see whether the company can continue to generate strong demand, improve profitability and successfully launch new generations of processors. There are some good things to take away from the latest earnings report, but Intel will need to keep pumping out good results to get back to where it was."
-  ]
-  },
-  {
-  "heading": "Intel Investors Look to Next Phase of AI Growth",
-  "content": [
-  "The chipmaker’s upbeat earnings guidance has raised hopes for the future, but investors want to see if the momentum can be sustained. Artificial intelligence is changing the way computer hardware is demanded, and the semiconductor industry is at an inflection point. Investors will be watching for signs over the next few quarters that growth from AI is becoming a sustainable revenue driver, not a temporary lift. Investors will be looking for signs of server chip demand, how manufacturing is progressing and how Intel stacks up against major AI hardware makers.",
-  "The broader AI market remains among the leading drivers of tech investment globally. With industries ramping up investment in AI systems, the availability of reliable and efficient computing solutions from semiconductor manufacturers could be a godsend. Intel’s latest results suggest the company is beginning to see the fruits of that transformation. Good news for the AI industry after years of uncertainty, thanks to better financial performance, increased investment in AI and higher demand for servers.",
-  "But the company’s long-term success will depend on its ability to continue to innovate and execute in a more competitive marketplace. The AI revolution has created a bonanza of opportunities, but also raised the stakes for chipmakers competing for supremacy. bIntel's latest earnings report is a big step in the right direction for the company. The goal is not just to dig itself out of the hole of past problems — it’s to try to be a big player in the next generation of AI-powered computing."
-  ]
-  }
-  ],
-  "internalLinks": [
-  {
-  "text": "MarketWatch: Intel earnings stock results Q2",
-  "url": "https://www.marketwatch.com/livecoverage/intel-earnings-stock-results-q2"
-  },
-  {
-  "text": "CNBC: Intel earnings report Q2 2026",
-  "url": "https://www.cnbc.com/2026/07/23/intel-intc-earnings-report-q2-2026.html"
-  },
-  {
-  "text": "Reuters: Intel forecasts upbeat quarterly revenue, profit on strong AI-driven server chip demand",
-  "url": "https://www.reuters.com/business/intel-forecasts-upbeat-quarterly-revenue-profit-strong-ai-driven-server-chip-2026-07-23/"
-  }
-  ]
+    "category": "business",
+    "title": "Intel Forecasts Strong Growth as AI Server Demand Fuels Semiconductor Recovery",
+    "shortdescription": "Intel reported stronger-than-expected quarterly results and raised its outlook as artificial intelligence-driven demand for server processors boosts revenue growth and strengthens its position in the competitive semiconductor market.",
+    "image": "/images/intel-q2-2026-earnings-ai-server-demand.webp",
+    "slug": "intel-q2-2026-earnings-ai-server-chip-demand-growth",
+    "date": "24th July 2026",
+    "author": "Kenneth M. Butts",
+    "articleType": "longform",
+    "seoTitle": "Intel Forecasts Strong Growth as AI Server Demand Fuels Semiconductor Recovery",
+    "primaryKeyword": "Intel Q2 2026 earnings",
+    "secondaryKeywords": [
+      "Intel AI server chips",
+      "semiconductor recovery",
+      "data center demand",
+      "Intel stock",
+      "CPU market"
+    ],
+    "sections": [
+      {
+        "heading": "",
+        "content": [
+          "Intel beat expectations for quarterly results, a sign of a rebound for the semiconductor company as demand for artificial intelligence infrastructure spurs growth across its data center business. Intel’s latest earnings report shows the chipmaker is capitalizing on the growing demand for server processors that power AI computing systems, cementing its position in a market driven by the rapid growth of artificial intelligence.",
+          "The strong results are a milestone for Intel, which has spent recent years trying to regain its competitiveness in the semiconductor business after lagging behind rivals in advanced chip making and artificial intelligence hardware. The latest results of the company show that its strategy of focusing on AI-enabled computing infrastructure is starting to pay more significant dividends.",
+          "Intel sees third-quarter revenue of $15.8 billion to $16.8 billion. Wall Street had been expecting about $15.1 billion. The company also forecast adjusted earnings of 38 cents per share, beating analysts’ estimates. The change in the outlook was due to ongoing demand for server central processing units (CPUs) as companies increase their AI data center capacity.",
+          "The earnings report comes as the global semiconductor industry is undergoing a major change. The rise of artificial intelligence has created an unprecedented demand for computing power, with technology companies, cloud providers and companies spending heavily on data centres and advanced processors. Intel wants to take a bigger slice of this opportunity, of which its server chips are a key part of the AI infrastructure.",
+          "Intel's forecast was well received by the market and shares rallied in after-hours trading. The market reaction showed that the company could ride the AI boom, rather than lag behind its competitors."
+        ]
+      },
+      {
+        "heading": "Intel to Expand with AI Data Center Build-Out",
+        "content": [
+          "One of the main reasons behind Intel’s lowered outlook is the fast growth of AI-focused data centers around the world. Companies that are embracing AI need a lot of processing power, so there is a high demand for complex processors capable of handling complex workloads.",
+          "Intel has long held the top spot in the central processing unit (CPU) market, and now is marketing those products as the essential building blocks for AI systems. GPUs might be the hardware of choice for many AI training workloads, but CPUs are still essential to orchestrate systems and power enterprise AI applications.",
+          "Industry analysts say the company has ridden the growth of “agentic AI” – where autonomous systems can code, do research and automate workflows. These new applications will be very demanding in computing resources and are driving demand for high performance server infrastructure. Intel’s data center and AI business is among the most watched areas as investors try to determine whether it can effectively compete in the growing AI hardware market. Intel is facing competition from rivals that have stronger positions in AI accelerators, and the increased demand for server chips presents an opportunity for Intel to regain its growth momentum.",
+          "The company also beefed up its investment in AI-related technology development as the company believes that the future of semiconductors will be closely tied to the adoption of artificial intelligence. Intel executives have cited the ongoing demand for AI to boost demand for computing power in cloud services, enterprise software and automation. But the competition is tough. Nvidia and AMD are slowly but surely increasing their AI computing footprint, particularly in the specialized AI accelerator chips. Intel’s challenge will be to demonstrate that its products can capture a large share of the fast-growing AI infrastructure market."
+        ]
+      },
+      {
+        "heading": "After Years of Semiconductor Woes, a Rebound in Earnings",
+        "content": [
+          "Intel’s latest earnings results are a big leap forward for a company that’s had a couple of rough years. The chip giant has faced production delays, increased competition and a shrinking share of the market in critical areas, prompting leaders to reorganize operations and reconsider the long-term strategy.",
+          "The company has tried to reinvent itself by increasing its manufacturing capacity, expanding its chip production and developing products for emerging technology markets. And artificial intelligence is the heart of this recovery strategy. The need for computing infrastructure is increasing rapidly. The strong guidance for the quarter indicates that Intel is on track to stabilize its business. Revenue growth in server chips has helped to offset weaker areas of the market such as slower growth in traditional personal computer demand.",
+          "Intel’s client computing business still brings in a lot of revenue, but the company’s future growth increasingly depends on higher-value markets such as AI servers, cloud infrastructure and advanced computing systems. These are areas in a better position in the long run as organisations invest in digital transformation and automation.",
+          "The earnings boost is also a bit of a relief to investors who have questioned Intel’s ability to effectively compete in today’s semiconductor landscape. If the firm can improve and at the same time increase its investments in AI, this can improve the perception of the future growth potential of the firm. Despite the good results, analysts said Intel still has plenty of challenges to face. Semiconductor business is still very competitive. Companies continue to race to make faster, more powerful chips. Intel has to maintain its momentum by consistently improving its product performance and manufacturing technology."
+        ]
+      },
+      {
+        "heading": "Intel to Up AI Spending in Chip War",
+        "content": [
+          "Intel also said it would spend more in coming years as it works to ramp up its AI and semiconductor capabilities after a strong forecast. The company says that continued investment is needed to keep up with growing demand for advanced computing hardware in the market. AI chip market has become one of the biggest technology battlegrounds. Nvidia is king today in many categories of AI accelerators but AMD and other semiconductor companies are also building their portfolios. Intel wants to leverage its existing CPU expertise to build products that will support a broader set of AI workloads.",
+          "The company’s investments also include upgrading manufacturing technology, expanding data center products and expanding its footprint in AI computing infrastructure. Intel is betting that these moves will allow it to be a bigger supplier to companies building next-gen AI systems. Semiconductor firms are battling to lay the groundwork for artificial intelligence, and the industry is undergoing a massive investment phase. Data centers require tremendous computing power, energy and specialized hardware, all of which are benefiting the industry’s chip makers.",
+          "How well Intel executes will determine the extent to which it can capitalise on this trend. Investors will want to see whether the company can continue to generate strong demand, improve profitability and successfully launch new generations of processors. There are some good things to take away from the latest earnings report, but Intel will need to keep pumping out good results to get back to where it was."
+        ]
+      },
+      {
+        "heading": "Intel Investors Look to Next Phase of AI Growth",
+        "content": [
+          "The chipmaker’s upbeat earnings guidance has raised hopes for the future, but investors want to see if the momentum can be sustained. Artificial intelligence is changing the way computer hardware is demanded, and the semiconductor industry is at an inflection point. Investors will be watching for signs over the next few quarters that growth from AI is becoming a sustainable revenue driver, not a temporary lift. Investors will be looking for signs of server chip demand, how manufacturing is progressing and how Intel stacks up against major AI hardware makers.",
+          "The broader AI market remains among the leading drivers of tech investment globally. With industries ramping up investment in AI systems, the availability of reliable and efficient computing solutions from semiconductor manufacturers could be a godsend. Intel’s latest results suggest the company is beginning to see the fruits of that transformation. Good news for the AI industry after years of uncertainty, thanks to better financial performance, increased investment in AI and higher demand for servers.",
+          "But the company’s long-term success will depend on its ability to continue to innovate and execute in a more competitive marketplace. The AI revolution has created a bonanza of opportunities, but also raised the stakes for chipmakers competing for supremacy. bIntel's latest earnings report is a big step in the right direction for the company. The goal is not just to dig itself out of the hole of past problems — it’s to try to be a big player in the next generation of AI-powered computing."
+        ]
+      }
+    ],
+    "internalLinks": [
+      {
+        "text": "MarketWatch: Intel earnings stock results Q2",
+        "url": "https://www.marketwatch.com/livecoverage/intel-earnings-stock-results-q2"
+      },
+      {
+        "text": "CNBC: Intel earnings report Q2 2026",
+        "url": "https://www.cnbc.com/2026/07/23/intel-intc-earnings-report-q2-2026.html"
+      },
+      {
+        "text": "Reuters: Intel forecasts upbeat quarterly revenue, profit on strong AI-driven server chip demand",
+        "url": "https://www.reuters.com/business/intel-forecasts-upbeat-quarterly-revenue-profit-strong-ai-driven-server-chip-2026-07-23/"
+      }
+    ]
   },
   {
     "category": "business",

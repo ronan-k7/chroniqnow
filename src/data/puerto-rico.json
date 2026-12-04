@@ -1,6 +1,61 @@
 [
   {
     "category": "puerto-rico",
+    "title": "Puerto Rico Adopts Five-Cent Rounding Rules for Cash Transactions",
+    "shortdescription": "Governor Jenniffer González signed legislation establishing uniform rounding for cash payments as the supply of one-cent coins gradually diminishes.",
+    "image": "/images/puerto-rico-law-242-cash-transaction-five-cent-rounding-penny.webp",
+    "slug": "puerto-rico-law-242-cash-transaction-five-cent-rounding-penny",
+    "date": "4th December 2026",
+    "author": "Antonio M. Davis",
+    "articleType": "longform",
+    "seoTitle": "Puerto Rico Adopts Five-Cent Rounding Rules for Cash Transactions",
+    "primaryKeyword": "Puerto Rico cash rounding law",
+    "secondaryKeywords": [
+      "Law 242-2026",
+      "penny production",
+      "cash payments Puerto Rico"
+    ],
+    "sections": [
+      {
+        "heading": "A common rule for cash purchases",
+        "content": [
+          "Puerto Rico Governor Jenniffer González signed Law 242-2026, establishing a uniform approach to rounding cash transactions to the nearest five cents, El Nuevo Día reported on December 3. Primera Hora and NotiCel also reported the enactment as part of a group of new laws.",
+          "The measure responds to the end of production of the one-cent coin. The legislation concerns how cash payments are settled, rather than declaring existing pennies invalid. NotiCel reported that the coins remain legal tender."
+        ]
+      },
+      {
+        "heading": "How the rounding works",
+        "content": [
+          "The rule applies to the total of a cash transaction. Amounts ending in one or two cents round toward zero on that five-cent interval; those ending in three or four cents round to five. The same principle applies between five and ten cents. Totals already ending in zero or five cents do not change.",
+          "For example, a final cash total of $12.42 would become $12.40, while $12.43 would become $12.45. These are illustrative examples, not reported purchases."
+        ]
+      },
+      {
+        "heading": "Electronic payments and taxes are different",
+        "content": [
+          "El Nuevo Día reported that electronic payments and other non-cash methods are excluded from rounding. In a mixed payment, the adjustment concerns the cash portion or cash change, according to the reported provisions.",
+          "Sales and use tax is calculated on the original transaction amount before rounding. This distinction is important for cash register configurations because the adjustment should not change the underlying calculation of tax."
+        ]
+      },
+      {
+        "heading": "What businesses and customers should watch",
+        "content": [
+          "The legislation calls for public information campaigns by the consumer affairs and treasury departments. Clear instructions will help shoppers understand why a cash payment can differ slightly from an electronic payment.",
+          "Retailers may need to review point-of-sale software and receipt presentation to apply the rule consistently. The December 3 reporting confirms the signing of the law; it does not establish that every business has already completed its implementation."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [El Nuevo Día — December 3 cash-rounding law report](https://www.elnuevodia.com/noticias/gobierno/notas/las-tiendas-se-quedan-sin-chavitos-jenniffer-gonzalez-firma-ley-que-permite-redondear-precios/)",
+          "• [Primera Hora — December 3 signed legislation report](https://www.primerahora.com/noticias/gobierno-politica/notas/gobernadora-firma-ley-que-acorta-la-espera-para-la-licencia-de-conducir-juvenil/)",
+          "• [NotiCel — December 3 legislative announcements](https://noticel.com/noticias/20261203/gobernadora-reduce-a-tres-meses-la-espera-para-obtener-licencia-de-conducir-juvenil/)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "puerto-rico",
     "title": "Puerto Rico Advanced Studies Center Faces Accreditation Withdrawal in March 2027",
     "shortdescription": "Middle States Commission on Higher Education announced the decision on December 1, with the institution retaining the right to appeal.",
     "image": "/images/puerto-rico-advanced-studies-center-middle-states-accreditation-withdrawal.webp",
@@ -190,7 +245,7 @@
       }
     ]
   },
-     {
+  {
     "category": "puerto-rico",
     "title": "Outrageous Government Conduct Allegations Demand Answers in the Wanda Vázquez Case",
     "shortdescription": "Questions about the investigation deserve examination after a prosecution that publicly placed a former governor under the shadow of bribery allegations.",
@@ -1293,5 +1348,4 @@
     "date": "6th March 2026",
     "author": "Antonio M. Davis"
   }
- 
 ]

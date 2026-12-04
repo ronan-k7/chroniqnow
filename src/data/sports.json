@@ -1,6 +1,61 @@
 [
   {
     "category": "sports",
+    "title": "Luka Dončić Records Historic 45-Point Triple-Double as Lakers Beat Pelicans",
+    "shortdescription": "The Lakers rallied for a 129–123 win in New Orleans on December 2 behind a historic all-round performance from Luka Dončić.",
+    "image": "/images/luka-doncic-45-point-triple-double-lakers-pelicans-comeback.webp",
+    "slug": "luka-doncic-45-point-triple-double-lakers-pelicans-comeback",
+    "date": "4th December 2026",
+    "author": "Kenneth M. Butts",
+    "articleType": "longform",
+    "seoTitle": "Luka Dončić Records Historic 45-Point Triple-Double as Lakers Beat Pelicans",
+    "primaryKeyword": "Luka Doncic triple-double",
+    "secondaryKeywords": [
+      "Los Angeles Lakers",
+      "New Orleans Pelicans",
+      "NBA results"
+    ],
+    "sections": [
+      {
+        "heading": "Los Angeles overturns a second-half deficit",
+        "content": [
+          "Luka Dončić led the Los Angeles Lakers to a 129–123 victory over the New Orleans Pelicans on Wednesday, December 2. The NBA and Associated Press reported the result on December 3, highlighting a performance that combined scoring, playmaking and defensive contributions.",
+          "Dončić finished with 45 points, 12 rebounds, 11 assists, five steals and seven three-point baskets. Los Angeles recovered from a 13-point deficit during the second half."
+        ]
+      },
+      {
+        "heading": "The fourth quarter changes the result",
+        "content": [
+          "New Orleans held a four-point advantage when Dončić returned after a brief fourth-quarter rest, according to the Associated Press. His scoring and passing helped the Lakers turn the deficit into a lead.",
+          "The Lakers outscored the Pelicans 37–25 in the final quarter. Ziaire Williams contributed 20 points, while Austin Reaves finished with 19, according to the Reuters-distributed game report. The comeback depended on contributions beyond the leading scorer."
+        ]
+      },
+      {
+        "heading": "Why the numbers were historic",
+        "content": [
+          "The NBA highlighted Dončić as the first player to record a 45-point triple-double while also making at least five steals and five three-point shots in the same game. AP noted another distinction: he had previously produced a game with at least 45 points, 10 rebounds, 10 assists and five steals in December 2025.",
+          "A triple-double requires reaching double figures in three statistical categories. Combining it with a high scoring total and multiple steals adds another dimension to an already unusual performance."
+        ]
+      },
+      {
+        "heading": "One result in a longer season",
+        "content": [
+          "The victory illustrates how a team can recover when its primary creator contributes in several ways during decisive possessions. It also demonstrates why evaluating the game only by points scored would omit important parts of the performance.",
+          "For New Orleans, the final-quarter swing was decisive despite the team building a second-half advantage. The result is a single regular-season game, not a prediction of either team’s final standing."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [NBA — official December 3 recap](https://www.nba.com/news/starting-5-december-3-2026)",
+          "• [Associated Press via East Idaho News — December 3 game report](https://www.eastidahonews.com/2026/12/luka-doncic-achieves-an-nba-first-with-his-45-point-triple-double-as-the-lakers-beat-the-pelicans/)",
+          "• [Reuters — game report](https://www.reuters.com/sports/basketball/luka-doncic-delivers-45-point-triple-double-lakers-rally-past-pelicans--flm-2026-12-03/)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "sports",
     "title": "Major League Baseball Begins Lockout After Labor Negotiations Fail",
     "shortdescription": "MLB halted player transactions on December 2 after failing to reach a new collective bargaining agreement with the players’ union.",
     "image": "/images/major-league-baseball-lockout-players-union-salary-cap-labor-dispute.webp",
