@@ -1,6 +1,53 @@
 [
   {
     "category": "world",
+    "title": "Israel’s Eisenkot Announces Proposed Government Ahead of Parliamentary Vote",
+    "shortdescription": "Opposition leader Gadi Eisenkot notified Israel’s president that he had formed a proposed government, but parliamentary approval remains outstanding.",
+    "image": "/images/israel-eisenkot-proposed-government-knesset-vote.webp",
+    "slug": "israel-eisenkot-proposed-government-knesset-vote",
+    "date": "7th December 2026",
+    "author": "Arthur A. Johnson",
+    "articleType": "longform",
+    "seoTitle": "Israel’s Eisenkot Announces Proposed Government Ahead of Parliamentary Vote",
+    "primaryKeyword": "Israel government formation",
+    "secondaryKeywords": [
+      "Gadi Eisenkot",
+      "Knesset",
+      "Benjamin Netanyahu"
+    ],
+    "sections": [
+      {
+        "heading": "Coalition announcement follows October election",
+        "content": [
+          "Israeli opposition leader Gadi Eisenkot announced on December 6 that he had assembled a government to submit for parliamentary approval. He informed President Isaac Herzog shortly before the deadline for his attempt to form a coalition. The announcement follows the October 27 election, which did not deliver a clear parliamentary majority to either political camp.",
+          "Herzog had given Eisenkot the initial opportunity to build a government. The proposed arrangement is intended to replace the administration led by Benjamin Netanyahu, but the transfer of power has not yet taken place."
+        ]
+      },
+      {
+        "heading": "Negotiations continue before the vote",
+        "content": [
+          "Associated Press reported that Eisenkot had secured agreements with parties controlling 47 parliamentary seats as of Sunday, below the 61 required for a majority. His proposed government could consequently depend on support or abstentions from other factions, including Arab-led parties.",
+          "Eisenkot said discussions with additional parties would continue, including negotiations with ultra-Orthodox groups. Netanyahu opposed the prospect of reliance on Arab-led parties and indicated that he would continue challenging the proposed arrangement."
+        ]
+      },
+      {
+        "heading": "Parliamentary approval is the next step",
+        "content": [
+          "The Knesset must vote on the proposed government within seven days of the notification, according to AP. If parliament approves it, the swearing-in process can proceed. If Eisenkot cannot obtain the necessary support, Netanyahu could receive an opportunity to try to assemble another government.",
+          "Further elections remain possible if neither side succeeds. The distinction between announcing a coalition and winning parliamentary confidence is central to the present situation: the political negotiations have advanced, but the identity of the next government is not yet settled."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Associated Press — coalition announcement](https://apnews.com/article/7b8a0feab90305813016c9265ea93165)",
+          "• [Associated Press via ABC News — December 6 report and parliamentary process](https://abcnews.com/International/wireStory/israeli-opposition-leader-gadi-eisenkot-formed-new-government-138700480)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "world",
     "title": "Haitian and Salvadoran Forces Report Recovery of Key Infrastructure Near Port-au-Prince",
     "shortdescription": "Haitian authorities and El Salvador reported progress in Carrefour on December 3, as efforts to restore public security continued.",
     "image": "/images/haiti-el-salvador-forces-recover-infrastructure-carrefour-port-au-prince.webp",

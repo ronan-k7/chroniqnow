@@ -1,6 +1,54 @@
 [
   {
     "category": "sports",
+    "title": "Georgia Leads 12-Team College Football Playoff as Four Teams Earn Byes",
+    "shortdescription": "The selection committee announced its final 2026 rankings on December 6, with Georgia, Utah, Notre Dame and Wake Forest advancing directly to the quarterfinals.",
+    "image": "/images/college-football-playoff-2026-georgia-top-seed-bracket.webp",
+    "slug": "college-football-playoff-2026-georgia-top-seed-bracket",
+    "date": "7th December 2026",
+    "author": "Kenneth M. Butts",
+    "articleType": "longform",
+    "seoTitle": "Georgia Leads 12-Team College Football Playoff as Four Teams Earn Byes",
+    "primaryKeyword": "2026 College Football Playoff",
+    "secondaryKeywords": [
+      "Georgia Bulldogs",
+      "CFP bracket",
+      "college football rankings"
+    ],
+    "sections": [
+      {
+        "heading": "Georgia takes the top seed",
+        "content": [
+          "The College Football Playoff selection committee released its final rankings on December 6, confirming the twelve teams that will compete for the national championship. Georgia, which finished with a 12–1 record, is the top seed. Undefeated Utah is second, followed by Notre Dame and Wake Forest.",
+          "The first four seeds receive a bye into the quarterfinals. Associated Press reported that Wake Forest climbed into that group after defeating Miami in the Atlantic Coast Conference championship game."
+        ]
+      },
+      {
+        "heading": "First-round matchups confirmed",
+        "content": [
+          "The opening round begins December 18 with ninth-seeded Indiana travelling to eighth-seeded BYU. The following day, Tennessee hosts Iowa, Texas hosts Boise State, and Miami hosts Texas Tech. These games will determine the four remaining quarterfinal participants.",
+          "Boise State entered as the designated qualifier from the eligible group of conferences outside the four major conferences. Southern California and Alabama, ranked twelfth and thirteenth respectively by the committee, were not included in the playoff field. The final ranking and the playoff seeding are therefore not identical."
+        ]
+      },
+      {
+        "heading": "The route to the championship",
+        "content": [
+          "According to the published schedule, Utah will meet the Miami–Texas Tech winner in the Fiesta Bowl on December 30. On January 1, Notre Dame, Georgia and Wake Forest play their quarterfinals in the Cotton, Peach and Rose bowls respectively.",
+          "The semifinals are scheduled for January 14 and 15, with the championship game set for January 25 at Allegiant Stadium in Las Vegas. The bracket establishes the route to the title, but the top four seeds must still win their quarterfinals to remain in contention."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [College Football Playoff — official selection committee rankings](https://collegefootballplayoff.com/news/2026/12/6/rankings)",
+          "• [NCAA — official bracket and schedule](https://www.ncaa.com/news/football/article/2026-12-06/college-football-playoff-bracket-schedule-rankings-seeds)",
+          "• [Associated Press via NFL.com — selection report](https://amp.nfl.com/news/college-football-playoff-2026-georgia-utah-notre-dame-wake-forest)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "sports",
     "title": "Luka Dončić Records Historic 45-Point Triple-Double as Lakers Beat Pelicans",
     "shortdescription": "The Lakers rallied for a 129–123 win in New Orleans on December 2 behind a historic all-round performance from Luka Dončić.",
     "image": "/images/luka-doncic-45-point-triple-double-lakers-pelicans-comeback.webp",
@@ -2081,35 +2129,5 @@
     "slug": "nfl-2026-schedule-australia-melbourne-patriots-seahawks",
     "date": "15th may 2026",
     "author": "Hope M. Pender"
-  },
-  {
-    "category": "sports",
-    "title": "Neymar's Brazil World Cup hopes hit after poor Santos display",
-    "shortdescription": "Neymar’s World Cup hopes with Brazil face uncertainty after a quiet performance for Santos against Corinthians ahead of Carlo Ancelotti naming his squad.",
-    "description": "Neymar's road to the World Cup got much harder as he played poorly for Santos in a 1-1 home tie against rival Corinthians in a Brazilian league match on Sunday.Neymar played his last game before Brazil coach Carlo Ancelotti names his team for two important friendly on Monday.With 79 goals, Neymar is Brazil's all-time leading scorer.Brazil's games against France and Croatia in the United States will be the last two games before Ancelotti picks his final World Cup roster in May. The World Cup runs from June 11 to July 19.Neymar, who is 34 years old, played well against Corinthians after missing a game that the Brazil coach went to.In the 19th minute of the game on Sunday at the Vila Belmiro Stadium, Memphis Depay scored the first goal for Corinthians. Four minutes later, Gabriel Barbosa tied the game.Neymar's finest chance in the game on Sunday was a header in the second half that just missed. The Santos striker had trouble dribbling and didn't fire at the goal.The club reported that two people from Brazil's soccer association were at the game in Santos.After the encounter in Santos, a sad Neymar told reporters, I want to go back to the national team and play in the World Cup, but that's not up to me. I will always cheer for Brazil, no matter where I am. Ancelotti has declared that he will only take players who are completely healthy to the tournament in the US, Mexico, and Canada. He has also said that some players don't need to be tested, which means that Neymar still has a chance of reaching the final team even if he isn't named for the next two friendlies.In October 2023, Neymar hurt his ACL and had to have another knee surgery in December. He has only featured in less than 10 games for Santos this year, but he has also shown signs of what he could still do for Brazil.He scored twice in a 2-1 win over Vasco da Gama in the Brazilian league in February, which put him in the top 10 of Santos club's all-time leading scorers.Fans of Neymar are worried that his choice to skip a match against Mirassol on Tuesday, which was another game in the Brazilian league, would have kept him from playing in his fourth straight World Cup.Reports from local news outlets indicated that Ancelotti didn't find out that the striker wasn't going to play until a few hours before the game at the 19,000-seat José Maria de Campos Maia Stadium.",
-    "image": "/images/neymar-brazil-world-cup-hopes-santos-corinthians-performance.webp",
-    "slug": "neymar-brazil-world-cup-hopes-santos-corinthians-performance",
-    "date": "16th march 2026",
-    "author": "Hope M. Pender"
-  },
-  {
-    "category": "sports",
-    "title": "U.S. Advances to World Cup Round of 32 After Dominant Win Over Australia",
-    "shortdescription": "The United States national soccer team secured a spot in the Round of 32 at the 2026 FIFA World Cup with a strong 2–0 victory over Australia.",
-    "description": "SEATTLE — The United States marched into the World Cup knockout stage with a composed 2-0 win over Australia on Friday, riding an early own goal and an Alex Freeman header to a second straight victory that rendered their final group game a formality.Just as they had in their 4-1 win over Paraguay, the Americans benefited from an opponent’s defensive error to open the scoring. Cameron Burgess turned the ball into his own net in the 11th minute after Folarin Balogun surged down the left and aimed a cross toward Ricardo Pepi, who was deputizing for the absent Christian Pulisic.Freeman doubled the lead just before halftime, nodding into an empty net after Sergino Dest’s blocked shot looped over stranded goalkeeper Patrick Beach. The goal was initially disallowed for offside but awarded following a VAR review, sending the U.S. bench spilling onto the pitch.“It was surreal … obviously at first it was disallowed so I was kind of anxious when it went to VAR,” Freeman said. “It was so emotional for me because you dream of this moment.”\n\nThe victory moved the co-hosts to six points and guaranteed a place in the Round of 32 with a game to spare. The U.S. will face Turkey on Thursday in Los Angeles, where coach Mauricio Pochettino expects to have Pulisic available. “But if we want to win the competition, we need the whole team. And all the players need to be important,” Pochettino said.\n\nAustralia, who beat Turkey 2-0 in their opener, made a double halftime substitution, bringing on Nestory Irankunda and Connor Metcalfe after dropping both from the starting lineup. The Socceroos improved marginally but rarely threatened, with Harry Souttar missing a late chance that could have made for a tense finish.\n\n“I don’t know if it was the occasion, but we looked sluggish, heavy-legged,” Australia coach Tony Popovic said. “I think the players showed how good they are in the second half, but obviously at this level you can’t give away that much in the first.”\n\nThe U.S. will top Group D if Turkey fail to beat Paraguay later Friday. Australia remain second on three points and next face Paraguay in San Francisco.",
-    "image": "/images/us-australia-world-cup-round-of-32-2026.webp",
-    "slug": "us-advances-world-cup-round-32-win-australia",
-    "date": "20th june 2026",
-    "author": "Antonio M. Davis"
-  },
-  {
-    "category": "sports",
-    "title": "Euro 2025: In-Depth Team Previews, Predictions, and Players to Watch",
-    "shortdescription": "As Euro 2025 approaches, we break down each participating nation with tactical previews, predicted performance, and key players who could define the tournament across Europe this summer.",
-    "description": "The countdown to UEFA Euro 2025 has officially begun, and excitement is building across the continent as 24 of Europe’s finest national teams gear up for one of the sport’s most prestigious tournaments. From perennial favorites to dark horses, every squad arrives with unique strengths, tactical systems, and stars ready to shine.\n\nThis comprehensive guide offers a team-by-team breakdown of the contenders, analyzing their chances, formations, managers, and the key players who could make or break their campaign.\n\n### Group A: Host Nation and Historical Giants\n\n#### Germany\n**Prediction:** Semifinalists  \n**Key Player:** Florian Wirtz  \nWith home advantage and a youthful squad led by Julian Nagelsmann, Germany enters the tournament rejuvenated. Wirtz’s creativity and Joshua Kimmich’s control in midfield will be essential. Look out for Kai Havertz in a potential false nine role.\n\n#### Poland\n**Prediction:** Group Stage Exit  \n**Key Player:** Robert Lewandowski  \nPoland has attacking power but defensive vulnerabilities. Lewandowski’s leadership and goals are crucial, but lack of midfield dynamism could cost them against bigger teams.\n\n#### Scotland\n**Prediction:** Round of 16  \n**Key Player:** Andy Robertson  \nScotland continues its upward trajectory under Steve Clarke. The team’s 3-5-2 setup allows fullbacks like Robertson and Nathan Patterson to dominate the flanks.\n\n#### Austria\n**Prediction:** Group Stage Exit  \n**Key Player:** Marcel Sabitzer  \nDespite tactical discipline, Austria lacks elite firepower. Their fate hinges on Sabitzer’s performances in midfield.\n\n---\n\n### Group B: Technical Talent and Tactical Brilliance\n\n#### Spain\n**Prediction:** Finalists  \n**Key Player:** Pedri  \nSpain’s new generation, featuring Pedri, Gavi, and Nico Williams, brings flair and pressing intensity. Luis de la Fuente has molded a balanced team capable of going deep.\n\n#### Croatia\n**Prediction:** Quarterfinals  \n**Key Player:** Luka Modrić  \nPossibly Modrić’s final tournament. Croatia’s midfield remains elite, but aging defenders could be exposed against quicker sides.\n\n#### Norway\n**Prediction:** Round of 16  \n**Key Player:** Erling Haaland  \nNorway finally qualified, thanks to Haaland and Ødegaard. Their attack is formidable, but defensive frailties could be their undoing.\n\n#### Georgia\n**Prediction:** Group Stage Exit  \n**Key Player:** Khvicha Kvaratskhelia  \nEuro debutants with flair but little experience. Kvaratskhelia offers sparks, but overall depth is lacking.\n\n---\n\n### Group C: Defenders and Contenders\n\n#### England\n**Prediction:** Champions  \n**Key Player:** Jude Bellingham  \nEngland boasts its strongest squad in decades. Gareth Southgate has finally found midfield balance with Bellingham, Rice, and Foden. Harry Kane remains the focal point.\n\n#### Denmark\n**Prediction:** Quarterfinals  \n**Key Player:** Christian Eriksen  \nWell-drilled and composed. Eriksen orchestrates while Højbjerg anchors. Expect a high work rate and tough pressing game.\n\n#### Czech Republic\n**Prediction:** Group Stage Exit  \n**Key Player:** Patrik Schick  \nSchick will need to recapture his Euro 2020 form. Midfield lacks depth, which could hurt against top-tier opposition.\n\n#### Slovakia\n**Prediction:** Group Stage Exit  \n**Key Player:** Milan Škriniar  \nSolid defensively, but goal-scoring issues persist. Škriniar will have to marshal the back line under pressure.\n\n---\n\n### Group D: Firepower and Flair\n\n#### France\n**Prediction:** Semifinalists  \n**Key Player:** Kylian Mbappé  \nDepth in every position. With Mbappé, Griezmann, and Camavinga, France can dominate any opponent. The challenge lies in chemistry and Deschamps’ tactical conservatism.\n\n#### Netherlands\n**Prediction:** Quarterfinals  \n**Key Player:** Cody Gakpo  \nKoeman’s side plays attractive football. Defensive strength and creative wingers like Gakpo and Simons could carry them far.\n\n#### Serbia\n**Prediction:** Round of 16  \n**Key Player:** Dušan Vlahović  \nPowerful forward line and a physical midfield, but often inconsistent under pressure.\n\n#### Switzerland\n**Prediction:** Group Stage Exit  \n**Key Player:** Granit Xhaka  \nReliable but unspectacular. Switzerland’s aging core may struggle to cope with youthful, dynamic opponents.\n\n---\n\n### Group E: Underdogs and Emerging Powers\n\n#### Italy\n**Prediction:** Quarterfinals  \n**Key Player:** Federico Chiesa  \nReigning champions in transition. Luciano Spalletti is steering a tactical overhaul, with Chiesa and Barella pivotal in attack.\n\n#### Ukraine\n**Prediction:** Round of 16  \n**Key Player:** Mykhailo Mudryk  \nEnergetic and inspired. Ukraine will lean on Mudryk’s pace and Zinchenko’s experience to navigate the group.\n\n#### Romania\n**Prediction:** Group Stage Exit  \n**Key Player:** Dennis Man  \nHard-working but limited in firepower. Romania could spring a surprise but lacks proven match-winners.\n\n#### Albania\n**Prediction:** Group Stage Exit  \n**Key Player:** Kristjan Asllani  \nMidfield-driven side with strong team cohesion but limited scoring options.\n\n---\n\n### Group F: Heavyweights and Hopefuls\n\n#### Portugal\n**Prediction:** Final Four  \n**Key Player:** Bernardo Silva  \nRonaldo’s role may diminish, but Portugal’s depth is frightening. João Félix, Rafael Leão, and Bruno Fernandes provide plenty of attacking avenues.\n\n#### Belgium\n**Prediction:** Round of 16  \n**Key Player:** Jeremy Doku  \nThe golden generation has faded. New faces like Doku and Onana must now carry the load.\n\n#### Turkey\n**Prediction:** Round of 16  \n**Key Player:** Hakan Çalhanoğlu  \nTechnically gifted midfield. Defensive lapses could cost them unless addressed early.\n\n#### Iceland\n**Prediction:** Group Stage Exit  \n**Key Player:** Albert Guðmundsson  \nFallen from 2016 heights. Youthful squad lacks tournament experience.\n\n---\n\n### Top Player to Watch\n**Jude Bellingham (England)** – Already world-class at 21, Bellingham’s dynamism, maturity, and leadership could be the defining difference.\n\n### Golden Boot Contenders\n- Harry Kane (England)  \n- Kylian Mbappé (France)  \n- Erling Haaland (Norway)  \n- Álvaro Morata (Spain)  \n\n### Breakout Stars\n- Florian Wirtz (Germany)  \n- Xavi Simons (Netherlands)  \n- Nico Williams (Spain)  \n- Rasmus Højlund (Denmark)  \n\n### Final Prediction\nEngland to defeat Spain in a tightly contested final, with Jude Bellingham lifting the Player of the Tournament award.\n\n### Closing Thoughts\nEuro 2025 promises to be a spectacle of tactical variety, generational talent, and national pride. While traditional powers like Germany, France, and Italy aim to reclaim continental supremacy, newer challengers like Norway, Ukraine, and Turkey seek to disrupt the hierarchy. With the tournament spanning iconic stadiums across Europe, expect electric atmospheres, upsets, and unforgettable moments.\n\nThe next generation of European football is here — and Euro 2025 is their stage.",
-    "image": "/images/euro-2025-team-previews-key-players-predictions.webp",
-    "slug": "euro-2025-team-previews-key-players-predictions",
-    "date": "07th july 2025",
-    "author": "Chelsea M. Wheatley"
   }
 ]

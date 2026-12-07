@@ -1,6 +1,53 @@
 [
   {
     "category": "puerto-rico",
+    "title": "Puerto Rico’s Main Airport Plans New Shops, Seating and Boarding Bridges",
+    "shortdescription": "Aerostar Airport Holdings has outlined the next phase of improvements at Luis Muñoz Marín International Airport, including passenger facilities and boarding infrastructure.",
+    "image": "/images/puerto-rico-san-juan-airport-modernization-plans.webp",
+    "slug": "puerto-rico-san-juan-airport-modernization-plans",
+    "date": "7th December 2026",
+    "author": "Antonio M. Davis",
+    "articleType": "longform",
+    "seoTitle": "Puerto Rico’s Main Airport Plans New Shops, Seating and Boarding Bridges",
+    "primaryKeyword": "Puerto Rico airport modernization",
+    "secondaryKeywords": [
+      "Luis Muñoz Marín International Airport",
+      "Aerostar Airport Holdings",
+      "San Juan airport"
+    ],
+    "sections": [
+      {
+        "heading": "A new phase of terminal modernization",
+        "content": [
+          "Puerto Rico’s Luis Muñoz Marín International Airport is preparing for another round of facility upgrades. In a December 6 interview reported by El Nuevo Día, airport operator Aerostar Airport Holdings outlined improvements planned for the next five years.",
+          "The plans include changes to seating and waiting areas, additional retail options and replacement of passenger boarding bridges. El Nuevo Día reported that Aerostar has invested approximately $488 million in airport improvements since assuming operations in 2013. That figure describes past investment, rather than the budget for the newly outlined work."
+        ]
+      },
+      {
+        "heading": "Parking capacity is also being addressed",
+        "content": [
+          "The terminal plans follow a separate announcement in November concerning a new multilevel parking facility. El Nuevo Día reported on November 10 that Aerostar had signed a construction contract for a $173 million structure intended to add 2,600 parking spaces. The reported construction period was approximately 39 months.",
+          "The parking project responds to increasing demand for vehicle access as passenger traffic grows. It should be distinguished from the new passenger-area improvements, which address the experience within the airport itself."
+        ]
+      },
+      {
+        "heading": "What passengers can expect from the plans",
+        "content": [
+          "Boarding bridges connect terminal gates to aircraft, while seating and commercial areas support travellers during the time they spend at the airport. Replacing or renovating these facilities at an operating airport generally requires coordination with airlines and other airport users.",
+          "The December 6 report describes a programme of future improvements, not facilities that have all already opened. Specific opening dates for individual shops and waiting areas were not established in the accessible report. The airport’s subsequent construction announcements will be important for understanding the timing of each change."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [El Nuevo Día — December 6 airport modernization report](https://www.elnuevodia.com/english/business/story/new-stores-waiting-areas-and-boarding-bridges-whats-changing-at-luis-munoz-marin-international-airport/)",
+          "• [El Nuevo Día — November 10 parking project report](https://www.elnuevodia.com/negocios/turismo/notas/el-aeropuerto-luis-munoz-marin-tendra-un-nuevo-estacionamiento-multipisos/)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "puerto-rico",
     "title": "Puerto Rico Adopts Five-Cent Rounding Rules for Cash Transactions",
     "shortdescription": "Governor Jenniffer González signed legislation establishing uniform rounding for cash payments as the supply of one-cent coins gradually diminishes.",
     "image": "/images/puerto-rico-law-242-cash-transaction-five-cent-rounding-penny.webp",
