@@ -9,33 +9,27 @@ import Footer from "@/components/Footer";
 import LoadMoreArticles from "@/components/LoadMoreArticles";
 import type { Article } from "@/types/homepage";
 import type { Metadata } from "next";
+import { getArticlesBySection } from "@/lib/readAlljsonfiles";
+import { categories, categoryLabel } from "@/lib/categories";
+import ArticleLabel from "@/components/ArticleLabel";
+import SectionTopics from "@/components/SectionTopics";
 
 /* ─────────────────────────────────────────────────────────────────────────────
    HELPERS
 ───────────────────────────────────────────────────────────────────────────── */
 
-function safeISOString(value: string | undefined | null): string {
-  if (!value) return new Date().toISOString();
-  const d = new Date(articleTimestamp(value));
-  return isNaN(d.getTime()) ? new Date().toISOString() : d.toISOString();
+function safeISOString(value: string | undefined | null): string | undefined {
+  const timestamp = articleTimestamp(value);
+  return Number.isFinite(timestamp) ? new Date(timestamp).toISOString() : undefined;
 }
 
 function capitalize(slug: string) {
-  return slug
-    .replace(/-/g, " ")
-    .replace(/\b\w/g, (c) => c.toUpperCase());
+  return categoryLabel(slug);
 }
 
 async function loadArticles(category: string): Promise<Article[] | null> {
-  const dataPath = path.join(process.cwd(), "src", "data", `${category}.json`);
-  try {
-    const raw = await fs.readFile(dataPath, "utf8");
-    const data = JSON.parse(raw) as Article[];
-    // Pre-sort articles by date so metadata and page content always match
-    return data.sort(newestFirst);
-  } catch {
-    return null;
-  }
+  if (!categories.some((item) => item.slug === category)) return null;
+  return getArticlesBySection(category);
 }
 
 /* ─────────────────────────────────────────────────────────────────────────────
@@ -57,7 +51,7 @@ function FeaturedCard({
 }) {
   return (
     <Link
-      href={`/${category}/${article.slug}`}
+      href={`/${article.category}/${article.slug}/`}
       title={article.title}
       className={`group flex flex-col h-full bg-white shadow-md hover:shadow-lg transition ${className}`}
     >
@@ -73,6 +67,7 @@ function FeaturedCard({
         />
       </div>
       <div className="p-4 sm:p-6">
+        <ArticleLabel article={article} />
         <h2 className="text-xl sm:text-2xl font-bold leading-snug mb-3 group-hover:text-red-600 transition">
           {article.title}
         </h2>
@@ -104,7 +99,7 @@ function SmallCard({
 }) {
   return (
     <Link
-      href={`/${category}/${article.slug}`}
+      href={`/${article.category}/${article.slug}/`}
       title={article.title}
       className={`group flex sm:flex-col h-full bg-white shadow-sm hover:shadow-md transition ${className}`}
     >
@@ -119,6 +114,7 @@ function SmallCard({
         />
       </div>
       <div className="min-w-0 flex-1 p-3 sm:p-4">
+        <ArticleLabel article={article} />
         <h3 className="text-sm sm:text-[15px] font-bold leading-snug line-clamp-5 group-hover:text-red-600 transition">
           {article.title}
         </h3>
@@ -137,7 +133,7 @@ function ListCard({
 }) {
   return (
     <Link
-      href={`/${category}/${article.slug}`}
+      href={`/${article.category}/${article.slug}/`}
       title={article.title}
       className="group flex gap-3 sm:gap-4 items-center bg-white shadow-sm hover:bg-gray-50 transition p-2"
     >
@@ -200,9 +196,9 @@ export async function generateMetadata({
   const latest = articles[0];
   const ogImage =
     latest?.image ?? "https://www.chroniqnow.com/images/chroniq-now-logo.webp";
-  const title = `${capitalized} News – Chroniq Now: Global ${capitalized} Headlines`;
+  const title = `${capitalized} News and Analysis`;
   const description = `Get the latest ${capitalized} news from Chroniq Now — breaking updates and in-depth analysis on global ${capitalized.toLowerCase()} developments.`;
-  const canonical = `/${category}`;
+  const canonical = `/${category}/`;
 
   return {
     // FIX #2: metadataBase must always be set here (also add to root layout.tsx)
@@ -253,7 +249,7 @@ export default async function CategoryPage({
   const bottomArticles = pageArticles.slice(7);
 
   const capitalized = capitalize(category);
-  const canonical = `https://www.chroniqnow.com/${category}`;
+  const canonical = `https://www.chroniqnow.com/${category}/`;
 
   /* ── Structured Data ── */
   const collectionPageJsonLd = {
@@ -292,7 +288,7 @@ export default async function CategoryPage({
     itemListElement: pageArticles.map((article, index) => ({
       "@type": "ListItem",
       position: index + 1,
-      url: `https://www.chroniqnow.com/${category}/${article.slug}`,
+      url: `https://www.chroniqnow.com/${article.category}/${article.slug}/`,
       name: article.title,
       // FIX #4: Add datePublished to each item for richer structured data
       datePublished: safeISOString(article.date),
@@ -354,6 +350,8 @@ export default async function CategoryPage({
           </p>
         </section>
 
+        {category === "business" && <SectionTopics articles={articles} />}
+
         {/* ── TOP STORIES (one responsive layout for every screen size) ──
               < sm      : featured, then 2 compact cards, then compact list
               sm – lg   : featured full width, 2 cards side by side, list in 2 cols
@@ -406,7 +404,7 @@ export default async function CategoryPage({
               {bottomArticles.map((item) => (
                 <Link
                   key={item.slug}
-                  href={`/${category}/${item.slug}`}
+                  href={`/${item.category}/${item.slug}/`}
                   title={item.title}
                   className="group"
                 >
@@ -420,6 +418,7 @@ export default async function CategoryPage({
                       style={imgPos(item.imagePosition)}
                     />
                   </div>
+                  <ArticleLabel article={item} />
                   <h3 className="font-bold text-base leading-snug line-clamp-4 group-hover:text-red-600 transition">
                     {item.title}
                   </h3>

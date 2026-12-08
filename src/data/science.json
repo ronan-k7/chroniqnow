@@ -1,12 +1,60 @@
 [
   {
     "category": "science",
+    "title": "NASA Unveils First Images From Nancy Grace Roman Space Telescope",
+    "shortdescription": "NASA released seven early views from its Roman telescope on December 7, demonstrating its wide-field infrared imaging capability.",
+    "image": "/images/nasa-roman-space-telescope-first-images-december-2026.webp",
+    "slug": "nasa-roman-space-telescope-first-images-december-2026",
+    "date": "8th December 2026",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "NASA Unveils First Images From Nancy Grace Roman Space Telescope",
+    "primaryKeyword": "Roman Space Telescope first images",
+    "secondaryKeywords": [
+      "NASA",
+      "Carina Nebula",
+      "dark energy"
+    ],
+    "sections": [
+      {
+        "heading": "Seven views reveal the observatory’s capabilities",
+        "content": [
+          "NASA released the first images from the Nancy Grace Roman Space Telescope on December 7, presenting the results at the American Geophysical Union meeting in San Francisco. The early observations encompass star-forming regions, neighbouring galaxies and more distant galaxy clusters. NASA described the release as a demonstration of the observatory’s ability to survey large areas of the sky at high resolution.",
+          "The collection includes views of the Carina and Orion nebulae as well as the central region of the Milky Way. The images provide an early look at the types of astronomical targets the telescope will study."
+        ]
+      },
+      {
+        "heading": "Why wide-field infrared imaging is useful",
+        "content": [
+          "Roman is designed to capture expansive regions of the sky in infrared wavelengths. This makes it useful for studying dusty stellar environments and obtaining large samples of astronomical objects for comparison. Rather than concentrating exclusively on one narrow target at a time, the observatory can gather broad surveys that complement observations by other telescopes.",
+          "A preview observation centred on the distant galaxy cluster Abell 3128 illustrates the range of its imaging capability. Space.com reported that the released view contains thousands of galaxies, providing a glimpse of the much larger surveys planned during the mission."
+        ]
+      },
+      {
+        "heading": "From early images to scientific measurements",
+        "content": [
+          "The mission is intended to investigate questions involving dark energy, dark matter and planets outside the solar system. Repeated observations will also help researchers study changes in astronomical objects over time. These scientific goals will require sustained measurements and analysis beyond the initial image release.",
+          "The pictures are therefore a milestone in the mission rather than evidence that its major scientific questions have been answered. Future survey data will allow astronomers to test models and compare populations across the regions Roman observes."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [NASA — official first-image release](https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/)",
+          "• [Associated Press — first pictures](https://apnews.com/article/roman-space-telescope-nasa-stars-0168a7b1b98840cdd6f7f073f278fd6c)",
+          "• [Space.com — details of individual observations](https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "science",
     "title": "Gaia Data Reveals 23 Previously Undetected Dormant Black Holes",
     "shortdescription": "ESA’s latest stellar survey has expanded the known Gaia population of dormant black holes and revealed a remarkably nearby example.",
     "image": "/images/gaia-data-reveals-23-dormant-black-holes.webp",
     "slug": "gaia-data-reveals-23-dormant-black-holes",
     "date": "7th December 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Gaia Data Reveals 23 Previously Undetected Dormant Black Holes",
     "primaryKeyword": "Gaia dormant black holes",
@@ -53,7 +101,7 @@
     "image": "/images/nasa-europa-clipper-earth-gravity-assist-flyby-jupiter-icy-moon.webp",
     "slug": "nasa-europa-clipper-earth-gravity-assist-flyby-jupiter-icy-moon",
     "date": "4th December 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "NASA’s Europa Clipper Uses Earth Flyby to Continue Its Journey to Jupiter",
     "primaryKeyword": "Europa Clipper Earth flyby",
@@ -108,7 +156,7 @@
     "image": "/images/nasa-funded-protein-study-ancient-earth-atmospheric-oxygen-evolution.webp",
     "slug": "nasa-funded-protein-study-ancient-earth-atmospheric-oxygen-evolution",
     "date": "3rd December 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "NASA-Funded Study Traces Ancient Oxygen Changes Through Modern Protein Chemistry",
     "primaryKeyword": "Earth oxygen history proteins",
@@ -154,7 +202,7 @@
     "image": "/images/nasa-swot-satellite-el-nino-kelvin-waves-california-coastal-flooding.webp",
     "slug": "nasa-swot-satellite-el-nino-kelvin-waves-california-coastal-flooding",
     "date": "3rd December 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "NASA Satellite Maps El Niño-Driven Kelvin Waves Along California’s Coast",
     "primaryKeyword": "NASA SWOT Kelvin waves",
@@ -201,7 +249,7 @@
     "image": "/images/el-nino-record-heat-threatens-4000-vertebrate-species-global-biodiversity.webp",
     "slug": "el-nino-record-heat-threatens-4000-vertebrate-species-global-biodiversity",
     "date": "2nd December 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "El Niño Could Expose More Than 4,000 Species to Record Heat, Study Finds",
     "primaryKeyword": "El Nino biodiversity risk",
@@ -247,7 +295,7 @@
     "image": "/images/parasitic-nematodes-independent-evolution-caltech-bacteria-insect-research.webp",
     "slug": "parasitic-nematodes-independent-evolution-caltech-bacteria-insect-research",
     "date": "2nd December 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Caltech Study Reveals How Parasitic Roundworms Independently Evolved Similar Lifestyles",
     "primaryKeyword": "parasitic nematode evolution",
@@ -294,7 +342,7 @@
     "image": "/images/voyager-1-one-light-day-from-earth-nasa-2026.webp",
     "slug": "voyager-1-reaches-one-light-day-from-earth-nasa-milestone-data-glitch-2026",
     "date": "25th November 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Voyager 1 Reaches One Light-Day From Earth as Data Glitch Persists",
     "primaryKeyword": "Voyager 1 one light-day",
@@ -390,7 +438,7 @@
     "image": "/images/esa-hera-first-close-up-didymos-asteroid-dart-2026.webp",
     "slug": "esa-hera-first-close-up-didymos-asteroid-nasa-dart-impact-site-2026",
     "date": "17th November 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "ESA Hera Sends First Close-Up Image of Didymos Asteroid System",
     "primaryKeyword": "ESA Hera Didymos first image",
@@ -488,7 +536,7 @@
     "image": "/images/nasa-swift-observatory-reentry-2026.webp",
     "slug": "nasa-swift-observatory-reenters-earth-atmosphere-gamma-ray-mission-ends-2026",
     "date": "10th November 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "NASA Swift Observatory Re-Enters Atmosphere After Nearly 22 Years",
     "primaryKeyword": "NASA Swift observatory re-entry",
@@ -581,7 +629,7 @@
     "image": "/images/birdsong-pleasant-human-ear-study-acoustic-qualities-2026.webp",
     "slug": "birdsong-pleasant-human-ear-study-acoustic-qualities-2026",
     "date": "19th September 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Scientists Identify the Birdsong Qualities Humans Find Most Pleasant",
     "primaryKeyword": "pleasant birdsong study",
@@ -663,7 +711,7 @@
     "image": "/images/denisovan-fossil-discovery-china-2026.webp",
     "slug": "denisovan-forearm-bone-china-fossil-discovery-2026",
     "date": "10th September 2026",
-    "author": "Chelsea M. Wheatley",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Ancient Denisovan Fossil Discovery in China Reveals New Clues About Mysterious Human Ancestors",
     "primaryKeyword": "Denisovan fossil China",
@@ -747,7 +795,7 @@
     "image": "/images/nasa-roman-space-telescope-launch-2026.webp",
     "slug": "nasa-roman-space-telescope-launch-dark-energy-exoplanets-2026",
     "date": "31st August 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "NASA Launches Roman Space Telescope to Explore Dark Energy, Exoplanets and the Hidden Universe",
     "primaryKeyword": "Roman Space Telescope launch",
@@ -850,7 +898,7 @@
     "image": "/images/narwhal-tusk-xray-discovery-2026.webp",
     "slug": "narwhal-tusk-double-spiral-x-ray-discovery-2026",
     "date": "19th August 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Scientists Reveal Hidden Double Spiral Inside Narwhal Tusks Using Advanced X-Rays",
     "primaryKeyword": "narwhal tusk double spiral",
@@ -925,7 +973,7 @@
     "image": "/images/spacex-rocket-crash-moon-2026.webp",
     "slug": "spacex-rocket-crash-moon-impact-site-south-korean-orbiter",
     "date": "7th August 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "South Korean Lunar Orbiter Reveals SpaceX Rocket Crash Site on Moon After Historic Impact",
     "primaryKeyword": "SpaceX rocket crash Moon",
@@ -1003,7 +1051,7 @@
     "image": "/images/nasa-tess-tatooine-planets-star-wars-day-binary-star-discovery.webp",
     "slug": "nasa-tess-tatooine-planets-star-wars-day-binary-star-discovery",
     "date": "4th May 2026",
-    "author": "Hope M. Pender"
+    "author": "Chroniq Now Editorial Desk"
   },
   {
     "category": "science",
@@ -1013,7 +1061,7 @@
     "image": "/images/asteroid-2026-jh2-close-flyby-earth-may-2026.webp",
     "slug": "asteroid-2026-jh2-close-flyby-earth-may-2026",
     "date": "18th May 2026",
-    "author": "Antonio M. Davis"
+    "author": "Chroniq Now Editorial Desk"
   },
   {
     "category": "science",
@@ -1023,7 +1071,7 @@
     "image": "/images/un-climate-report-warns-next-five-years-heat-records-2026.webp",
     "slug": "un-climate-report-warns-next-five-years-heat-records-2026",
     "date": "2nd June 2026",
-    "author": "Antonio M. Davis"
+    "author": "Chroniq Now Editorial Desk"
   },
   {
     "category": "science",
@@ -1032,7 +1080,7 @@
     "image": "/images/spacex-falcon-9-36th-flight-record-2026.webp",
     "slug": "spacex-falcon-9-booster-36th-launch-reuse-record-starlink-2026",
     "date": "9th July 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "SpaceX Falcon 9 Sets New Reuse Record With 36th Flight of Same Booster",
     "primaryKeyword": "SpaceX Falcon 9 reuse record",
@@ -1142,7 +1190,7 @@
     "image": "/images/nasa-artemis-ii-sls-rocket-launchpad-april-liftoff.webp",
     "slug": "nasa-artemis-ii-sls-rocket-launchpad-april-liftoff",
     "date": "27th March 2026",
-    "author": "Chelsea M. Wheatley"
+    "author": "Chroniq Now Editorial Desk"
   },
   {
     "category": "science",
@@ -1152,7 +1200,7 @@
     "image": "/images/nasa-artemis-iii-crew-2028.webp",
     "slug": "nasa-artemis-iii-crew-announced-2028-landing",
     "date": "10th June 2026",
-    "author": "Jennifer Albright"
+    "author": "Chroniq Now Editorial Desk"
   },
   {
     "category": "science",
@@ -1162,7 +1210,7 @@
     "image": "/images/ocean-observatory-lawmakers-pushback-2026.webp",
     "slug": "lawmakers-push-back-ocean-observatory-dismantling",
     "date": "18th June 2026",
-    "author": "Kenneth M. Butts"
+    "author": "Chroniq Now Editorial Desk"
   },
   {
     "category": "science",
@@ -1172,7 +1220,7 @@
     "image": "/images/blue-origin-launch-pad-rebuild-new-glenn-2026.webp",
     "slug": "blue-origin-rebuilds-launch-pad-new-glenn-explosion",
     "date": "19th June 2026",
-    "author": "Kenneth M. Butts"
+    "author": "Chroniq Now Editorial Desk"
   },
   {
     "category": "science",
@@ -1182,7 +1230,7 @@
     "image": "/images/netflix-nasa-space-partnership-content.webp",
     "slug": "netflix-nasa-space-partnership-content",
     "date": "08th july 2025",
-    "author": "Hope M. Pender"
+    "author": "Chroniq Now Editorial Desk"
   },
   {
     "category": "science",
@@ -1192,7 +1240,7 @@
     "image": "/images/rubin-observatory-largest-digital-camera-first-images.webp",
     "slug": "rubin-observatory-largest-digital-camera-first-images",
     "date": "06th july 2025",
-    "author": "Chelsea M. Wheatley"
+    "author": "Chroniq Now Editorial Desk"
   },
   {
     "category": "science",
@@ -1202,7 +1250,7 @@
     "image": "/images/bogong-moth-celestial-navigation-stars-migration.webp",
     "slug": "bogong-moth-celestial-navigation-stars-migration",
     "date": "05th july 2025",
-    "author": "Arthur A. Johnson"
+    "author": "Chroniq Now Editorial Desk"
   },
   {
     "category": "science",
@@ -1212,6 +1260,6 @@
     "image": "/images/spacex-rocket-test-explosion-texas.webp",
     "slug": "spacex-rocket-test-explosion-texas",
     "date": "05th july 2025",
-    "author": "Arthur A. Johnson"
+    "author": "Chroniq Now Editorial Desk"
   }
 ]

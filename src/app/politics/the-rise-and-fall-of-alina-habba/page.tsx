@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { EDITORIAL_DESK_NAME, EDITORIAL_DESK_URL, editorialDeskStructuredData } from "@/lib/authors";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import NytCoverageCard, { hasNytCoverage } from "@/components/NytCoverageCard";
@@ -27,7 +28,7 @@ const page = {
     "The Rise and Fall of Alina Habba: From Trump’s Trusted Lawyer to a Career Under Pressure",
   summary:
     "Alina Habba’s rise in American politics was anything but ordinary. In just a few years, she went from working as a private attorney to becoming one of Donald Trump’s most recognisable legal allies. But the same political connections that helped bring her success also placed her under growing public and legal scrutiny.",
-  author: "Jennifer Albright", // change to the real author name
+  author: EDITORIAL_DESK_NAME,
   publishedISO: "2026-11-21", // change to the real publish date
   displayDate: "November 21, 2026",
   // Photo already on the site (also used by another Habba article).
@@ -372,7 +373,7 @@ function ArticleLayout({
                 By{" "}
                 <Link
                   title="go to author page"
-                  href="/our-team"
+                  href={EDITORIAL_DESK_URL}
                   className="font-bold text-gray-900 hover:text-red-600"
                 >
                   {article.author}
@@ -607,14 +608,17 @@ const SITE = "https://www.chroniqnow.com";
 const PAGE_URL = `${SITE}/${CATEGORY}/${page.slug}/`;
 
 export const metadata: Metadata = {
+  authors: [{ name: EDITORIAL_DESK_NAME, url: EDITORIAL_DESK_URL }],
   title: page.title,
   description: page.summary,
   alternates: { canonical: PAGE_URL },
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
   openGraph: {
     title: page.title,
     description: page.summary,
     url: PAGE_URL,
     type: "article",
+    authors: [EDITORIAL_DESK_URL],
     publishedTime: page.publishedISO,
     images: [`${SITE}${page.image}`],
   },
@@ -659,7 +663,7 @@ export default function RiseAndFallOfAlinaHabbaPage() {
 
   const newsArticleJsonLd = {
     "@context": "https://schema.org",
-    "@type": "NewsArticle",
+    "@type": "Article",
     "@id": `${PAGE_URL}#article`,
     headline: page.title,
     description: page.summary,
@@ -673,7 +677,7 @@ export default function RiseAndFallOfAlinaHabbaPage() {
     },
     datePublished: page.publishedISO,
     dateModified: page.publishedISO,
-    author: { "@type": "Person", name: page.author, url: `${SITE}/our-team` },
+    author: editorialDeskStructuredData(),
     publisher: {
       "@type": "Organization",
       "@id": `${SITE}/#organization`,

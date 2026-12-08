@@ -1,12 +1,60 @@
 [
   {
     "category": "world",
+    "title": "UK Sets May 2027 Start Date for Under-16 Social Media Restrictions",
+    "shortdescription": "The British government says covered social media services will need to prevent access by children under 16 from May 26, 2027.",
+    "image": "/images/uk-under-16-social-media-ban-may-2027-start-date.webp",
+    "slug": "uk-under-16-social-media-ban-may-2027-start-date",
+    "date": "8th December 2026",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "UK Sets May 2027 Start Date for Under-16 Social Media Restrictions",
+    "primaryKeyword": "UK under-16 social media ban",
+    "secondaryKeywords": [
+      "Ofcom",
+      "online child safety",
+      "age verification"
+    ],
+    "sections": [
+      {
+        "heading": "A timetable for the new restrictions",
+        "content": [
+          "The British government announced on December 7 that its social media restrictions for children younger than 16 would take effect on May 26, 2027. The announcement provides a timetable for platforms and families before the new measures begin. Reuters reported that services built around continuous feeds and algorithms intended to encourage engagement are among the expected targets.",
+          "The restriction is not already in force. Ofcom is expected to publish the definitive list of covered services earlier in May, so the platforms mentioned in the announcement should be understood as expected inclusions rather than the final regulatory list."
+        ]
+      },
+      {
+        "heading": "Which online services may be affected",
+        "content": [
+          "The government expects major social networks and video platforms to fall within the rules, including Instagram, YouTube, Snapchat and TikTok. Reuters also identified Discord and Pinterest as likely inclusions. Al Jazeera reported that features such as autoplay and personalised recommendations are relevant to the scope of the restrictions.",
+          "The government has distinguished social networking services from some primarily educational, health-related and music services. This means the measure should not be described as a blanket prohibition on internet use by children."
+        ]
+      },
+      {
+        "heading": "What happens before enforcement",
+        "content": [
+          "Covered platforms will be responsible for introducing age checks that prevent underage access. Ofcom will oversee enforcement; the government also announced additional resources for the regulator funded through industry fees.",
+          "The practical questions for the coming months include how age checks will operate, how companies will handle users’ information and which services appear in the final list. Families and providers should distinguish the announced implementation date from the detailed compliance rules that Ofcom will publish before enforcement begins."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Reuters — UK announcement, December 7](https://www.reuters.com/business/media-telecom/britains-sweeping-social-media-ban-under-16s-begin-may-2027-2026-12-07/)",
+          "• [Reuters via Yahoo — expected scope and exceptions](https://finance.yahoo.com/news/britains-sweeping-social-media-ban-223227417.html)",
+          "• [Al Jazeera/AFP — enforcement details](https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "world",
     "title": "Israel’s Eisenkot Announces Proposed Government Ahead of Parliamentary Vote",
     "shortdescription": "Opposition leader Gadi Eisenkot notified Israel’s president that he had formed a proposed government, but parliamentary approval remains outstanding.",
     "image": "/images/israel-eisenkot-proposed-government-knesset-vote.webp",
     "slug": "israel-eisenkot-proposed-government-knesset-vote",
     "date": "7th December 2026",
-    "author": "Arthur A. Johnson",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Israel’s Eisenkot Announces Proposed Government Ahead of Parliamentary Vote",
     "primaryKeyword": "Israel government formation",
@@ -53,7 +101,7 @@
     "image": "/images/haiti-el-salvador-forces-recover-infrastructure-carrefour-port-au-prince.webp",
     "slug": "haiti-el-salvador-forces-recover-infrastructure-carrefour-port-au-prince",
     "date": "4th December 2026",
-    "author": "Arthur A. Johnson",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Haitian and Salvadoran Forces Report Recovery of Key Infrastructure Near Port-au-Prince",
     "primaryKeyword": "Haiti Carrefour security operation",
@@ -100,7 +148,7 @@
     "image": "/images/uae-withdraws-sudan-quad-peace-mediation-ceasefire-disagreement.webp",
     "slug": "uae-withdraws-sudan-quad-peace-mediation-ceasefire-disagreement",
     "date": "3rd December 2026",
-    "author": "Arthur A. Johnson",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "UAE Withdraws From Sudan Peace Group Amid Disagreement Over Ceasefire Approach",
     "primaryKeyword": "UAE Sudan Quad withdrawal",
@@ -147,7 +195,7 @@
     "image": "/images/uk-trade-unions-oppose-heathrow-third-runway-expansion-plans.webp",
     "slug": "uk-trade-unions-oppose-heathrow-third-runway-expansion-plans",
     "date": "3rd December 2026",
-    "author": "Chelsea M. Wheatley",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Five UK Trade Unions Call for Heathrow Third Runway Plans to Be Dropped",
     "primaryKeyword": "Heathrow third runway opposition",
@@ -192,7 +240,7 @@
     "image": "/images/marco-rubio-nato-meeting-ukraine-war-european-security-concerns.webp",
     "slug": "marco-rubio-nato-meeting-ukraine-war-european-security-concerns",
     "date": "2nd December 2026",
-    "author": "Arthur A. Johnson",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Marco Rubio Heads to NATO Talks as Ukraine Support Strains US–Europe Relations",
     "primaryKeyword": "Marco Rubio NATO meeting",
@@ -238,7 +286,7 @@
     "image": "/images/gaza-ceasefire-stabilization-force-pilot-deployment-humanitarian-concerns.webp",
     "slug": "gaza-ceasefire-stabilization-force-pilot-deployment-humanitarian-concerns",
     "date": "2nd December 2026",
-    "author": "Chelsea M. Wheatley",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Gaza Faces Renewed Violence as Foreign Stabilization Force Plans Advance",
     "primaryKeyword": "Gaza stabilization force",
@@ -285,7 +333,7 @@
     "image": "/images/trump-xi-putin-shenzhen-apec-trilateral-summit-2026.webp",
     "slug": "trump-xi-putin-shenzhen-apec-trilateral-summit-nuclear-talks-2026",
     "date": "19th November 2026",
-    "author": "Jennifer Albright",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Trump, Xi, Putin Meet at APEC in Shenzhen: What to Know",
     "primaryKeyword": "Trump Xi Putin Shenzhen summit",
@@ -376,7 +424,7 @@
     "image": "/images/trump-weighs-new-iran-strikes-netanyahu-air-campaign-2026.webp",
     "slug": "trump-weighs-new-iran-strikes-netanyahu-four-to-seven-day-campaign-2026",
     "date": "19th November 2026",
-    "author": "Kenneth M. Butts",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Trump Weighs New Iran Strikes as Israel Presses for Air Campaign",
     "primaryKeyword": "Trump weighs new Iran strikes",
@@ -469,7 +517,7 @@
     "image": "/images/ukraine-russia-abu-dhabi-talks-prisoner-swap-europe-seat-2026.webp",
     "slug": "ukraine-russia-talks-prisoner-exchange-europe-seat-coalition-meeting-2026",
     "date": "18th November 2026",
-    "author": "Antonio M. Davis",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Ukraine Talks: Prisoner Swap Agreed, No Breakthrough on Peace",
     "primaryKeyword": "Ukraine Russia prisoner exchange talks",
@@ -563,7 +611,7 @@
     "image": "/images/bank-indonesia-raises-rate-6-percent-defend-rupiah-2026.webp",
     "slug": "bank-indonesia-raises-rate-6-percent-defend-rupiah-fed-hike-expectations-2026",
     "date": "18th November 2026",
-    "author": "Arthur A. Johnson",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Bank Indonesia Hikes Rate to 6% to Defend Rupiah Amid Fed Fears",
     "primaryKeyword": "Bank Indonesia raises rate to 6%",
@@ -652,7 +700,7 @@
     "image": "/images/pope-leo-xiv-ends-south-america-tour-lima-mass-2026.webp",
     "slug": "pope-leo-xiv-ends-south-america-tour-peru-farewell-mass-2026",
     "date": "17th November 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Pope Leo Ends South America Tour With Mass for 1.5 Million",
     "primaryKeyword": "Pope Leo XIV South America tour",

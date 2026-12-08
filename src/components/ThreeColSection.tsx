@@ -1,4 +1,6 @@
 import Image from "next/image";
+import { categoryLabel } from "@/lib/categories";
+import ArticleLabel from "@/components/ArticleLabel";
 import Link from "next/link";
 import { Article } from "@/types/homepage";
 
@@ -24,7 +26,7 @@ export default function ThreeColSection({ data }: ThreeColSectionProps) {
                 title={`${col.category} news`}
               >
                 <h2 className="text-2xl sm:text-3xl uppercase text-red-600 mb-6 text-center lg:text-left">
-                  {col.category.toUpperCase()}
+                  {categoryLabel(col.category).toUpperCase()}
                 </h2>
               </Link>
 
@@ -33,7 +35,7 @@ export default function ThreeColSection({ data }: ThreeColSectionProps) {
                   <Link
                     title={article.title}
                     key={article.slug + index}
-                    href={`/${col.category.toLowerCase()}/${article.slug}/`}
+                    href={`/${article.category}/${article.slug}/`}
                     className="
                       flex items-center
                       h-28 lg:h-34
@@ -54,6 +56,7 @@ export default function ThreeColSection({ data }: ThreeColSectionProps) {
                     </div>
 
                     <div className="flex-1 px-4">
+                      <ArticleLabel article={article} />
                       <h3 className="text-base font-bold line-clamp-3 leading-snug tracking-tight">
                         {article.title}
                       </h3>
@@ -65,11 +68,11 @@ export default function ThreeColSection({ data }: ThreeColSectionProps) {
               {/* mobile-only “More” button under each column */}
               <div className="mt-6 block lg:hidden">
                 <Link
-                  title={`More ${col.category.toUpperCase()} news`}
+                  title={`More ${categoryLabel(col.category).toUpperCase()} news`}
                   href={`/${col.category.toLowerCase()}/`}
                   className="block w-full text-center py-2 border border-red-600 rounded uppercase text-red-600"
                 >
-                  More {col.category.toUpperCase()}
+                  More {categoryLabel(col.category).toUpperCase()}
                 </Link>
               </div>
             </div>
@@ -81,11 +84,11 @@ export default function ThreeColSection({ data }: ThreeColSectionProps) {
           {data.slice(0, 3).map((col) => (
             <Link
               key={col.category}
-              title={`More ${col.category.toUpperCase()} news`}
+              title={`More ${categoryLabel(col.category).toUpperCase()} news`}
               href={`/${col.category.toLowerCase()}/`}
               className="text-center py-2 border border-red-600 rounded uppercase text-red-600"
             >
-              More {col.category.toUpperCase()}
+              More {categoryLabel(col.category).toUpperCase()}
             </Link>
           ))}
         </div>

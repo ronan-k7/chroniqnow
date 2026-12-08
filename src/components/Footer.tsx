@@ -5,9 +5,9 @@ type FooterLink = { href: string; label: string; title: string };
 
 const mainLinks: FooterLink[] = [
   { href: "/", label: "HOME", title: "Home" },
-  { href: "/business", label: "BUSINESS", title: "Business" },
+  { href: "/business", label: "BUSINESS & ECONOMY", title: "Business & Economy" },
   { href: "/health", label: "HEALTH", title: "Health" },
-  { href: "/politics", label: "POLITICS", title: "Politics" },
+  { href: "/politics", label: "U.S. & POLITICS", title: "U.S. & Politics" },
   { href: "/world", label: "WORLD", title: "World" },
   { href: "/science", label: "SCIENCE", title: "Science" },
   { href: "/sports", label: "SPORTS", title: "Sports" },

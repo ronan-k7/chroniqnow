@@ -1,133 +1,66 @@
-import type { Metadata } from "next";
 import Link from "next/link";
-import Script from "next/script";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
+import PublisherPage, { publisherPageMetadata } from "@/components/PublisherPage";
+import { publisher } from "@/lib/publisher";
 
 export const dynamic = "force-static";
+const title = "Our source methodology";
+const description = "The sourcing and verification standards for Chroniq Now articles: primary records, clear attribution, evidence limits, expert review and a fair opportunity to respond.";
+export const metadata = publisherPageMetadata("source-methodology", title, description);
 
-export const metadata: Metadata = {
-  title: "Our Source Methodology – Chroniq Now",
-  description:
-    "Chroniq Now’s source methodology outlines our rigorous standards for sourcing, verification, and handling of anonymous sources and documents.",
-  alternates: { canonical: "https://www.chroniqnow.com/source-methodology" },
-  openGraph: {
-    title: "Our Source Methodology",
-    description:
-      "How we source, verify, and handle anonymous sources and documents.",
-    url: "https://www.chroniqnow.com/source-methodology",
-    type: "website",
+const sections = [
+  {
+    title: "Start with a traceable source",
+    paragraphs: [
+      "An article should identify the records, interviews, datasets or published reporting on which its central claims depend. Primary sources include court filings, agency releases, research papers, company disclosures and direct interviews. A link to a homepage or a search result does not replace a link to the specific source.",
+      "The reporter or editor should inspect the source itself, record its date and distinguish an original document from someone else's description of it. Where access is restricted or a document has not been examined, the article must state that limitation and avoid claiming independent verification.",
+    ],
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "Our Source Methodology",
-    description:
-      "How we source, verify, and handle anonymous sources and documents.",
+  {
+    title: "Attribute secondary reporting and explain the contribution",
+    paragraphs: [
+      "When information comes from another publication, identify that publication and link to its report. A summary of another outlet's reporting must not be described as an exclusive, an interview conducted by Chroniq Now or an original investigation.",
+      "Editors should ask what the article contributes for the reader: checked documents, relevant local context, a transparent calculation, a comparison of records or a clearly explained uncertainty. Rephrasing a source or adding length alone does not provide that contribution.",
+    ],
   },
-};
+  {
+    title: "Check documents, quotations and data",
+    paragraphs: [
+      "Confirm the issuing body, date, version and relevant passage of a document. A court filing may contain a party's allegation; it is not a judicial finding. A company statement is evidence of the company's position, not independent proof of every claim in that statement.",
+      "Quotation marks are reserved for words checked against an identifiable recording, transcript, document or published source. Summaries and paraphrases should be written without quotation marks. Calculations should retain units, denominators, dates and a reproducible explanation, including revisions or missing observations where relevant.",
+    ],
+  },
+  {
+    title: "Health and science coverage",
+    paragraphs: [
+      "Coverage should identify the original study or public-health source and distinguish a preprint, observational study, controlled trial, regulatory decision and expert opinion. Articles should describe material limitations, study population, funding and conflicts when relevant to the claim.",
+      "Do not describe an article as medically reviewed unless a named, appropriately qualified reviewer has reviewed it and their role is stated. Credentials and specialist experience must be checked before being presented as evidence of expertise. Health reporting should not turn preliminary findings into personal treatment advice.",
+    ],
+  },
+  {
+    title: "Sensitive allegations and anonymous sources",
+    paragraphs: [
+      "Before publication, an editor should assess the evidence for each material allegation, its public-interest relevance and the likely harm of an error. Record the source's access to the information and any relevant interest in the story. Unnamed sources require an editorial reason for anonymity and corroboration appropriate to the seriousness of the claim.",
+      "Give affected people or organizations the substance of the allegations and a reasonable opportunity to respond. Record the request and deadline, reflect any relevant response fairly, and say that no response was received only when a request was actually made. Do not invent outreach, interviews or quotations.",
+    ],
+  },
+  {
+    title: "Make the evidence limits visible",
+    paragraphs: [
+      "An article should distinguish facts established by the cited material, disputed claims, the writer's interpretation and questions that remain unanswered. An Analysis, Opinion or Investigation label does not make an unsupported factual allegation acceptable.",
+      "If an essential claim cannot be supported, the editor should remove that claim, narrow the article to what can be established, or hold the article for review. Pages with unresolved editorial concerns should not be promoted as current straight news. Corrections should explain material changes and preserve the original publication date.",
+    ],
+  },
+];
 
 export default function SourceMethodologyPage() {
   return (
-    <>
-      <Script
-        id="source-methodology-jsonld"
-        type="application/ld+json"
-        strategy="afterInteractive"
-      >
-        {JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "AboutPage",
-          url: "https://www.chroniqnow.com/source-methodology",
-          name: "Our Source Methodology",
-          description:
-            "Chroniq Now’s source methodology outlines our rigorous standards for sourcing, verification, and handling of anonymous sources and documents.",
-          publisher: { "@id": "https://www.chroniqnow.com/#newsorg" },
-        })}
-      </Script>
-      <div className="bg-white min-h-screen overflow-x-hidden">
-        <Navbar />
-        <header className="px-4 sm:px-6 lg:px-8 pt-12 sm:pt-16 pb-8 sm:pb-12">
-          <div className="mx-auto w-full max-w-6xl">
-            <span className="inline-flex items-center gap-2 rounded-full border border-neutral-200 bg-white px-3 py-1 text-xs sm:text-[13px] font-medium text-neutral-700">
-              Methodology
-            </span>
-            <h1 className="mt-4 text-balance text-3xl sm:text-5xl md:text-6xl font-extrabold leading-tight tracking-tight">
-              Our Source Methodology
-            </h1>
-            <p className="mt-4 max-w-3xl text-pretty text-neutral-700 text-base sm:text-lg md:text-[1.15rem] leading-relaxed">
-              Chroniq Now aims to show readers how each article is constructed: what information is directly sourced, what originates from public records, and where interpretation begins.
-            </p>
-          </div>
-        </header>
-
-        <main className="px-4 sm:px-6 lg:px-8 pb-24">
-          <article className="mx-auto w-full max-w-6xl">
-            <section className="rounded-2xl border border-neutral-200 bg-white p-6 sm:p-8 space-y-6">
-              <div>
-                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight">How Reporting Begins</h2>
-                <p className="mt-4 text-base sm:text-[1.05rem] md:text-lg leading-relaxed text-neutral-800">
-                  Our editorial process starts with verifiable material rather than recycled summaries. Starting points include official records, court filings, regulatory disclosures, corporate statements, direct interviews, and public datasets. When direct verification is incomplete, our reporters narrow their language accordingly.
-                </p>
-              </div>
-
-              <div className="my-8 h-px w-full bg-neutral-200" />
-
-              <div>
-                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight">Source Hierarchy and Verification</h2>
-                <p className="mt-4 text-base sm:text-[1.05rem] md:text-lg leading-relaxed text-neutral-800">
-                  Whenever possible, we prioritise primary documents and firsthand sourcing over tertiary summaries. Official records and direct statements carry more weight than unattributed repetition. Claims from any source are still subject to rigorous checking.
-                </p>
-                <ul className="mt-4 list-disc pl-6 text-base sm:text-[1.05rem] md:text-lg leading-relaxed text-neutral-800 space-y-2">
-                  <li>Primary records and firsthand sourcing are preferred.</li>
-                  <li>Secondary reporting may be used but never presented as certainty when unconfirmed.</li>
-                  <li>Financial figures or legal details must be verified against the underlying document when feasible.</li>
-                </ul>
-              </div>
-
-              <div className="my-8 h-px w-full bg-neutral-200" />
-
-              <div>
-                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight">Anonymous Sources and Background Information</h2>
-                <p className="mt-4 text-base sm:text-[1.05rem] md:text-lg leading-relaxed text-neutral-800">
-                  Anonymity is used only when the information serves the public interest and cannot be responsibly obtained on the record. The newsroom must understand the source's identity and evaluate their motive, access, and reliability before granting anonymity.
-                </p>
-              </div>
-
-              <div className="my-8 h-px w-full bg-neutral-200" />
-
-              <div>
-                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight">Documents, Media, and Data</h2>
-                <p className="mt-4 text-base sm:text-[1.05rem] md:text-lg leading-relaxed text-neutral-800">
-                  Documents, screenshots, audio, and data extracts are reviewed carefully. We verify provenance, timing, and authenticity. A document's existence does not automatically prove the broadest possible claim.
-                </p>
-              </div>
-
-              <div className="my-8 h-px w-full bg-neutral-200" />
-
-              <div>
-                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight">Source Notes, Attribution, and Links</h2>
-                <p className="mt-4 text-base sm:text-[1.05rem] md:text-lg leading-relaxed text-neutral-800">
-                  For trust‑sensitive reporting, Chroniq Now may include source notes or primary links so readers can inspect the public record themselves. Attribution is specific enough to understand where key information originated.
-                </p>
-              </div>
-
-              <div className="my-8 h-px w-full bg-neutral-200" />
-
-              <div>
-                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight">How We Treat Uncertainty and Change</h2>
-                <ul className="mt-4 list-disc pl-6 text-base sm:text-[1.05rem] md:text-lg leading-relaxed text-neutral-800 space-y-2">
-                  <li>We do not convert uncertainty into certainty for headline effect.</li>
-                  <li>We clearly distinguish analysis from assertion.</li>
-                  <li>We update wording when better sourcing becomes available.</li>
-                </ul>
-              </div>
-            </section>
-
-            <div className="mt-10" />
-          </article>
-        </main>
-        <Footer />
-      </div>
-    </>
+    <PublisherPage slug="source-methodology" title={title} description={description} kicker="Sourcing and verification">
+      <p className="max-w-4xl leading-relaxed text-neutral-700">These are the standards expected of new and revised articles. They are not a claim that every item in the archive has completed the same review. Article-specific sourcing and any review notices remain relevant.</p>
+      {sections.map((section) => <section key={section.title} className="rounded-2xl border border-neutral-200 bg-white p-5 sm:p-8"><h2 className="text-xl font-bold sm:text-2xl">{section.title}</h2>{section.paragraphs.map((paragraph) => <p key={paragraph} className="mt-4 leading-relaxed text-neutral-700">{paragraph}</p>)}</section>)}
+      <section className="rounded-2xl border border-red-100 bg-red-50 p-5 sm:p-8">
+        <h2 className="text-xl font-bold">Raise a sourcing concern</h2>
+        <p className="mt-3 leading-relaxed text-neutral-700">Email <a href={`mailto:${publisher.correctionsEmail}`} className="break-words font-medium text-red-800 underline">{publisher.correctionsEmail}</a> with the article URL, the statement in question and supporting documents or links. Read the <Link href="/correction-policy/" className="font-medium text-red-800 underline">correction policy</Link> and <Link href="/right-of-reply-policy/" className="font-medium text-red-800 underline">right-of-reply policy</Link> for further details.</p>
+      </section>
+    </PublisherPage>
   );
 }

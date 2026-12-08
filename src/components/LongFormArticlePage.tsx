@@ -2,6 +2,9 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { EDITORIAL_DESK_URL } from "@/lib/authors";
+import { articleSection, categoryLabel as sectionLabel } from "@/lib/categories";
+import type { EditorialFields } from "@/types/homepage";
 import { useState } from "react";
 
 /* ─────────────────────────────────────────────────────────────────────────────
@@ -40,7 +43,7 @@ export interface InternalLink {
   url: string;
 }
 
-export interface LongFormArticleData {
+export interface LongFormArticleData extends EditorialFields {
   category: string;
   title: string;
   shortdescription: string;
@@ -391,6 +394,13 @@ export default function LongFormArticlePage({
   const capitalize = (text: string) =>
     text.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
 
+  const legacyLayout = [
+    "ryan-marin-enjoys-life-with-bancredito-funds-and-others",
+    "natalia-zequeira-ocif-investigation-croqueta-fee-allied-aaa",
+  ].includes(article.slug);
+  const displaySection = legacyLayout ? article.category : articleSection(article);
+  const displaySectionLabel = legacyLayout ? capitalize(article.category) : sectionLabel(displaySection);
+
   return (
     <main className="w-full px-2 pt-4 pb-6 sm:px-20 sm:pt-4 sm:pb-6">
       {/* ── Breadcrumb + Byline ─────────────────────────────────────────── */}
@@ -409,10 +419,10 @@ export default function LongFormArticlePage({
             <li>
               <Link
                 title={`${article.category} news`}
-                href={`/${article.category}/`}
+                href={`/${displaySection}/`}
                 className="text-red-600 hover:underline"
               >
-                {article.category.replace(/-/g, " ").toUpperCase()}
+                {displaySectionLabel.toUpperCase()}
               </Link>
             </li>
             <li aria-hidden="true" className="mx-1">»</li>
@@ -421,7 +431,7 @@ export default function LongFormArticlePage({
         </nav>
 
         <div className="flex flex-wrap items-center gap-3">
-          <Link title="go to author page" href="/our-team">
+          <Link title="go to author page" href={EDITORIAL_DESK_URL}>
             <span className="font-medium text-sm text-gray-600">{article.author}</span>
           </Link>
           {displayDate && (
@@ -538,13 +548,13 @@ export default function LongFormArticlePage({
       {moreArticles.length > 0 && (
         <section className="mt-12 w-full pb-3">
           <h2 className="text-2xl font-semibold mb-6">
-            More in {capitalize(article.category)}
+            More in {displaySectionLabel}
           </h2>
           <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {moreArticles.map((item) => (
               <li key={item.slug}>
                 <Link
-                  href={`/${article.category}/${item.slug}/`}
+                  href={`/${item.category}/${item.slug}/`}
                   className="block shadow-sm hover:bg-gray-50 transition h-full"
                 >
                   <div className="w-full h-48 overflow-hidden">

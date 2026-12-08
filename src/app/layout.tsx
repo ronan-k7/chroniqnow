@@ -19,11 +19,11 @@ export const metadata: Metadata = {
 
   title: {
     template: "%s | Chroniq Now",
-    default: "Chroniq Now | Breaking Global News and Headlines Daily",
+    default: "Chroniq Now | News, Context and Analysis",
   },
 
   description:
-    "Chroniq Now delivers breaking news, in-depth analysis, and up-to-the-minute coverage of global events.",
+    "Chroniq Now publishes news and analysis across business, politics, world affairs, health, science, sports, technology and Puerto Rico.",
 
   // GOOGLE SEARCH CONSOLE VERIFICATION
   verification: {

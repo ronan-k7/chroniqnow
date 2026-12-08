@@ -2,8 +2,11 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import ArticleLabel from "@/components/ArticleLabel";
+import type { EditorialFields } from "@/types/homepage";
 
-export type Article = {
+export type Article = EditorialFields & {
+  category: string;
   id: string;
   slug: string;
   title: string;
@@ -22,12 +25,12 @@ export default function LoadMoreArticles({ articles, category }: Props) {
   return (
     <section className="mt-12">
       {/* mobile: one-per-row */}
-      <div className="block sm:hidden space-y-4">
+      <div className="block sm:hidden space-y-4 text-left">
         {toShow.map((item) => (
           <Link
             key={item.id}
             title={item.title}
-            href={`/${category}/${item.slug}/`}
+            href={`/${item.category}/${item.slug}/`}
             className="flex items-center overflow-hidden shadow-sm hover:shadow-lg transition-shadow"
           >
             <div className="relative w-24 h-24 flex-shrink-0">
@@ -40,6 +43,7 @@ export default function LoadMoreArticles({ articles, category }: Props) {
               />
             </div>
             <div className="flex-1 ml-4">
+              <ArticleLabel article={item} />
               <h3 className="text-base font-bold text-gray-900 line-clamp-2 leading-snug tracking-tight">
                 {item.title}
               </h3>
@@ -57,7 +61,7 @@ export default function LoadMoreArticles({ articles, category }: Props) {
           <Link
             key={item.id}
             title={item.title}
-            href={`/${category}/${item.slug}/`}
+            href={`/${item.category}/${item.slug}/`}
             className="flex flex-col h-full overflow-hidden border border-gray-100 shadow-sm"
           >
             <div className="w-full h-48 overflow-hidden">
@@ -71,6 +75,7 @@ export default function LoadMoreArticles({ articles, category }: Props) {
               />
             </div>
             <div className="flex-1 p-4 flex flex-col justify-between">
+              <ArticleLabel article={item} />
               <h3 className="text-base leading-snug tracking-tight text-gray-900 font-bold">
                 {item.title}
               </h3>

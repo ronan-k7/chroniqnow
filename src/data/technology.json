@@ -1,12 +1,60 @@
 [
   {
     "category": "technology",
+    "title": "Nvidia, Microsoft and OpenAI Back AI Agent Interoperability Initiative",
+    "shortdescription": "A new industry initiative aims to let artificial intelligence agents exchange selected information and work across different platforms.",
+    "image": "/images/nvidia-microsoft-openai-ai-agent-interoperability-consortium.webp",
+    "slug": "nvidia-microsoft-openai-ai-agent-interoperability-consortium",
+    "date": "8th December 2026",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "Nvidia, Microsoft and OpenAI Back AI Agent Interoperability Initiative",
+    "primaryKeyword": "AI agent interoperability",
+    "secondaryKeywords": [
+      "AI agents",
+      "open standards",
+      "Model Context Protocol"
+    ],
+    "sections": [
+      {
+        "heading": "An effort to connect different AI systems",
+        "content": [
+          "Nvidia, Microsoft and OpenAI are backing an initiative to improve interoperability among artificial intelligence agents, Reuters reported on December 7. Notion is also involved, according to Tech in Asia’s account of the letter outlining the effort. The stated goal is to make it easier for different agents to exchange information and context.",
+          "An AI agent is software designed to carry out tasks using an AI model and connected tools. When such systems are built by different vendors, the formats used to communicate or pass task information may not be compatible."
+        ]
+      },
+      {
+        "heading": "Existing standards provide a starting point",
+        "content": [
+          "The effort is not limited to inventing a new communications protocol. Reporting on the initiative describes support for existing approaches as well as future standards. Google’s Agent2Agent protocol addresses communication between agents, while the Model Context Protocol focuses on connecting AI applications with external context and tools. The two approaches address different parts of the interoperability problem.",
+          "A shared interface could help developers avoid building a separate connection for every platform. However, common data formats alone cannot establish whether an agent has permission to access a particular document or perform an action."
+        ]
+      },
+      {
+        "heading": "Privacy and implementation questions",
+        "content": [
+          "Tech in Asia reported that the initiative recognises that some information, including private conversation history and personalisation data, may remain within individual platforms. Interoperability therefore need not mean unrestricted transfer of user information.",
+          "The announcement describes a standards effort, not a finished service that connects every participating product. Developers and organisations will need to assess actual implementations, access controls and documentation as they become available. The degree of compatibility offered by individual products remains to be demonstrated."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Reuters — consortium report](https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/)",
+          "• [Tech in Asia — initiative and existing protocols](https://www.techinasia.com/news/nvidia-openai-microsoft-form-group-connect-ai-agents)",
+          "• [Tech Wire Asia — industry context](https://techwireasia.com/2026/12/nvidia-microsoft-openai-ai-agent-interoperability/)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "technology",
     "title": "Taiwan and US Investigate Suspected Illegal AI Server Shipments to China",
     "shortdescription": "Taiwan’s economy ministry confirmed cooperation with US authorities over suspected diversion of advanced AI servers through third countries.",
     "image": "/images/taiwan-us-investigate-ai-server-transshipment-china.webp",
     "slug": "taiwan-us-investigate-ai-server-transshipment-china",
     "date": "7th December 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Taiwan and US Investigate Suspected Illegal AI Server Shipments to China",
     "primaryKeyword": "AI server export controls",
@@ -53,7 +101,7 @@
     "image": "/images/technology-companies-accelerate-post-quantum-encryption-nist-standards.webp",
     "slug": "technology-companies-accelerate-post-quantum-encryption-nist-standards",
     "date": "4th December 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Major Technology Companies Back Faster Migration to Post-Quantum Encryption",
     "primaryKeyword": "post-quantum encryption",
@@ -109,7 +157,7 @@
     "image": "/images/nvidia-general-counsel-tim-teter-congressional-export-control-scrutiny.webp",
     "slug": "nvidia-general-counsel-tim-teter-congressional-export-control-scrutiny",
     "date": "3rd December 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Nvidia’s Top Lawyer Faces Congressional Scrutiny Over AI Chip Export Controls",
     "primaryKeyword": "Nvidia export control scrutiny",
@@ -156,7 +204,7 @@
     "image": "/images/cerebras-nvidia-ai-agent-inference-partnership-wafer-scale-computing.webp",
     "slug": "cerebras-nvidia-ai-agent-inference-partnership-wafer-scale-computing",
     "date": "3rd December 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Cerebras and Nvidia Partner to Split AI Inference Across Different Chips",
     "primaryKeyword": "Cerebras Nvidia partnership",
@@ -204,7 +252,7 @@
     "image": "/images/amazon-ergo-open-weight-ai-model-trainium3sr-inference-chip-aws.webp",
     "slug": "amazon-ergo-open-weight-ai-model-trainium3sr-inference-chip-aws",
     "date": "2nd December 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Amazon Unveils Ergo AI Model and Trainium3SR Inference Chip at AWS re:Invent",
     "primaryKeyword": "Amazon Ergo AI",
@@ -252,7 +300,7 @@
     "image": "/images/marvell-record-revenue-ai-data-center-chip-demand-lumentum-deal.webp",
     "slug": "marvell-record-revenue-ai-data-center-chip-demand-lumentum-deal",
     "date": "2nd December 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Marvell Revenue Rises 52% as AI Data Center Demand Drives Record Quarter",
     "primaryKeyword": "Marvell earnings",
@@ -300,7 +348,7 @@
     "image": "/images/nvidia-board-reinstates-jensen-huang-ceo-stock-surges-2026.webp",
     "slug": "nvidia-board-reinstates-jensen-huang-ceo-stock-surges-2026",
     "date": "24th November 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Nvidia Reinstates Jensen Huang as CEO; Stock Jumps 31% in Best Day Since 2003",
     "primaryKeyword": "Jensen Huang reinstated Nvidia CEO",
@@ -395,7 +443,7 @@
     "image": "/images/nvidia-board-investigation-jensen-huang-shares-fall-2026.webp",
     "slug": "nvidia-board-investigation-jensen-huang-shares-fall-2026",
     "date": "11th November 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Nvidia Board Opens Investigation Into CEO Jensen Huang as Shares Fall",
     "primaryKeyword": "Nvidia Jensen Huang investigation",
@@ -483,7 +531,7 @@
     "image": "/images/anthropic-openai-ai-slowdown-safety-ipo-2026.webp",
     "slug": "anthropic-openai-ai-slowdown-safety-ipo-2026",
     "date": "28th September 2026",
-    "author": "Kenneth M. Butts",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Anthropic, OpenAI Push AI Safety Rules Amid IPO Scrutiny",
     "primaryKeyword": "Anthropic OpenAI AI safety rules",
@@ -566,7 +614,7 @@
     "image": "/images/satya-nadella-ai-debate-2026.webp",
     "slug": "satya-nadella-ai-slowdown-human-control-independent-evaluators",
     "date": "14th September 2026",
-    "author": "Antonio M. Davis",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Satya Nadella Joins Growing Debate Over the Pace and Control of Advanced AI",
     "primaryKeyword": "Satya Nadella AI",
@@ -628,7 +676,7 @@
     "image": "/images/anker-mindbase-ai-smart-home-hub-2026.webp",
     "slug": "anker-mindbase-ai-smart-home-hub-local-storage-security-2026",
     "date": "3rd September 2026",
-    "author": "Arthur A. Johnson",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Anker MindBase Introduces an AI-Powered Smart Home Hub With Local Storage and Security Features",
     "primaryKeyword": "Anker MindBase AI smart home hub",
@@ -705,7 +753,7 @@
     "image": "/images/apple-watch-redesign-2026.webp",
     "slug": "apple-watch-redesign-round-screen-ceramic-series-12-2026",
     "date": "10th August 2026",
-    "author": "Jennifer Albright",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Apple Explores Major Apple Watch Overhaul as New Designs and Ceramic Return Gain Attention",
     "primaryKeyword": "Apple Watch redesign 2026",
@@ -786,7 +834,7 @@
     "image": "/images/google-android-intrusion-logging-spyware.webp",
     "slug": "google-android-intrusion-logging-spyware",
     "date": "13th May 2026",
-    "author": "Jennifer Albright"
+    "author": "Chroniq Now Editorial Desk"
   },
   {
     "category": "technology",
@@ -796,7 +844,7 @@
     "image": "/images/uk-google-search-antitrust-regulator-crackdown.webp",
     "slug": "uk-google-search-antitrust-regulator-crackdown-2025",
     "date": "12th july 2025",
-    "author": "Kenneth M. Butts"
+    "author": "Chroniq Now Editorial Desk"
   },
   {
     "category": "technology",
@@ -805,7 +853,7 @@
     "image": "/images/google-play-external-billing-2026.webp",
     "slug": "google-play-external-billing-policy-june-2026",
     "date": "25th June 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Google Play Opens External Billing as New App Payment Rules Begin June 30",
     "primaryKeyword": "Google Play external billing",
@@ -874,7 +922,7 @@
     "image": "/images/whatsapp-usernames-2026.webp",
     "slug": "whatsapp-usernames-feature-reservation-2026",
     "date": "30th June 2026",
-    "author": "Chelsea M. Wheatley",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "WhatsApp Introduces Username System Allowing Users to Chat Without Sharing Phone Numbers",
     "primaryKeyword": "WhatsApp usernames",
@@ -927,7 +975,7 @@
     "image": "/images/samsung-galaxy-unpacked-2026-z-fold-8.webp",
     "slug": "samsung-galaxy-unpacked-2026-z-fold-8-z-flip-8-launch",
     "date": "22nd July 2026",
-    "author": "Kenneth M. Butts",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Samsung Unveils Next Generation Foldables at Galaxy Unpacked as Z Fold 8 and Z Flip 8 Take Center Stage",
     "primaryKeyword": "Samsung Galaxy Unpacked 2026",
@@ -1001,7 +1049,7 @@
     "image": "/images/trump-ban-chinese-robots-inverters-2026.webp",
     "slug": "us-ban-chinese-robots-inverters-ai-security-2026",
     "date": "29th July 2026",
-    "author": "Kenneth M. Butts",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Trump Administration Bans New Chinese Robots and Power Inverters Over AI Security Concerns",
     "primaryKeyword": "ban Chinese robots inverters",
@@ -1087,7 +1135,7 @@
     "image": "/images/trump-quantum-computing-executive-orders-2028.webp",
     "slug": "trump-quantum-computing-executive-orders-2028",
     "date": "23rd June 2026",
-    "author": "Chelsea M. Wheatley",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Trump Signs Quantum Computing Orders Aiming for 2028 Breakthrough",
     "primaryKeyword": "Trump quantum computing executive order",
@@ -1156,7 +1204,7 @@
     "image": "/images/anthropic-wins-legal-round-us-government-ai-battle.webp",
     "slug": "anthropic-wins-legal-round-us-government-ai-battle",
     "date": "10th April 2026",
-    "author": "Kenneth M. Butts"
+    "author": "Chroniq Now Editorial Desk"
   },
   {
     "category": "technology",
@@ -1166,7 +1214,7 @@
     "image": "/images/neuralink-noland-arbaugh-2026-robotics-summit.webp",
     "slug": "neuralink-noland-arbaugh-2026-robotics-summit",
     "date": "21st March 2026",
-    "author": "Daniel Marsh"
+    "author": "Chroniq Now Editorial Desk"
   },
   {
     "category": "technology",
@@ -1176,7 +1224,7 @@
     "image": "/images/nvidia-flexible-ai-factories-us-power-grid.webp",
     "slug": "nvidia-flexible-ai-factories-us-power-grid",
     "date": "24th March 2026",
-    "author": "Antonio M. Davis"
+    "author": "Chroniq Now Editorial Desk"
   },
   {
     "category": "technology",
@@ -1186,7 +1234,7 @@
     "image": "/images/canada-withdraws-digital-tax-after-trump-trade-threat.webp",
     "slug": "canada-withdraws-digital-tax-after-trump-trade-threat",
     "date": "08th july 2025",
-    "author": "Hope M. Pender"
+    "author": "Chroniq Now Editorial Desk"
   },
   {
     "category": "technology",
@@ -1196,7 +1244,7 @@
     "image": "/images/federal-judge-fair-use-ai-copyrighted-books.webp",
     "slug": "federal-judge-fair-use-ai-copyrighted-books",
     "date": "08th july 2025",
-    "author": "Chelsea M. Wheatley"
+    "author": "Chroniq Now Editorial Desk"
   },
   {
     "category": "technology",
@@ -1206,7 +1254,7 @@
     "image": "/images/americans-attitudes-on-ai-mirror-internet-1990s.webp",
     "slug": "americans-attitudes-on-ai-mirror-internet-1990s",
     "date": "07th july 2025",
-    "author": "Kenneth M. Butts"
+    "author": "Chroniq Now Editorial Desk"
   },
   {
     "category": "technology",
@@ -1216,7 +1264,7 @@
     "image": "/images/senate-gop-salt-deduction-cap-40000-who-benefits.webp",
     "slug": "senate-gop-salt-deduction-cap-40000-who-benefits",
     "date": "07th july 2025",
-    "author": "Antonio M. Davis"
+    "author": "Chroniq Now Editorial Desk"
   },
   {
     "category": "technology",
@@ -1226,7 +1274,7 @@
     "image": "/images/senate-rejects-ai-law-moratorium.webp",
     "slug": "senate-rejects-ai-law-moratorium",
     "date": "06th july 2025",
-    "author": "Hope M. Pender"
+    "author": "Chroniq Now Editorial Desk"
   },
   {
     "category": "technology",
@@ -1236,6 +1284,6 @@
     "image": "/images/musk-trump-gop-spending-bill-feud.webp",
     "slug": "musk-trump-gop-spending-bill-feud",
     "date": "06th july 2025",
-    "author": "Kenneth M. Butts"
+    "author": "Chroniq Now Editorial Desk"
   }
 ]

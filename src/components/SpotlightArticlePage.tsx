@@ -1,5 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
+import { EDITORIAL_DESK_URL } from "@/lib/authors";
+import { articleSection, categoryLabel as sectionLabel } from "@/lib/categories";
+import type { EditorialFields } from "@/types/homepage";
 import NytCoverageCard, { hasNytCoverage } from "@/components/NytCoverageCard";
 
 /* ─────────────────────────────────────────────────────────────────────────────
@@ -61,7 +64,7 @@ export interface SpotlightSection {
   pullQuote?: string;
 }
 
-export interface SpotlightArticleData {
+export interface SpotlightArticleData extends EditorialFields {
   category: string;
   title: string;
   shortdescription: string;
@@ -166,7 +169,10 @@ export default function SpotlightArticlePage({
   latestArticles,
   moreArticles,
 }: Props) {
-  const categoryLabel = article.category.replace(/-/g, " ").toUpperCase();
+  const legacyLayout = article.slug === "alina-habba-priorities-100-million-legal-empire-new-husband-accountability-questions";
+  const displaySection = legacyLayout ? article.category : articleSection(article);
+  const displaySectionLabel = legacyLayout ? capitalize(article.category) : sectionLabel(displaySection);
+  const categoryLabel = displaySectionLabel.toUpperCase();
   const dateText = displayDate || article.date || "";
   const sections = article.sections ?? [];
 
@@ -175,7 +181,9 @@ export default function SpotlightArticlePage({
 
   // Topics + Editor's note: shown at the end of the article on desktop, and
   // (lg:hidden copy) just above "Latest News" in the sidebar stack on mobile.
-  const topicsBlock = (
+  // Functions (not shared element objects): the block is rendered twice and the
+  // same element instance used in two places breaks server rendering.
+  const topicsBlock = () => (
     <>
     {article.topics && article.topics.length > 0 && (
       <section
@@ -199,7 +207,7 @@ export default function SpotlightArticlePage({
     )}
     </>
   );
-  const editorsNoteBlock = (
+  const editorsNoteBlock = () => (
     <>
     {article.editorsNote && (
       <div className="mt-4 border-l-4 border-gray-900 bg-gray-100 p-5 sm:p-6">
@@ -239,7 +247,7 @@ export default function SpotlightArticlePage({
               <li>
                 <Link
                   title={`${article.category} news`}
-                  href={`/${article.category}/`}
+                  href={`/${displaySection}/`}
                   className="text-red-500 hover:underline"
                 >
                   {categoryLabel}
@@ -259,7 +267,7 @@ export default function SpotlightArticlePage({
             <div className="min-w-0 lg:col-span-7">
               <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
                 <Link
-                  href={`/${article.category}/`}
+                  href={`/${displaySection}/`}
                   className="text-[11px] font-bold uppercase tracking-[0.2em] text-gray-300 hover:text-white"
                 >
                   {categoryLabel}
@@ -280,7 +288,7 @@ export default function SpotlightArticlePage({
                 {article.author && (
                   <Link
                     title="go to author page"
-                    href="/our-team"
+                    href={EDITORIAL_DESK_URL}
                     className="font-semibold text-gray-100 hover:text-white"
                   >
                     By {article.author}
@@ -457,8 +465,8 @@ export default function SpotlightArticlePage({
 
             {/* Topics + Editor's note: desktop position (mobile copy sits above Latest News) */}
             <div className="hidden lg:block">
-              {topicsBlock}
-              {editorsNoteBlock}
+              {topicsBlock()}
+              {editorsNoteBlock()}
             </div>
           </article>
 
@@ -513,8 +521,8 @@ export default function SpotlightArticlePage({
 
             {/* Mobile only: Topics + Editor's note sit right above Latest News */}
             <div className="mb-10 lg:hidden">
-              {topicsBlock}
-              {editorsNoteBlock}
+              {topicsBlock()}
+              {editorsNoteBlock()}
             </div>
 
             {/* Latest News: normal flow first, then sticks once it reaches
@@ -566,13 +574,13 @@ export default function SpotlightArticlePage({
           <section className="mt-14 border-t-2 border-gray-900 pt-8 sm:mt-16">
             <h2 className="mb-6 flex items-center gap-3 text-xl font-bold text-gray-900 sm:text-2xl">
               <span aria-hidden="true" className="h-5 w-1.5 bg-red-600" />
-              More in {capitalize(article.category)}
+              More in {displaySectionLabel}
             </h2>
             <ul className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {moreArticles.map((item) => (
                 <li key={item.slug}>
                   <Link
-                    href={`/${article.category}/${item.slug}/`}
+                    href={`/${item.category}/${item.slug}/`}
                     title={item.title}
                     className="group flex h-full flex-col overflow-hidden bg-white shadow-sm transition hover:shadow-lg"
                   >

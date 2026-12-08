@@ -1,9 +1,0 @@
-# *
-User-agent: *
-Allow: /
-
-# Host
-Host: https://www.chroniqnow.com/
-
-# Sitemaps
-Sitemap: https://www.chroniqnow.com/sitemap.xml

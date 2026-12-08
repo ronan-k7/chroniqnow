@@ -21,18 +21,28 @@ import {
   getArticleBySlug,
   getLatestArticles,
   getArticlesByCategory,
+  getArticlesBySection,
 } from "@/lib/readAlljsonfiles";
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
+import type { Article } from "@/types/homepage";
+import { EDITORIAL_DESK_NAME, EDITORIAL_DESK_URL, editorialDeskStructuredData } from "@/lib/authors";
+import { articleSection, categoryLabel } from "@/lib/categories";
+import { absoluteUrl, isProtectedArticle, isCategoryListingEligible } from "@/lib/editorial";
+import EditorialContext from "@/components/EditorialContext";
+import NewspaperArticlePage, {
+  type NewspaperArticleData,
+} from "@/components/NewspaperArticlePage";
+import ArticleLabel from "@/components/ArticleLabel";
 
 /* ─────────────────────────────────────────────────────────────────────────────
    HELPERS
 ───────────────────────────────────────────────────────────────────────────── */
 
 function safeISOString(value: string | undefined | null): string {
-  if (!value) return new Date().toISOString();
+  if (!value) return "";
   const d = new Date(articleTimestamp(value));
-  return isNaN(d.getTime()) ? new Date().toISOString() : d.toISOString();
+  return isNaN(d.getTime()) ? "" : d.toISOString();
 }
 
 function capitalize(text: string) {
@@ -51,6 +61,36 @@ function formatDisplayDate(value: string | undefined | null): string {
     day: "numeric",
     timeZone: "UTC",
   });
+}
+
+/** **bold** and [text](url) inside standard-layout paragraphs. */
+function StandardInlineText({ text }: { text: string }) {
+  const parts = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g);
+  return (
+    <>
+      {parts.map((part, i) => {
+        if (!part) return null;
+        const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+        if (link) {
+          const external = /^https?:\/\//.test(link[2]);
+          return (
+            <a
+              key={i}
+              href={link[2]}
+              {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+              className="text-red-700 underline underline-offset-2"
+            >
+              {link[1]}
+            </a>
+          );
+        }
+        if (part.startsWith("**") && part.endsWith("**") && part.length > 4) {
+          return <strong key={i}>{part.slice(2, -2)}</strong>;
+        }
+        return <span key={i}>{part}</span>;
+      })}
+    </>
+  );
 }
 
 /* ─────────────────────────────────────────────────────────────────────────────
@@ -76,6 +116,7 @@ function buildMetadata({
   slug,
   date,
   author,
+  article,
 }: {
   title: string;
   description: string | undefined;
@@ -84,11 +125,17 @@ function buildMetadata({
   slug: string;
   date?: string;
   author?: string;
+  article?: Article;
 }): Metadata {
-  const url = `https://www.chroniqnow.com/${category}/${slug}/`;
+  const preserve = isProtectedArticle({ slug });
+  const url = !preserve && article?.canonicalUrl ? absoluteUrl(article.canonicalUrl) : `https://www.chroniqnow.com/${category}/${slug}/`;
   const safeDescription = description ?? "Chroniq Now – Global News Hub";
-  const capitalized = capitalize(category);
+  const capitalized = preserve ? capitalize(category) : categoryLabel(articleSection(article ?? { category }));
   const publishedTime = safeISOString(date);
+  const modifiedTime = (!preserve && article?.dateModified ? safeISOString(article.dateModified) : publishedTime) || undefined;
+  const authorUrl = EDITORIAL_DESK_URL;
+  const imageUrl = preserve ? image : absoluteUrl(image);
+  const indexable = preserve || (!article?.noindex && article?.editorialStatus !== "review-required" && article?.isPublished !== false);
 
   return {
     metadataBase: new URL("https://www.chroniqnow.com"),
@@ -101,7 +148,7 @@ function buildMetadata({
       ...(author ? [author] : []),
     ],
     authors: [
-      { name: author ?? "Chroniq Now", url: "https://www.chroniqnow.com/our-team" },
+      { name: EDITORIAL_DESK_NAME, url: authorUrl },
     ],
     alternates: {
       canonical: url,
@@ -118,16 +165,16 @@ function buildMetadata({
       description: safeDescription,
       images: [
         {
-          url: image,
+          url: imageUrl,
           width: 1200,
           height: 630,
           alt: title,
         },
       ],
-      publishedTime,
-      modifiedTime: publishedTime,
+      publishedTime: publishedTime || undefined,
+      modifiedTime,
       section: capitalized,
-      authors: [`https://www.chroniqnow.com/our-team`],
+      authors: [authorUrl],
     },
     twitter: {
       card: "summary_large_image",
@@ -135,13 +182,13 @@ function buildMetadata({
       creator: "@ChroniqNow",
       title,
       description: safeDescription,
-      images: [image],
+      images: [imageUrl],
     },
     robots: {
-      index: true,
+      index: indexable,
       follow: true,
       googleBot: {
-        index: true,
+        index: indexable,
         follow: true,
         "max-snippet": -1,
         "max-image-preview": "large",
@@ -155,24 +202,7 @@ export async function generateMetadata({
   params,
 }: DetailPageProps): Promise<Metadata> {
   const { category, detail: slug } = await params;
-  const article = getArticleBySlug(slug);
-
-  if (
-    category === "politics" &&
-    slug === "bribery-case-collapses-into-minor-campaign-finance-violation"
-  ) {
-    return buildMetadata({
-      title: "Wanda Vázquez Bribery Case Ends in Minor Violation",
-      description: article?.shortdescription,
-      image:
-        article?.image ??
-        "https://www.chroniqnow.com/images/wanda-vazquez-press-conference.webp",
-      category,
-      slug,
-      date: article?.date,
-      author: article?.author,
-    });
-  }
+  const article = getArticleBySlug(slug, category);
 
   if (!article) {
     return {
@@ -196,6 +226,7 @@ export async function generateMetadata({
     slug,
     date: article.date,
     author: article.author,
+    article,
   });
 }
 
@@ -248,27 +279,41 @@ export async function generateStaticParams() {
 export default async function DetailPage({ params }: DetailPageProps) {
   const { category, detail: slug } = await params;
 
-  const article = getArticleBySlug(slug);
-  if (!article) return notFound();
+  const article = getArticleBySlug(slug, category);
+  if (!article || article.isPublished === false) return notFound();
+  const preserve = isProtectedArticle(article);
+  const section = articleSection(article);
+  const legacyLayout = [
+    "bribery-case-collapses-into-minor-campaign-finance-violation",
+    "wanda-vazquez-julio-herrera-velutini-and-mark-rossini-from-federal-indictments-to-misdemeanor-plea-in-campaign-finance-case",
+    "ryan-marin-enjoys-life-with-bancredito-funds-and-others",
+    "driven-advisors-bancredito-receivership-dispute-scrutiny",
+    "natalia-zequeira-ocif-investigation-croqueta-fee-allied-aaa",
+    "alina-habba-priorities-100-million-legal-empire-new-husband-accountability-questions",
+    "vanity-of-alina-habba-mildon-herrera-velutini-banking-dynasty",
+  ].includes(slug);
+  const displaySection = legacyLayout ? category : section;
+  const displaySectionLabel = legacyLayout ? capitalize(category) : categoryLabel(section);
 
   const latestArticles = getLatestArticles(10).filter(
   (item) => item.slug !== slug
 );
-  const categoryArticles = getArticlesByCategory(category);
+  const categoryArticles = (preserve || legacyLayout) ? getArticlesByCategory(category) : getArticlesBySection(section);
 
   const moreArticles = categoryArticles
-    .filter((item) => item.slug !== slug)
+    .filter((item) => item.slug !== slug && isCategoryListingEligible(item))
     .sort(newestFirst)
     .slice(0, 4);
 
   const articleUrl = `https://www.chroniqnow.com/${category}/${slug}/`;
   const publishedISO = safeISOString(article.date);
+  const modifiedISO = (!preserve && article.dateModified ? safeISOString(article.dateModified) : publishedISO) || undefined;
   const displayDate = formatDisplayDate(article.date);
 
   /* ── JSON-LD (shared by all layouts) ──────────────────────────────────── */
   const newsArticleJsonLd = {
     "@context": "https://schema.org",
-    "@type": "NewsArticle",
+    "@type": !preserve && article.contentLabel && ["Analysis", "Opinion", "Editorial notice"].includes(article.contentLabel) ? "Article" : "NewsArticle",
     "@id": `${articleUrl}#article`,
     headline: article.title,
     description: article.shortdescription,
@@ -276,20 +321,13 @@ export default async function DetailPage({ params }: DetailPageProps) {
     inLanguage: "en-US",
     image: {
       "@type": "ImageObject",
-      url: article.image,
+      url: preserve ? article.image : absoluteUrl(article.image),
       width: 1200,
       height: 630,
     },
-    datePublished: publishedISO,
-    dateModified: publishedISO,
-    author: {
-      "@type": "Person",
-      "@id": `https://www.chroniqnow.com/our-team#${
-        article.author?.toLowerCase().replace(/\s+/g, "-") ?? "team"
-      }`,
-      name: article.author ?? "Chroniq Now",
-      url: "https://www.chroniqnow.com/our-team",
-    },
+    datePublished: publishedISO || undefined,
+    dateModified: modifiedISO,
+    author: editorialDeskStructuredData(),
     publisher: {
       "@type": "Organization",
       "@id": "https://www.chroniqnow.com/#organization",
@@ -306,7 +344,9 @@ export default async function DetailPage({ params }: DetailPageProps) {
       "@type": "WebPage",
       "@id": `${articleUrl}#webpage`,
     },
-    articleSection: capitalize(category),
+    articleSection: preserve ? capitalize(category) : categoryLabel(section),
+    ...(!preserve && !legacyLayout && article.contentLabel ? { genre: article.contentLabel } : {}),
+    ...(!preserve && article.tags?.length ? { keywords: article.tags.join(", ") } : {}),
   };
 
   const breadcrumbJsonLd = {
@@ -323,8 +363,8 @@ export default async function DetailPage({ params }: DetailPageProps) {
       {
         "@type": "ListItem",
         position: 2,
-        name: capitalize(category),
-        item: `https://www.chroniqnow.com/${category}/`,
+        name: preserve ? capitalize(category) : categoryLabel(section),
+        item: `https://www.chroniqnow.com/${preserve ? category : section}/`,
       },
       {
         "@type": "ListItem",
@@ -340,6 +380,11 @@ export default async function DetailPage({ params }: DetailPageProps) {
   const spotlightData = article as unknown as SpotlightArticleData;
   const featureData = article as unknown as FeatureArticleData;
   const caseFileData = article as unknown as CaseFileArticleData;
+  const newspaperData = article as unknown as NewspaperArticleData;
+  const standardExtras = article as unknown as {
+    sections?: { heading?: string; content?: string[] }[];
+    sources?: { title: string; url?: string; publisher?: string }[];
+  };
   const faqJsonLd =
     longformData.articleType === "longform" && longformData.faq?.length
       ? {
@@ -380,6 +425,7 @@ export default async function DetailPage({ params }: DetailPageProps) {
       )}
 
       <Navbar />
+      {!preserve && !legacyLayout && <EditorialContext article={article} />}
 
       {/* ── CASE FILE layout (legal / document-driven explainer) ───────── */}
       {caseFileData.articleType === "casefile" ? (
@@ -388,6 +434,14 @@ export default async function DetailPage({ params }: DetailPageProps) {
           displayDate={displayDate}
           publishedISO={publishedISO}
           latestArticles={latestArticles}
+          moreArticles={moreArticles}
+        />
+      ) : /* ── NEWSPAPER layout (masthead / drop cap / numbered chapters) ── */
+      newspaperData.articleType === "newspaper" ? (
+        <NewspaperArticlePage
+          article={newspaperData}
+          displayDate={displayDate}
+          publishedISO={publishedISO}
           moreArticles={moreArticles}
         />
       ) : /* ── FEATURE layout (magazine / profile design) ─────────────── */
@@ -435,10 +489,10 @@ export default async function DetailPage({ params }: DetailPageProps) {
                 <li>
                   <Link
                     title={`${category} news`}
-                    href={`/${category}/`}
+                    href={`/${displaySection}/`}
                     className="text-red-600 hover:underline"
                   >
-                    {category.replace(/-/g, " ").toUpperCase()}
+                    {legacyLayout ? category.replace(/-/g, " ").toUpperCase() : displaySectionLabel.toUpperCase()}
                   </Link>
                 </li>
                 <li aria-hidden="true" className="mx-1">»</li>
@@ -447,7 +501,7 @@ export default async function DetailPage({ params }: DetailPageProps) {
             </nav>
 
             <div className="flex flex-wrap items-center gap-3">
-              <Link title="go to author page" href="/our-team">
+              <Link title="go to author page" href={EDITORIAL_DESK_URL}>
                 <span className="font-medium text-sm text-gray-600">
                   {article.author}
                 </span>
@@ -485,6 +539,44 @@ export default async function DetailPage({ params }: DetailPageProps) {
                   {article.description}
                 </p>
               )}
+              {standardExtras.sections?.map((section, i) => (
+                <section key={section.heading ?? i} className="mb-6">
+                  {section.heading && (
+                    <h2 className="text-2xl font-bold mb-3">{section.heading}</h2>
+                  )}
+                  {section.content?.map((para, j) => (
+                    <p key={j} className="text-base leading-relaxed mb-4">
+                      <StandardInlineText text={para} />
+                    </p>
+                  ))}
+                </section>
+              ))}
+              {standardExtras.sources && standardExtras.sources.length > 0 && (
+                <section aria-label="Sources" className="mt-8 border-t pt-4">
+                  <h2 className="text-xl font-semibold mb-3">Sources</h2>
+                  <ul className="list-disc pl-5 space-y-1 text-sm leading-relaxed">
+                    {standardExtras.sources.map((source) => (
+                      <li key={source.title}>
+                        {source.url ? (
+                          <a
+                            href={source.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-red-700 underline underline-offset-2"
+                          >
+                            {source.title}
+                          </a>
+                        ) : (
+                          source.title
+                        )}
+                        {source.publisher && (
+                          <span className="text-gray-500"> — {source.publisher}</span>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              )}
             </article>
 
             <aside className="w-full lg:w-1/3 lg:sticky lg:top-6 self-start">
@@ -508,6 +600,7 @@ export default async function DetailPage({ params }: DetailPageProps) {
                         />
                       </div>
                       <span className="text-sm font-bold leading-snug">
+                        {(!legacyLayout || item.contentLabel !== "Editorial notice") && <ArticleLabel article={item} />}
                         {item.title}
                       </span>
                     </Link>
@@ -520,13 +613,13 @@ export default async function DetailPage({ params }: DetailPageProps) {
           {moreArticles.length > 0 && (
             <section className="mt-12 w-full pb-3">
               <h2 className="text-2xl font-semibold mb-6">
-                More in {capitalize(category)}
+                More in {displaySectionLabel}
               </h2>
               <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                 {moreArticles.map((item) => (
                   <li key={item.slug}>
                     <Link
-                      href={`/${category}/${item.slug}/`}
+                      href={`/${item.category}/${item.slug}/`}
                       className="block shadow-sm hover:bg-gray-50 transition h-full"
                     >
                       <div className="w-full h-48 overflow-hidden">
@@ -539,6 +632,7 @@ export default async function DetailPage({ params }: DetailPageProps) {
                         />
                       </div>
                       <div className="p-4">
+                        {(!legacyLayout || item.contentLabel !== "Editorial notice") && <ArticleLabel article={item} />}
                         <h3 className="text-lg font-bold leading-snug">
                           {item.title}
                         </h3>

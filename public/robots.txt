@@ -7,3 +7,4 @@ Host: https://www.chroniqnow.com/
 
 # Sitemaps
 Sitemap: https://www.chroniqnow.com/sitemap.xml
+Sitemap: https://www.chroniqnow.com/news-sitemap.xml

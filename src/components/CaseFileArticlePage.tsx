@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { EDITORIAL_DESK_URL } from "@/lib/authors";
 import type { ReactNode } from "react";
 
 /* ─────────────────────────────────────────────────────────────────────────────
@@ -606,7 +607,7 @@ export default function CaseFileArticlePage({
                 {article.author && (
                   <Link
                     title="go to author page"
-                    href="/our-team"
+                    href={EDITORIAL_DESK_URL}
                     className="font-semibold text-slate-900 hover:underline"
                   >
                     By {article.author}

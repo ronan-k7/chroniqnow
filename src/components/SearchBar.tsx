@@ -11,6 +11,7 @@ import {
   type FormEvent,
 } from "react";
 import Image from "next/image";
+import ArticleLabel from "@/components/ArticleLabel";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { FiSearch, FiX } from "react-icons/fi";
@@ -274,11 +275,12 @@ export default function SearchBar() {
                       )}
                       <span className="min-w-0 flex-1">
                         <span className="block text-[11px] font-semibold uppercase tracking-wide text-red-600">
-                          {categoryLabel(hit.doc.category)}
+                          {categoryLabel(hit.doc.section ?? hit.doc.category)}
                           <span className="font-normal normal-case text-gray-400">
                             {hit.doc.date ? ` · ${hit.doc.date}` : ""}
                           </span>
                         </span>
+                        <ArticleLabel article={hit.doc} />
                         <span className="line-clamp-2 block text-sm font-medium leading-snug text-gray-900">
                           <Highlight text={hit.doc.title} tokens={tokens} />
                         </span>

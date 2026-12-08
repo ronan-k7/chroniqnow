@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { EDITORIAL_DESK_NAME, EDITORIAL_DESK_URL, editorialDeskStructuredData } from "@/lib/authors";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { getArticlesByCategory } from "@/lib/readAlljsonfiles";
@@ -33,7 +34,7 @@ const page = {
   title:
     "The Donation Story Leaves the Lawfare Argument Unanswered in Herrera Velutini’s Case",
   dek: "A pledge for the White House ballroom renewed suspicion around Julio Herrera Velutini’s pardon. The defense’s answer rests on the prosecution’s disputed chronology, the alleged deficiencies in its evidence and the institutional reasons advanced for clemency.",
-  author: "Jennifer Albright", // change to the real author name
+  author: EDITORIAL_DESK_NAME,
   publishedISO: "2026-12-01", // change to the real publish date
   displayDate: "December 1, 2026",
   readTime: "7 min read",
@@ -119,14 +120,17 @@ const SITE = "https://www.chroniqnow.com";
 const PAGE_URL = `${SITE}/${CATEGORY}/${page.slug}/`;
 
 export const metadata: Metadata = {
+  authors: [{ name: EDITORIAL_DESK_NAME, url: EDITORIAL_DESK_URL }],
   title: page.title,
   description: page.dek,
   alternates: { canonical: PAGE_URL },
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
   openGraph: {
     title: page.title,
     description: page.dek,
     url: PAGE_URL,
     type: "article",
+    authors: [EDITORIAL_DESK_URL],
     publishedTime: page.publishedISO,
     images: [`${SITE}${page.image}`],
   },
@@ -183,7 +187,7 @@ export default function Page() {
 
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "NewsArticle",
+    "@type": "Article",
     headline: page.title,
     description: page.dek,
     url: PAGE_URL,
@@ -191,7 +195,7 @@ export default function Page() {
     image: `${SITE}${page.image}`,
     datePublished: page.publishedISO,
     dateModified: page.publishedISO,
-    author: { "@type": "Person", name: page.author, url: `${SITE}/our-team` },
+    author: editorialDeskStructuredData(),
     publisher: {
       "@type": "Organization",
       name: "Chroniq Now",
@@ -238,7 +242,7 @@ export default function Page() {
             </p>
 
             <div className="mt-7 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-sm text-slate-600">
-              <span className="font-semibold text-slate-900">By {page.author}</span>
+              <Link href={EDITORIAL_DESK_URL} className="font-semibold text-slate-900 hover:underline">By {page.author}</Link>
               <span aria-hidden="true">•</span>
               <time dateTime={page.publishedISO}>{page.displayDate}</time>
               <span aria-hidden="true">•</span>

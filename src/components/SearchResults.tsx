@@ -13,6 +13,7 @@ import {
   useSearchIndex,
 } from "@/lib/search";
 import { Highlight } from "./SearchBar";
+import ArticleLabel from "@/components/ArticleLabel";
 
 const PAGE_SIZE = 12;
 
@@ -135,8 +136,9 @@ export default function SearchResults() {
                   )}
                   <div className="min-w-0 flex-1">
                     <p className="text-xs font-semibold uppercase tracking-wide text-red-600">
-                      {categoryLabel(doc.category)}
+                      {categoryLabel(doc.section ?? doc.category)}
                     </p>
+                    <ArticleLabel article={doc} />
                     <h2 className="mt-1 text-base font-bold leading-snug text-gray-900 transition group-hover:text-red-600 sm:text-xl">
                       <Highlight text={doc.title} tokens={tokens} />
                     </h2>

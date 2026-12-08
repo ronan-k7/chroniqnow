@@ -1,4 +1,24 @@
-export interface Article {
+export interface EditorialFields {
+  /** Display section only. The original category continues to identify the URL. */
+  section?: string;
+  subcategory?: string;
+  tags?: string[];
+  contentLabel?: "News" | "Analysis" | "Opinion" | "Investigation" | "Editorial notice";
+  editorialStatus?: "reviewed" | "review-required";
+  editorialNote?: string;
+  dateModified?: string;
+  noindex?: boolean;
+  isPublished?: boolean;
+  excludeFromHomepage?: boolean;
+  excludeFromNews?: boolean;
+  excludeFromSitemap?: boolean;
+  canonicalUrl?: string;
+  /** Explicit placement outside the category's chronological news list. */
+  categoryPlacement?: "featured-analysis" | "editorial-update";
+  featureOrder?: number;
+}
+
+export interface Article extends EditorialFields {
   category: string;
   slug: string;
   title: string;

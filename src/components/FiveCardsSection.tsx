@@ -1,5 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
+import { categoryLabel } from "@/lib/categories";
+import ArticleLabel from "@/components/ArticleLabel";
 import { Article } from "@/types/homepage";
 
 export interface CategoryData {
@@ -16,7 +18,7 @@ export default function HomeSections({ data }: HomeSectionsProps) {
   const displayArticles = articles.slice(0, 5);
 
   // FIX: remove hyphen only for display
-  const displayCategory = category.replace(/-/g, " ").toUpperCase();
+  const displayCategory = categoryLabel(category).toUpperCase();
 
   return (
     <section className="border-t pt-6">
@@ -38,7 +40,7 @@ export default function HomeSections({ data }: HomeSectionsProps) {
           <Link
             title={article.title}
             key={article.slug + index}
-            href={`/${category}/${article.slug}/`}
+            href={`/${article.category}/${article.slug}/`}
             className="flex items-start bg-white border border-gray-100 overflow-hidden hover:shadow-lg transition-shadow sm:block"
           >
             <div className="w-24 aspect-[3/4] sm:w-full sm:aspect-[5/3] flex-shrink-0 overflow-hidden">
@@ -59,6 +61,7 @@ export default function HomeSections({ data }: HomeSectionsProps) {
             </div>
 
             <div className="p-4 flex-1">
+              <ArticleLabel article={article} />
               <h3 className="font-bold text-lg leading-snug tracking-tight line-clamp-4">
                 {article.title}
               </h3>

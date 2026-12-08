@@ -4,9 +4,12 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
-    "build": "next build && node strip-trailing-slash.js",
+    "build": "node scripts/generate-sitemaps.cjs && next build && node strip-trailing-slash.js && node scripts/validate-export.cjs",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "sitemaps": "node scripts/generate-sitemaps.cjs",
+    "check:feeds": "node --test scripts/feed-generation.test.cjs",
+    "check:export": "node scripts/validate-export.cjs"
   },
   "dependencies": {
     "next": "^15.5.12",

@@ -14,13 +14,15 @@
  */
 
 import { useEffect, useState } from "react";
+import { categoryLabel as displayCategoryLabel } from "@/lib/categories";
+import type { EditorialFields } from "@/types/homepage";
 
 /* ─────────────────────────────────────────────────────────────────────────────
    TYPES
 ───────────────────────────────────────────────────────────────────────────── */
 
 /** One article as stored in /search-index.json */
-export interface SearchDoc {
+export interface SearchDoc extends EditorialFields {
   category: string;
   slug: string;
   title: string;
@@ -101,7 +103,7 @@ export function prepareIndex(docs: SearchDoc[]): PreparedIndex {
     title: normalize(doc.title),
     keywords: normalize(doc.keywords),
     description: normalize(doc.description),
-    meta: normalize(`${doc.author} ${doc.category}`),
+    meta: normalize(`${doc.author} ${doc.section ?? doc.category} ${displayCategoryLabel(doc.section ?? doc.category)} ${doc.subcategory ?? ""}`),
     body: normalize(doc.body),
   }));
 }
@@ -338,7 +340,7 @@ export function useSearchIndex(enabled: boolean): {
 
 /** "puerto-rico" → "Puerto Rico" */
 export function categoryLabel(category: string): string {
-  return category.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+  return displayCategoryLabel(category);
 }
 
 /** Same URL shape the rest of the site uses (trailingSlash: true) */

@@ -1,5 +1,8 @@
 import { getAllArticles } from "@/lib/readAlljsonfiles";
 import type { SearchDoc } from "@/lib/search";
+import type { EditorialFields } from "@/types/homepage";
+import { isPublicArchiveEligible } from "@/lib/editorial";
+import { articleTimestamp } from "@/lib/articleDates";
 
 /**
  * How much of each article body goes into the search index.
@@ -11,7 +14,7 @@ import type { SearchDoc } from "@/lib/search";
 const BODY_CHARS = 2000;
 
 /** Loose shape – articles have extra optional fields (sections, keywords…) */
-interface RawArticle {
+interface RawArticle extends EditorialFields {
   category?: string;
   slug?: string;
   title?: string;
@@ -58,13 +61,14 @@ function keywordText(a: RawArticle): string {
 
 function parseTimestamp(date: string | undefined): number {
   if (!date) return 0;
-  const t = new Date(date.replace(/(\d+)(st|nd|rd|th)/, "$1")).getTime();
+  const t = articleTimestamp(date);
   return Number.isNaN(t) ? 0 : t;
 }
 
 /** Builds the list written to /search-index.json at build time. */
 export function buildSearchIndex(): SearchDoc[] {
   return (getAllArticles() as RawArticle[])
+    .filter(isPublicArchiveEligible)
     .filter(
       (a) =>
         typeof a.slug === "string" &&
@@ -75,6 +79,12 @@ export function buildSearchIndex(): SearchDoc[] {
     )
     .map((a) => ({
       category: a.category as string,
+      section: a.section,
+      subcategory: a.subcategory,
+      tags: a.tags,
+      contentLabel: a.contentLabel,
+      categoryPlacement: a.categoryPlacement,
+      editorialStatus: a.editorialStatus,
       slug: a.slug as string,
       title: a.title as string,
       description: toPlainText(a.shortdescription ?? ""),
@@ -82,7 +92,7 @@ export function buildSearchIndex(): SearchDoc[] {
       date: a.date ?? "",
       timestamp: parseTimestamp(a.date),
       image: a.image ?? "",
-      keywords: toPlainText(keywordText(a)),
+      keywords: toPlainText([keywordText(a), a.subcategory, ...(a.tags ?? [])].filter(Boolean).join(" ")),
       body: bodyText(a),
     }))
     .sort((x, y) => y.timestamp - x.timestamp);

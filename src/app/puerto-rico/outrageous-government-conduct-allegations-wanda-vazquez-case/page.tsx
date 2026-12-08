@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { EDITORIAL_DESK_NAME, EDITORIAL_DESK_URL, editorialDeskStructuredData } from "@/lib/authors";
 import type { ReactNode } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -26,7 +27,7 @@ const page = {
   title:
     "Outrageous Government Conduct Allegations Demand Answers in the Wanda Vázquez Case",
   dek: "Questions about the investigation deserve examination after a prosecution that publicly placed a former governor under the shadow of bribery allegations.",
-  author: "Chroniq Now Desk", // change to the real author name
+  author: EDITORIAL_DESK_NAME,
   publishedISO: "2026-11-22", // change to the real publish date
   displayDate: "November 22, 2026",
   // Photo already on the site. To use another one, save it in /public/images/
@@ -86,14 +87,17 @@ const PAGE_URL = `${SITE}/${CATEGORY}/${page.slug}/`;
 const summary = page.dek;
 
 export const metadata: Metadata = {
+  authors: [{ name: EDITORIAL_DESK_NAME, url: EDITORIAL_DESK_URL }],
   title: page.title,
   description: summary,
   alternates: { canonical: PAGE_URL },
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
   openGraph: {
     title: page.title,
     description: summary,
     url: PAGE_URL,
     type: "article",
+    authors: [EDITORIAL_DESK_URL],
     publishedTime: page.publishedISO,
     images: [`${SITE}${page.image}`],
   },
@@ -675,7 +679,7 @@ function ArticleLayout({
                 {article.author && (
                   <Link
                     title="go to author page"
-                    href="/our-team"
+                    href={EDITORIAL_DESK_URL}
                     className="font-semibold text-slate-900 hover:underline"
                   >
                     By {article.author}
@@ -1069,7 +1073,7 @@ export default function WandaVazquezOutrageousConductPage() {
 
   const newsArticleJsonLd = {
     "@context": "https://schema.org",
-    "@type": "NewsArticle",
+    "@type": "Article",
     "@id": `${PAGE_URL}#article`,
     headline: page.title,
     description: summary,
@@ -1083,7 +1087,7 @@ export default function WandaVazquezOutrageousConductPage() {
     },
     datePublished: page.publishedISO,
     dateModified: page.publishedISO,
-    author: { "@type": "Person", name: page.author, url: `${SITE}/our-team` },
+    author: editorialDeskStructuredData(),
     publisher: {
       "@type": "Organization",
       "@id": `${SITE}/#organization`,

@@ -1,4 +1,6 @@
 import Image from "next/image";
+import { categoryLabel } from "@/lib/categories";
+import ArticleLabel from "@/components/ArticleLabel";
 import Link from "next/link";
 import { Article } from "@/types/homepage";
 
@@ -12,13 +14,14 @@ export default function HomeSections({ data }: { data: CategoryData }) {
   const { category, articles } = data;
   const main = articles[0];
   const others = articles.slice(1, 5);
+  if (!main) return null;
 
   return (
     <section className="border-t border-black py-5">
       {/* heading */}
       <Link href={`/${category.toLowerCase()}/`} title={`${category} news`}>
         <h2 className="text-2xl sm:text-3xl font-medium mb-6 uppercase text-red-600 flex items-center gap-1">
-          {category}
+          {categoryLabel(category)}
           <svg
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 100 100"
@@ -35,7 +38,7 @@ export default function HomeSections({ data }: { data: CategoryData }) {
         <div className="flex flex-col h-full overflow-hidden shadow-md hover:shadow-lg transition ">
           <Link
             title={main.title}
-            href={`/${category.toLowerCase()}/${main.slug}/`}
+            href={`/${main.category}/${main.slug}/`}
             className="flex flex-col h-full"
           >
             <div className="w-full aspect-[16/9] overflow-hidden">
@@ -50,6 +53,7 @@ export default function HomeSections({ data }: { data: CategoryData }) {
             </div>
 
             <div className="p-4 flex flex-col flex-1">
+              <ArticleLabel article={main} />
               <h3 className="mt-2 text-xl sm:text-2xl leading-snug tracking-tight font-bold hover:text-red-600">
                 {main.title}
               </h3>
@@ -66,7 +70,7 @@ export default function HomeSections({ data }: { data: CategoryData }) {
             <Link
               title={item.title}
               key={item.slug + index}
-              href={`/${category.toLowerCase()}/${item.slug}/`}
+              href={`/${item.category}/${item.slug}/`}
               className="flex flex-row sm:flex-col h-full overflow-hidden shadow-md hover:shadow-lg transition"
             >
               <div className="w-24 aspect-square sm:w-full sm:aspect-[4/3] flex-shrink-0 overflow-hidden">
@@ -81,6 +85,7 @@ export default function HomeSections({ data }: { data: CategoryData }) {
               </div>
 
               <div className="p-3 flex-1 flex flex-col justify-center">
+                <ArticleLabel article={item} />
                 <h3 className="text-sm sm:text-xl font-semibold leading-snug tracking-tight hover:text-red-600">
                   {item.title}
                 </h3>

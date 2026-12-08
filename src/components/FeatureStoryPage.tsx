@@ -2,6 +2,9 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { EDITORIAL_DESK_URL } from "@/lib/authors";
+import { articleSection, categoryLabel as sectionLabel } from "@/lib/categories";
+import type { EditorialFields } from "@/types/homepage";
 import { useEffect, useState } from "react";
 import NytCoverageCard, { hasNytCoverage } from "@/components/NytCoverageCard";
 
@@ -38,7 +41,7 @@ export interface FeatureSection {
   pullQuoteCite?: string;
 }
 
-export interface FeatureArticleData {
+export interface FeatureArticleData extends EditorialFields {
   category: string;
   title: string;
   shortdescription: string;
@@ -166,6 +169,9 @@ export default function FeatureStoryPage({
   latestArticles,
   moreArticles,
 }: Props) {
+  const legacyLayout = article.slug === "vanity-of-alina-habba-mildon-herrera-velutini-banking-dynasty";
+  const displaySection = legacyLayout ? article.category : articleSection(article);
+  const displaySectionLabel = legacyLayout ? capitalize(article.category) : sectionLabel(displaySection);
   const sections = article.sections ?? [];
   const dateText = displayDate || article.date || "";
   const heroPosition = article.imagePosition ?? "45% 30%";
@@ -220,10 +226,10 @@ export default function FeatureStoryPage({
             <li>
               <Link
                 title={`${article.category} news`}
-                href={`/${article.category}/`}
+                href={`/${displaySection}/`}
                 className="text-red-500 hover:underline"
               >
-                {article.category.replace(/-/g, " ").toUpperCase()}
+                {displaySectionLabel.toUpperCase()}
               </Link>
             </li>
           </ol>
@@ -236,11 +242,11 @@ export default function FeatureStoryPage({
           <div className="max-w-4xl">
             <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
               <Link
-                href={`/${article.category}/`}
+                href={`/${displaySection}/`}
                 title={`${article.category} news`}
                 className="text-[11px] font-bold uppercase tracking-[0.2em] text-gray-300 hover:text-white"
               >
-                {capitalize(article.category)}
+                {displaySectionLabel}
               </Link>
             </div>
 
@@ -273,7 +279,7 @@ export default function FeatureStoryPage({
                 By{" "}
                 <Link
                   title="go to author page"
-                  href="/our-team"
+                  href={EDITORIAL_DESK_URL}
                   className="font-bold text-gray-900 hover:text-red-600"
                 >
                   {article.author}
@@ -427,9 +433,9 @@ export default function FeatureStoryPage({
       {/* ═══════════════════════ BOTTOM BAND ═══════════════════════ */}
       <div className="mt-12 border-t border-gray-200 bg-gray-50 px-4 pt-12 pb-8 sm:px-8 md:px-20">
         {moreArticles.length > 0 && (
-          <section aria-label={`More in ${capitalize(article.category)}`}>
+          <section aria-label={`More in ${displaySectionLabel}`}>
             <h2 className="mb-6 border-l-4 border-red-600 pl-4 text-xl font-bold uppercase tracking-wide text-gray-900 sm:text-2xl">
-              More in {capitalize(article.category)}
+              More in {displaySectionLabel}
             </h2>
             <ul className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {moreArticles.map((item) => (

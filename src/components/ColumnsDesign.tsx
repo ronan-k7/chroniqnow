@@ -1,6 +1,8 @@
 "use client";
 import Link from "next/link";
 import Image from "next/image";
+import { categoryLabel } from "@/lib/categories";
+import ArticleLabel from "@/components/ArticleLabel";
 import { Article } from "@/types/homepage";
 
 interface ColumnsProps {
@@ -21,7 +23,7 @@ export default function ColumnsDesign({ data }: ColumnsProps) {
           title={`${category} news`}
           className="mr-2"
         >
-          {category.toUpperCase()}
+          {categoryLabel(category).toUpperCase()}
         </Link>
         <svg
           xmlns="http://www.w3.org/2000/svg"
@@ -38,7 +40,7 @@ export default function ColumnsDesign({ data }: ColumnsProps) {
             <Link
               title={item.title}
               key={item.slug}
-              href={`/${category}/${item.slug}/`}
+              href={`/${item.category}/${item.slug}/`}
               className="snap-start flex-shrink-0 w-80 h-auto border-2 border-[#ffe6e6] rounded-lg overflow-hidden flex"
             >
               <div className="p-4 flex-1 flex flex-col justify-start">
@@ -48,6 +50,7 @@ export default function ColumnsDesign({ data }: ColumnsProps) {
                     {item.slug}
                   </span>
                 </div>
+                <ArticleLabel article={item} />
                 <h3 className=" text-[1rem] font-semibold leading-snug ">
                   {item.title}
                 </h3>

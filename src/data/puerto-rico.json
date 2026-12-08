@@ -1,12 +1,59 @@
 [
   {
     "category": "puerto-rico",
+    "title": "University of Puerto Rico Faculty Authorize Paper Grades in Contract Dispute",
+    "shortdescription": "The faculty union has authorized a conditional shift to paper grade submissions over alleged delays in negotiating its first collective agreement.",
+    "image": "/images/university-puerto-rico-faculty-paper-grades-collective-bargaining.webp",
+    "slug": "university-puerto-rico-faculty-paper-grades-collective-bargaining",
+    "date": "8th December 2026",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "University of Puerto Rico Faculty Authorize Paper Grades in Contract Dispute",
+    "primaryKeyword": "University of Puerto Rico faculty contract",
+    "secondaryKeywords": [
+      "APPU",
+      "collective bargaining",
+      "Puerto Rico education"
+    ],
+    "sections": [
+      {
+        "heading": "Faculty vote on a conditional protest",
+        "content": [
+          "The Puerto Rican Association of University Professors (APPU) announced on December 7 that its members had unanimously authorized a coordinated labor action at the University of Puerto Rico. Under the resolution, faculty could submit final semester grades in print rather than through the university’s electronic systems if negotiations on their collective agreement continue to stall.",
+          "The decision was reached at an extraordinary assembly on December 5. El Nuevo Día and NotiCel reported that the union’s national leadership can call the action and that the negotiating committee has discretion to end it if the union’s demands are addressed."
+        ]
+      },
+      {
+        "heading": "A dispute over the first collective agreement",
+        "content": [
+          "The APPU gained recognition as the faculty’s exclusive representative in 2023, and bargaining began in March 2024. Union representatives say only a small number of outstanding provisions remain before discussions can move forward on compensation. They have accused university negotiators of delaying signatures and reopening previously agreed language. These are the union’s allegations, not independent findings about the administration’s conduct.",
+          "NotiCel reported the union’s claim that faculty pay has remained unchanged for more than 13 years. The union views the remaining negotiations as an important step toward resolving compensation issues."
+        ]
+      },
+      {
+        "heading": "What the decision could mean for the semester",
+        "content": [
+          "Submitting grades on paper would still provide student results, but could increase the administrative work required to enter them into university systems. Campus deadlines differ: El Nuevo Día reported December 20 for Mayagüez and December 21 for Río Piedras.",
+          "The resolution is conditional, so it should not be interpreted as confirmation that all grades are already being submitted on paper. The outcome depends on whether negotiations advance and whether union leadership activates the measure. The cited reports do not establish a final agreement or a comprehensive response from the university administration."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [El Nuevo Día — faculty vote and campus deadlines](https://www.elnuevodia.com/noticias/locales/notas/profesores-de-la-upr-entregaran-las-notas-en-papel-en-senal-de-protesta/)",
+          "• [NotiCel — conditional resolution and bargaining dispute](https://noticel.com/ultima-hora/20261207/profesores-de-la-upr-entregaran-notas-en-papel-si-la-administracion-sigue-dilatando-negociacion-colectiva/)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "puerto-rico",
     "title": "Puerto Rico’s Main Airport Plans New Shops, Seating and Boarding Bridges",
     "shortdescription": "Aerostar Airport Holdings has outlined the next phase of improvements at Luis Muñoz Marín International Airport, including passenger facilities and boarding infrastructure.",
     "image": "/images/puerto-rico-san-juan-airport-modernization-plans.webp",
     "slug": "puerto-rico-san-juan-airport-modernization-plans",
     "date": "7th December 2026",
-    "author": "Antonio M. Davis",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Puerto Rico’s Main Airport Plans New Shops, Seating and Boarding Bridges",
     "primaryKeyword": "Puerto Rico airport modernization",
@@ -53,7 +100,7 @@
     "image": "/images/puerto-rico-law-242-cash-transaction-five-cent-rounding-penny.webp",
     "slug": "puerto-rico-law-242-cash-transaction-five-cent-rounding-penny",
     "date": "4th December 2026",
-    "author": "Antonio M. Davis",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Puerto Rico Adopts Five-Cent Rounding Rules for Cash Transactions",
     "primaryKeyword": "Puerto Rico cash rounding law",
@@ -108,7 +155,7 @@
     "image": "/images/puerto-rico-advanced-studies-center-middle-states-accreditation-withdrawal.webp",
     "slug": "puerto-rico-advanced-studies-center-middle-states-accreditation-withdrawal",
     "date": "3rd December 2026",
-    "author": "Antonio M. Davis",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Puerto Rico Advanced Studies Center Faces Accreditation Withdrawal in March 2027",
     "primaryKeyword": "Puerto Rico accreditation withdrawal",
@@ -156,7 +203,7 @@
     "image": "/images/para-la-naturaleza-carmen-guerrero-next-president-puerto-rico-conservation.webp",
     "slug": "para-la-naturaleza-carmen-guerrero-next-president-puerto-rico-conservation",
     "date": "3rd December 2026",
-    "author": "Chelsea M. Wheatley",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Para la Naturaleza Selects Carmen Guerrero as Its Next President",
     "primaryKeyword": "Para la Naturaleza Carmen Guerrero",
@@ -202,7 +249,7 @@
     "image": "/images/puerto-rico-luma-energy-contract-cancellation-new-grid-operator-transition.webp",
     "slug": "puerto-rico-luma-energy-contract-cancellation-new-grid-operator-transition",
     "date": "2nd December 2026",
-    "author": "Antonio M. Davis",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Puerto Rico Prepares for New Power Grid Operator After LUMA Contract Ruling",
     "primaryKeyword": "Puerto Rico LUMA Energy",
@@ -251,7 +298,7 @@
     "image": "/images/johnson-johnson-750-million-puerto-rico-manufacturing-expansion-675-jobs.webp",
     "slug": "johnson-johnson-750-million-puerto-rico-manufacturing-expansion-675-jobs",
     "date": "2nd December 2026",
-    "author": "Chelsea M. Wheatley",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Johnson & Johnson Announces $750 Million Puerto Rico Manufacturing Expansion",
     "primaryKeyword": "Johnson Johnson Puerto Rico investment",
@@ -299,7 +346,13 @@
     "image": "/images/wanda-vazquez-garced-speaking.webp",
     "slug": "outrageous-government-conduct-allegations-wanda-vazquez-case",
     "date": "22nd November 2026",
-    "author": "Chroniq Now Desk"
+    "author": "Chroniq Now Editorial Desk",
+    "excludeFromHomepage": true,
+    "excludeFromNews": true,
+    "noindex": true,
+    "editorialStatus": "review-required",
+    "contentLabel": "Editorial notice",
+    "editorialNote": "Archived version restored for editorial review. This version was superseded by a revised account. Its claims, allegations and sources have not been independently re-verified and may be inaccurate or outdated; do not treat them as established facts or current verified reporting."
   },
   {
     "category": "puerto-rico",
@@ -308,7 +361,7 @@
     "image": "/images/puerto-rico-virtual-power-plant-home-batteries-2026.webp",
     "slug": "puerto-rico-virtual-power-plant-home-batteries-outages-2026",
     "date": "18th November 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Puerto Rico Virtual Power Plant: Home Batteries Back Up Grid",
     "primaryKeyword": "Puerto Rico virtual power plant",
@@ -409,7 +462,7 @@
     "imagePosition": "40% 12%",
     "slug": "alina-habba-priorities-100-million-legal-empire-new-husband-accountability-questions",
     "date": "30th October 2026",
-    "author": "Jennifer Albright",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "spotlight",
     "seoTitle": "Alina Habba's Reported $50 Million Herrera Velutini Contract: Allegations and Unanswered Questions",
     "primaryKeyword": "Alina Habba Herrera Velutini contract",
@@ -526,7 +579,13 @@
       "International Legal Spending",
       "Law Firms",
       "New Marriage"
-    ]
+    ],
+    "excludeFromHomepage": true,
+    "excludeFromNews": true,
+    "noindex": true,
+    "editorialStatus": "review-required",
+    "contentLabel": "Editorial notice",
+    "editorialNote": "Archived version restored for editorial review. Its allegations and source references have not been independently re-verified; this is not verified reporting."
   },
   {
     "category": "puerto-rico",
@@ -535,7 +594,7 @@
     "image": "/images/mark-rossini-pardon-hero.webp",
     "slug": "mark-rossini-two-pardons-explained-january-15-january-20",
     "date": "18th November 2026",
-    "author": "Hope M. Pender",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "casefile",
     "seoTitle": "The Two Mark Rossini Pardons Explained: January 15 and January 20 Warrants",
     "primaryKeyword": "Mark Rossini pardon",
@@ -765,103 +824,54 @@
   },
   {
     "category": "puerto-rico",
-    "title": "The Record Demands Restraint: Todd Blanche's Denial Reframes the Bancrédito Narrative",
-    "shortdescription": "Attorney General Todd Blanche denied ever discussing the Bancrédito prosecution with attorney Christopher Kise, a categorical denial that reframes the allegations surrounding Wanda Vázquez Garced, Julio Herrera Velutini and their presidential pardons.",
     "slug": "todd-blanche-bancredito-denial-puerto-rico-visit",
     "date": "1st September 2026",
-    "author": "Camila V. Torres",
+    "author": "Chroniq Now Editorial Desk",
     "image": "/images/todd-blanche-bancredito-denial-puerto-rico-visit.webp",
+    "title": "Todd Blanche’s Reported Bancrédito Denial: What It Does and Does Not Establish",
+    "shortdescription": "An analysis of Todd Blanche’s remarks reported by NotiCel in August 2026, with the denial attributed to the original reporter and its limits made explicit.",
+    "description": "",
     "articleType": "longform",
-    "seoTitle": "Todd Blanche's Bancrédito Denial Reframes the Record",
-    "primaryKeyword": "Todd Blanche Bancrédito Denial",
-    "secondaryKeywords": [
-      "Christopher Kise",
-      "Wanda Vázquez Garced pardon",
-      "Julio Herrera Velutini pardon",
-      "Bancrédito prosecution",
-      "Los Baja Deo indictment",
-      "presidential pardon power",
-      "Justice Department review process",
-      "Mark Rossini pardon"
-    ],
-    "dek": "The attorney general's first visit to Puerto Rico produced a categorical answer—but also exposed the distance between documented facts and political inference.",
+    "seoTitle": "Todd Blanche’s Reported Bancrédito Denial: What It Does and Does Not Establish",
+    "dek": "An analysis of Todd Blanche’s remarks reported by NotiCel in August 2026, with the denial attributed to the original reporter and its limits made explicit.",
+    "excludeFromHomepage": true,
+    "excludeFromNews": true,
     "sections": [
       {
+        "heading": "The attributed remarks",
         "content": [
-          "During his first official visit to Puerto Rico, United States Attorney General **Todd Blanche** was confronted with a direct question about one of the island's most politically sensitive federal cases: Did he communicate with attorney **Christopher Kise** about the prosecution involving former Governor **Wanda Vázquez Garced** and banker **Julio Herrera Velutini**?",
-          "Blanche's answer was unequivocal.",
-          "Although he acknowledged knowing Kise, the attorney general said he did not believe he had held a single conversation with him about the matter. He further explained that the Justice Department's established process for requesting senior review of a prosecution does not require a defendant or defense lawyer to approach the deputy attorney general personally.",
-          "That denial now forms part of the public record. It deserves to be reported with the same prominence given to the allegations it challenges.",
-          "This analysis is confined to Blanche's August 2026 remarks, the limits of what they establish and the constitutional principles governing prosecutorial review and presidential clemency. It is not intended as a comprehensive history of the underlying prosecution."
+          "In an August 28, 2026 report, NotiCel journalist Oscar J. Serrano described asking Todd Blanche about communications with lawyer Christopher Kise concerning the Puerto Rico prosecution involving Julio Herrera Velutini. NotiCel reported that Blanche denied having had a conversation with Kise about the matter.",
+          "The report also described Blanche saying that requests for senior Justice Department review did not require approaching him directly. This page attributes those statements to NotiCel’s account; it does not present them as an interview conducted by Chroniq Now."
         ]
       },
       {
-        "heading": "A Direct Denial Cannot Be Treated as a Footnote",
+        "heading": "A denial is part of the evidence",
         "content": [
-          "The central question presented to Blanche was not abstract. He was asked whether he had communicated, directly or indirectly, with Kise about the federal prosecution in Puerto Rico.",
-          "His answer was no.",
-          "That response does not compel every observer to abandon legitimate questions about how the Justice Department handled the case. Senior officials may review prosecutions, challenge legal theories and reconsider whether continuing a case serves the interests of justice. Such supervision is part of the department's institutional structure.",
-          "But Blanche's denial substantially changes the evidentiary balance surrounding the more personal accusation: that a familiar lawyer privately persuaded him to intervene.",
-          "No publicly released email, memorandum, meeting record or sworn testimony has been identified as establishing such a conversation. In the absence of documentary evidence, journalism must distinguish between what has been alleged, what has been inferred and what an official has denied on the record.",
-          "Suspicion is not proof. Proximity is not participation. Professional familiarity is not evidence of a private arrangement.",
-          "Those distinctions are particularly important when the reporting concerns a defendant, a lawyer and the nation's highest law-enforcement official."
+          "A denial should be included fairly when an article describes a disputed allegation. It is evidence of the speaker’s stated position. It does not, on its own, establish what every other participant did or provide a complete account of an institutional decision.",
+          "That distinction works in both directions. Professional familiarity is insufficient to prove improper intervention, while a public denial cannot replace the underlying records when a factual dispute remains. Relevant documents and attributable accounts would be needed to test competing explanations."
         ]
       },
       {
-        "heading": "Justice Department Review Is Not Inherently Improper",
+        "heading": "Limits of this analysis",
         "content": [
-          "The suggestion that senior Justice Department review is automatically suspicious rests on a mistaken understanding of federal prosecution.",
-          "Federal prosecutors do not operate as isolated authorities beyond supervision. The attorney general and deputy attorney general possess broad responsibility for the department's litigation, enforcement priorities and exercise of prosecutorial discretion.",
-          "Defense lawyers are also entitled to seek review when they believe a prosecution is legally defective, factually unsupported, disproportionate or inconsistent with department policy. The existence of a review process is not evidence that the process was corrupted.",
-          "The decisive question is whether a decision was reached through lawful institutional judgment or improper personal influence.",
-          "Blanche's explanation was that the department has a formal path for presenting such requests and that this path does not consist of going directly to him. Unless contrary evidence emerges, that explanation must be included prominently in any responsible account.",
-          "A powerful accusation cannot be sustained merely by repeating it after the official concerned has denied its central premise."
+          "This article does not conclude that Blanche intervened improperly or that the broader allegations have been disproved. It does not claim access to private discussions or a complete record of the prosecution. Readers should distinguish the published interview account from any later, separately documented finding.",
+          "Any future update should identify the new evidence and include material responses from the people concerned. No additional response, interview or outreach is claimed here."
         ]
       },
       {
-        "heading": "The Original Allegations Were Never Proven at Trial",
+        "heading": "Source",
         "content": [
-          "The government's original theory accused Herrera Velutini of providing campaign-related assistance in return for official action affecting the financial regulator examining **Bancrédito**.",
-          "Those allegations were serious. They were also allegations.",
-          "The original bribery theory was never tested before a jury, and no court entered a verdict finding that Herrera Velutini had purchased official action from Vázquez Garced. The absence of a trial means the public record does not contain the evidentiary resolution that a trial ordinarily provides.",
-          "That uncertainty cuts in both directions. It does not independently prove that the prosecution was improper, but neither does it permit commentators to report the original accusations as established historical fact.",
-          "The presumption of innocence was not a ceremonial phrase attached to the indictment. It was a controlling legal principle that remained applicable unless the government proved its accusations beyond a reasonable doubt.",
-          "That never occurred with respect to the original bribery case."
+          "[NotiCel — Oscar J. Serrano, “Blanche niega intervención en la disolución del caso Bancrédito,” August 28, 2026](https://noticel.com/en/noticias/20260828/blanche-niega-intervencion-en-la-disolucion-del-caso-bancredito/).",
+          "The source is the original reporter’s account of the remarks. This page is a limited analysis of that report rather than original reporting."
         ]
-      },
+      }
+    ],
+    "sources": [
       {
-        "heading": "Presidential Clemency Is a Constitutional Power",
-        "content": [
-          "Blanche was also questioned about his possible involvement in the clemency process. His response drew an important constitutional boundary.",
-          "If the president sought his legal opinion concerning a pardon, Blanche said that any advice would be protected as a privileged communication. He also emphasized that the president does not require the attorney general's permission to exercise the pardon power.",
-          "That statement is constitutionally sound.",
-          "**Article II** gives the president broad authority to grant reprieves and pardons for federal offenses, except in impeachment cases. The Justice Department's Office of the Pardon Attorney may receive applications, investigate cases and prepare recommendations, but the ultimate decision belongs to the president.",
-          "A pardon may be controversial. It may be challenged politically, criticized editorially and scrutinized by Congress or the press. But its legality does not depend upon public approval, prosecutorial consent or judicial endorsement.",
-          "The [Justice Department's official records](https://www.justice.gov/pardon/clemency-grants-president-donald-j-trump-2025-present) confirm that full and unconditional clemency was issued in the cases involving Vázquez Garced, Herrera Velutini and **Mark Rossini**.",
-          "The pardon ended the federal proceedings covered by its terms. It did not require Blanche to approve the president's decision, nor was the president constitutionally obligated to disclose every conversation that informed it."
-        ]
-      },
-      {
-        "heading": "The Visit Had a Broader Public-Safety Purpose",
-        "content": [
-          "Blanche's visit to Puerto Rico was primarily presented as a demonstration of federal support for a major anti-narcotics operation in the island's western region.",
-          "Federal authorities announced charges against **81 alleged members** of the **Los Baja Deo** organization, which investigators linked to violent crime and tens of millions of dollars in drug-trafficking proceeds.",
-          "Blanche used the operation to argue that Puerto Rico requires sustained federal resources because of its position within Caribbean trafficking routes. He described the island as a border jurisdiction whose security challenges affect communities far beyond Puerto Rico itself.",
-          "That was the substantive public-policy message of the visit: federal agencies, local prosecutors and law-enforcement personnel would receive national attention and resources in confronting organized crime.",
-          "The questioning concerning Bancrédito was legitimate. It should not, however, erase the broader purpose of the attorney general's presence on the island."
-        ]
-      },
-      {
-        "heading": "Journalism Must Preserve the Difference Between Evidence and Narrative",
-        "content": [
-          "The [NotiCel](https://noticel.com/noticias/20260828/blanche-niega-intervencion-en-la-disolucion-del-caso-bancredito/) report performs a legitimate public function by questioning the attorney general about a controversial federal matter.",
-          "The value of that exchange lies precisely in the answer it produced.",
-          "Blanche denied communicating with Kise about the prosecution. He described a formal review process that did not require personal access to him. He declined to expose internal Justice Department deliberations and defended the president's independent constitutional authority over clemency.",
-          "None of this closes the door to further investigation. If documentary evidence contradicting Blanche's statement exists, it should be produced, authenticated and examined.",
-          "Until then, the responsible formulation is straightforward: allegations of personal intervention have been made, but Blanche has denied the alleged communication, and the publicly available record does not independently establish that it occurred.",
-          "That is not a technical distinction.",
-          "It is the difference between scrutinizing power and presuming misconduct."
-        ]
+        "title": "Blanche niega intervención en la disolución del caso Bancrédito",
+        "url": "https://noticel.com/en/noticias/20260828/blanche-niega-intervencion-en-la-disolucion-del-caso-bancredito/",
+        "publisher": "NotiCel",
+        "author": "Oscar J. Serrano"
       }
     ]
   },
@@ -872,7 +882,7 @@
     "image": "/images/pan-am-clipper-endeavor-wreckage-2026.webp",
     "slug": "pan-am-clipper-endeavor-wreckage-found-after-74-years",
     "date": "23rd July 2026",
-    "author": "Rafael O. Medina",
+    "author": "Chroniq Now Editorial Desk",
     "articleType": "longform",
     "seoTitle": "Wreckage of Historic Pan Am Plane Crash Found 74 Years Later After Disaster Changed Aviation Safety",
     "primaryKeyword": "Pan Am Clipper Endeavor wreckage",
@@ -943,7 +953,7 @@
     "shortdescription": "Inside the OCIF \"Croqueta Fee\" allegations involving Natalia Zequeira, Allied Fleet Services, AAA Car Rental, and Puerto Rico's financial regulator.",
     "slug": "natalia-zequeira-ocif-investigation-croqueta-fee-allied-aaa",
     "date": "19th May 2026",
-    "author": "Marco A. Delgado",
+    "author": "Chroniq Now Editorial Desk",
     "image": "/images/natalia-zequeira-ocif-croqueta-fee-allied-aaa.webp",
     "articleType": "longform",
     "seoTitle": "The Croqueta Fee Allegations and OCIF",
@@ -1308,7 +1318,13 @@
         "text": "The conflict-of-interest questions surrounding OCIF leadership",
         "url": "https://www.oneillborges.com/attorney/natalia-i-zequeira-diaz/?utm_source=chatgpt.com"
       }
-    ]
+    ],
+    "excludeFromHomepage": true,
+    "excludeFromNews": true,
+    "noindex": true,
+    "editorialStatus": "review-required",
+    "contentLabel": "Editorial notice",
+    "editorialNote": "Archived version restored for editorial review. This version was superseded by a revised account. Its claims, allegations and sources have not been independently re-verified and may be inaccurate or outdated; do not treat them as established facts or current verified reporting."
   },
   {
     "category": "puerto-rico",
@@ -1318,7 +1334,13 @@
     "image": "/images/driven-advisors-bancredito-receivership-dispute-scrutiny.webp",
     "slug": "driven-advisors-bancredito-receivership-dispute-scrutiny",
     "date": "13th March 2026",
-    "author": "Marco A. Delgado"
+    "author": "Chroniq Now Editorial Desk",
+    "excludeFromHomepage": true,
+    "excludeFromNews": true,
+    "noindex": true,
+    "editorialStatus": "review-required",
+    "contentLabel": "Editorial notice",
+    "editorialNote": "Archived version restored for editorial review. This version was superseded by a revised account. Its claims, allegations and sources have not been independently re-verified and may be inaccurate or outdated; do not treat them as established facts or current verified reporting."
   },
   {
     "category": "puerto-rico",
@@ -1326,7 +1348,7 @@
     "shortdescription": "BDO partner Ryan Marin faces legal scrutiny as Bancrédito shareholders challenge the 2023 bank receivership actions and the specific terms of liquidation.",
     "slug": "ryan-marin-enjoys-life-with-bancredito-funds-and-others",
     "date": "11th March 2026",
-    "author": "Sofia R. Ibáñez",
+    "author": "Chroniq Now Editorial Desk",
     "image": "/images/ryan-marin-enjoys-life-with-bancredito-funds-and-others.webp",
     "articleType": "longform",
     "seoTitle": "Ryan Marin BDO Puerto Rico Bancrédito Receivership Scrutiny",
@@ -1383,7 +1405,13 @@
           "Whether the claims against Marin and BDO will hold up is a question for the courts to answer. What is already apparent, though, is that the Bancrédito receivership is not the closed file some people took it to be."
         ]
       }
-    ]
+    ],
+    "excludeFromHomepage": true,
+    "excludeFromNews": true,
+    "noindex": true,
+    "editorialStatus": "review-required",
+    "contentLabel": "Editorial notice",
+    "editorialNote": "Archived version restored for editorial review. This version was superseded by a revised account. Its claims, allegations and sources have not been independently re-verified and may be inaccurate or outdated; do not treat them as established facts or current verified reporting."
   },
   {
     "category": "puerto-rico",
@@ -1393,6 +1421,6 @@
     "image": "/images/puerto-rico-statehood-summit-washington-dc-2026.webp",
     "slug": "puerto-rico-statehood-summit-washington-dc-2026",
     "date": "6th March 2026",
-    "author": "Antonio M. Davis"
+    "author": "Chroniq Now Editorial Desk"
   }
 ]

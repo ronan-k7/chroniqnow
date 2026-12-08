@@ -1,165 +1,56 @@
-import type { Metadata } from "next";
 import Link from "next/link";
-import Script from "next/script";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
+import PublisherPage, { publisherPageMetadata } from "@/components/PublisherPage";
+import { publisher } from "@/lib/publisher";
 
 export const dynamic = "force-static";
+const title = "Editorial policy";
+const description = "Chroniq Now's standards for accuracy, attribution, clear article labels, editorial accountability, corrections and original reporting.";
+export const metadata = publisherPageMetadata("editorial-policy", title, description);
 
-export const metadata: Metadata = {
-  title: "Our Ethics – Chroniq Now Editorial Policy",
-  description:
-    "Chroniq Now’s editorial policy: accuracy first, independence, transparency, clear labeling, and accountable corrections.",
-  alternates: { canonical: "https://www.chroniqnow.com/editorial-policy" },
-  openGraph: {
-    title: "Our Ethics",
-    description:
-      "Chroniq Now’s editorial policy: accuracy first, independence, transparency, clear labeling, and accountable corrections.",
-    url: "https://www.chroniqnow.com/editorial-policy",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Our Ethics",
-    description:
-      "Chroniq Now’s editorial policy: accuracy first, independence, transparency, clear labeling, and accountable corrections.",
-  },
-};
+const labels = [
+  { label: "News", meaning: "Reporting of events and facts supported by identified evidence. Headlines should describe what the evidence establishes and attribute allegations." },
+  { label: "Analysis", meaning: "Interpretation of documented events, evidence or data. The writer's reasoning and the limits of the evidence should be clear." },
+  { label: "Opinion", meaning: "A stated viewpoint or argument. Factual claims still require checking, and relevant interests or relationships should be disclosed." },
+  { label: "Investigation", meaning: "Original reporting that examines a public-interest question using documents, data, interviews or other independently assessed evidence. A summary of another publisher's investigation does not qualify as Chroniq Now's own investigation." },
+];
 
 export default function EditorialPolicyPage() {
   return (
-    <>
-      <Script
-        id="editorial-policy-jsonld"
-        type="application/ld+json"
-        strategy="afterInteractive"
-      >
-        {JSON.stringify({
-          "@context": "https://schema.org",
-          "@graph": [
-            {
-              "@type": "WebPage",
-              "@id": "https://www.chroniqnow.com/editorial-policy",
-              url: "https://www.chroniqnow.com/editorial-policy",
-              name: "Our Ethics",
-              isPartOf: { "@id": "https://www.chroniqnow.com/#website" },
-              inLanguage: "en",
-              description:
-                "Chroniq Now’s editorial policy covering accuracy, independence, transparency, corrections, and labeling.",
-              breadcrumb: {
-                "@id": "https://www.chroniqnow.com/editorial-policy#breadcrumb",
-              },
-              publisher: { "@id": "https://www.chroniqnow.com/#newsorg" },
-            },
-            {
-              "@type": "WebSite",
-              "@id": "https://www.chroniqnow.com/#website",
-              name: "Chroniq Now",
-              url: "https://www.chroniqnow.com/",
-              publisher: { "@id": "https://www.chroniqnow.com/#newsorg" },
-            },
-            {
-              "@type": "NewsMediaOrganization",
-              "@id": "https://www.chroniqnow.com/#newsorg",
-              name: "Chroniq Now",
-              url: "https://www.chroniqnow.com/",
-              email: "contact@chroniqnow.com",
-              ethicsPolicy: "https://www.chroniqnow.com/editorial-policy",
-              correctionsPolicy: "https://www.chroniqnow.com/correction-policy",
-            },
-            {
-              "@type": "BreadcrumbList",
-              "@id": "https://www.chroniqnow.com/editorial-policy#breadcrumb",
-              itemListElement: [
-                {
-                  "@type": "ListItem",
-                  position: 1,
-                  name: "Home",
-                  item: "https://www.chroniqnow.com/",
-                },
-                {
-                  "@type": "ListItem",
-                  position: 2,
-                  name: "Our Ethics",
-                  item: "https://www.chroniqnow.com/editorial-policy",
-                },
-              ],
-            },
-          ],
-        })}
-      </Script>
-      <div className="bg-white min-h-screen overflow-x-hidden">
-        <Navbar />
-        <header className="px-4 sm:px-6 lg:px-8 pt-12 sm:pt-16 pb-8 sm:pb-12">
-          <div className="mx-auto w-full max-w-6xl">
-            <span className="inline-flex items-center gap-2 rounded-full border border-neutral-200 bg-white px-3 py-1 text-xs sm:text-[13px] font-medium text-neutral-700">
-              Editorial Policy
-            </span>
-            <h1 className="mt-4 text-balance text-3xl sm:text-5xl md:text-6xl font-extrabold leading-tight tracking-tight">
-              Our Ethics
-            </h1>
-            <p className="mt-4 max-w-3xl text-pretty text-neutral-700 text-base sm:text-lg md:text-[1.15rem] leading-relaxed">
-              Trust is the only thing that matters in news. Without it, we're just adding to the noise. This page isn't filled with legal jargon or empty promises. It's our code. It’s the set of rules we hold ourselves to every single day. This is how we earn your trust.
-            </p>
-          </div>
-        </header>
-
-        <main className="px-4 sm:px-6 lg:px-8 pb-24">
-          <article className="mx-auto w-full max-w-6xl">
-            <div className="my-8 h-px w-full bg-neutral-200" />
-
-            <section
-              aria-label="Editorial principles"
-              className="grid gap-4 sm:gap-6 md:grid-cols-2"
-            >
-              <div className="rounded-2xl border border-emerald-100 bg-emerald-50/60 p-5 sm:p-6">
-                <h3 className="text-lg sm:text-xl font-semibold text-emerald-700">Accuracy is Non‑Negotiable.</h3>
-                <p className="mt-2 text-base sm:text-[1.05rem] md:text-lg leading-relaxed text-emerald-900/90">
-                  Getting the facts right is our most important job. We don’t rush to be first; we work to be correct. That means we hunt down primary sources, we talk to people on all sides of an issue, and we verify information before we hit publish. Facts need context, and we promise to provide it so you get the full story.
-                </p>
-              </div>
-
-              <div className="rounded-2xl border border-rose-100 bg-rose-50/60 p-5 sm:p-6">
-                <h3 className="text-lg sm:text-xl font-semibold text-rose-700">Fiercely Independent. No Strings Attached.</h3>
-                <p className="mt-2 text-base sm:text-[1.05rem] md:text-lg leading-relaxed text-rose-900/90">
-                  Our loyalty is to you, our reader. Period. We are a self-funded collective, which means we don't answer to advertisers, corporate interests, or political parties. Our reporting is never for sale. Our writers don't take freebies, and they aren't allowed to cover subjects where they have a personal or financial conflict of interest.
-                </p>
-              </div>
-
-              <div className="rounded-2xl border border-sky-100 bg-sky-50/60 p-5 sm:p-6">
-                <h3 className="text-lg sm:text-xl font-semibold text-sky-700">Show, Don't Just Tell.</h3>
-                <p className="mt-2 text-base sm:text-[1.05rem] md:text-lg leading-relaxed text-sky-900/90">
-                  We believe in showing our work. Whenever possible, we’ll link directly to the original studies, data, or documents we're reporting on so you can check the facts for yourself. We use anonymous sources only as a last resort, and only when someone has critical information but could be harmed or lose their job for sharing it. When we do, we'll tell you why they need to remain anonymous.
-                </p>
-              </div>
-
-              <div className="rounded-2xl border border-amber-100 bg-amber-50/60 p-5 sm:p-6">
-                <h3 className="text-lg sm:text-xl font-semibold text-amber-700">When We Get It Wrong, We Say So.</h3>
-                <p className="mt-2 text-base sm:text-[1.05rem] md:text-lg leading-relaxed text-amber-900/90">
-                  We're human. We will make mistakes. When we do, we won’t try to sweep it under the rug. We will correct the error clearly, quickly, and transparently. We believe owning our mistakes is a sign of strength, not weakness. You can read the specifics of how we handle this on our{" "}
-                  <Link
-                    href="/correction-policy"
-                    className="font-medium underline decoration-amber-400 underline-offset-4 hover:decoration-amber-700"
-                  >
-                    Correction Policy
-                  </Link>{" "}
-                  page.
-                </p>
-              </div>
-
-              <div className="md:col-span-2 rounded-2xl border border-neutral-200 bg-white p-5 sm:p-6">
-                <h3 className="text-lg sm:text-xl font-semibold text-neutral-900">A Clear Line in the Sand.</h3>
-                <p className="mt-2 text-base sm:text-[1.05rem] md:text-lg leading-relaxed text-neutral-800">
-                  Reporting is reporting. Opinion is opinion. We don't mix the two. Our news articles are based on verified facts. If we publish a piece that is someone's expert analysis or a specific viewpoint, we will label it clearly so you always know exactly what you're reading.
-                </p>
-              </div>
-            </section>
-
-            <div className="mt-10" />
-          </article>
-        </main>
-        <Footer />
-      </div>
-    </>
+    <PublisherPage slug="editorial-policy" title={title} description={description} kicker="Editorial standards">
+      <section className="rounded-2xl border border-neutral-200 bg-neutral-50 p-5 sm:p-8">
+        <h2 className="text-xl font-bold sm:text-2xl">Accuracy and accountable decisions</h2>
+        <p className="mt-4 leading-relaxed text-neutral-700">These standards guide new work and the review of existing articles. They do not certify that every article in the archive has completed a full editorial review. Publication decisions should be made on the evidence available for the specific story.</p>
+        <p className="mt-4 leading-relaxed text-neutral-700">An editor should check the central claim, source links, quotation accuracy, dates and the distinction between an allegation and an established finding. Headlines and descriptions should reflect the evidence without sensational claims or unsupported implications about a person's motives.</p>
+        <p className="mt-4 leading-relaxed text-neutral-700">Chroniq Now uses the organizational byline <Link href="/our-team/chroniq-now-desk/" className="font-medium text-red-800 underline">Chroniq Now Editorial Desk</Link> for articles published under its editorial responsibility. A named byline should be introduced only when the contributor’s identity and authorship can be substantiated and should link to an author profile. Do not assign personal bylines at random. Experience, qualifications, expert review and professional affiliations should be published only when verified.</p>
+      </section>
+      <section className="rounded-2xl border border-neutral-200 p-5 sm:p-8">
+        <h2 className="text-xl font-bold sm:text-2xl">How article labels work</h2>
+        <p className="mt-4 leading-relaxed text-neutral-700">The article type should be visible near the headline and should match the nature of the work. Changing a label does not resolve unsupported factual claims.</p>
+        <dl className="mt-5 grid gap-4 sm:grid-cols-2">{labels.map((item) => <div key={item.label} className="rounded-xl border border-neutral-200 bg-neutral-50 p-4"><dt className="font-bold text-red-800">{item.label}</dt><dd className="mt-2 text-sm leading-relaxed text-neutral-700">{item.meaning}</dd></div>)}</dl>
+        <p className="mt-5 leading-relaxed text-neutral-700">Paid or sponsored material requires a separate prominent disclosure under our <Link href="/advertising-and-sponsored-content-policy/" className="font-medium text-red-800 underline">advertising and sponsored content policy</Link>.</p>
+      </section>
+      <section className="rounded-2xl border border-neutral-200 p-5 sm:p-8">
+        <h2 className="text-xl font-bold sm:text-2xl">Sources, allegations and replies</h2>
+        <p className="mt-4 leading-relaxed text-neutral-700">Reporting should provide specific attribution and direct links to supporting material. Where a story depends on another publisher's work, credit that work and make Chroniq Now's contribution clear. Claims about wrongdoing require a proportionate review of documents, corroboration and any relevant response.</p>
+        <p className="mt-4 leading-relaxed text-neutral-700">Give a person or organization a fair opportunity to respond to material allegations before publication. State whether outreach occurred and what response was received. Do not imply that an interview, document review or request for comment occurred unless it did. Editors should seek appropriate additional review when a story raises significant legal or reputational concerns.</p>
+        <p className="mt-4 leading-relaxed text-neutral-700">See the <Link href="/source-methodology/" className="font-medium text-red-800 underline">source methodology</Link> and <Link href="/right-of-reply-policy/" className="font-medium text-red-800 underline">right-of-reply policy</Link>.</p>
+      </section>
+      <section className="rounded-2xl border border-neutral-200 p-5 sm:p-8">
+        <h2 className="text-xl font-bold sm:text-2xl">Unresolved claims and corrections</h2>
+        <p className="mt-4 leading-relaxed text-neutral-700">If material claims cannot be supported, remove or narrow those claims, or hold the article for review. Content awaiting review should be removed from prominent news placement. A review notice should explain the uncertainty without repeating an unsupported allegation as fact.</p>
+        <p className="mt-4 leading-relaxed text-neutral-700">Substantive factual corrections should be explained in a dated note. Retain the original publication date and distinguish it from a genuine update. A page should not receive a new publication date simply to appear fresh. Overlapping articles should be consolidated where they do not provide distinct, supported information.</p>
+        <p className="mt-4 leading-relaxed text-neutral-700">To report an error, email <a href={`mailto:${publisher.correctionsEmail}`} className="break-words font-medium text-red-800 underline">{publisher.correctionsEmail}</a> with the URL and evidence. Read our <Link href="/correction-policy/" className="font-medium text-red-800 underline">correction policy</Link>.</p>
+      </section>
+      <section className="rounded-2xl border border-neutral-200 p-5 sm:p-8">
+        <h2 className="text-xl font-bold sm:text-2xl">Original work and automated tools</h2>
+        <p className="mt-4 leading-relaxed text-neutral-700">Editorial work should add useful, identifiable value through documents, interviews, local context, original data work or carefully reasoned analysis. Volume and keyword coverage are not substitutes for a useful contribution.</p>
+        <p className="mt-4 leading-relaxed text-neutral-700">If automated tools assist an article, a responsible editor must check its claims, sources and quotations. Tools must not be used to invent interviews, credentials, witnesses, documents or facts. Any material use that affects how readers should understand the work should be disclosed.</p>
+      </section>
+      <section className="rounded-2xl border border-neutral-200 p-5 sm:p-8">
+        <h2 className="text-xl font-bold sm:text-2xl">Independence</h2>
+        <p className="mt-4 leading-relaxed text-neutral-700">Our loyalty is to you, our reader. Period. We are a self-funded collective, which means we don&apos;t answer to advertisers, corporate interests, or political parties. Our reporting is never for sale. Our writers don&apos;t take freebies, and they aren&apos;t allowed to cover subjects where they have a personal or financial conflict of interest.</p>
+        <p className="mt-4 leading-relaxed text-neutral-700">See our <Link href="/ownership-and-funding/" className="font-medium text-red-800 underline">ownership and funding page</Link>. Send editorial questions or conflict-of-interest concerns to <a href={`mailto:${publisher.contactEmail}`} className="break-words font-medium text-red-800 underline">{publisher.contactEmail}</a>.</p>
+      </section>
+    </PublisherPage>
   );
 }

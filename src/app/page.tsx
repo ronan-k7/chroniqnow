@@ -1,19 +1,20 @@
 import HomaPage from "@/components/HomaPage";
 import { Metadata } from "next";
+import { EDITORIAL_DESK_NAME, EDITORIAL_DESK_URL } from "@/lib/authors";
 
 export const metadata: Metadata = {
-  title: "Chroniq Now: Breaking Global News & Headlines Daily",
+  title: "Chroniq Now: News, Context & Analysis",
   description:
-    "Chroniq Now - your trusted source for breaking global news, in-depth analysis and up-to-the-minute coverage of politics, business, culture and more.",
-  authors: [{ name: "Chroniq Now Team", url: "https://www.chroniqnow.com" }],
+    "Read news and analysis on business and the economy, U.S. politics, world affairs, health, science, sports, technology and Puerto Rico.",
+  authors: [{ name: EDITORIAL_DESK_NAME, url: EDITORIAL_DESK_URL }],
   metadataBase: new URL("https://www.chroniqnow.com"),
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Chroniq Now: Breaking Global News & Headlines Daily",
+    title: "Chroniq Now: News, Context & Analysis",
     description:
-      "Chroniq Now - your trusted source for breaking global news, in-depth analysis and up-to-the-minute coverage of politics, business, culture and more.",
+      "Read news and analysis on business and the economy, U.S. politics, world affairs, health, science, sports, technology and Puerto Rico.",
     url: "https://www.chroniqnow.com/",
     siteName: "Chroniq Now",
     images: [
@@ -29,9 +30,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Chroniq Now: Breaking Global News & Headlines Daily",
+    title: "Chroniq Now: News, Context & Analysis",
     description:
-      "Chroniq Now - your trusted source for breaking global news, in-depth analysis and up-to-the-minute coverage of politics, business, culture and more.",
+      "Read news and analysis on business and the economy, U.S. politics, world affairs, health, science, sports, technology and Puerto Rico.",
     site: "@ChroniqNow",
     images: ["/images/chroniq-now-logo.webp"],
   },
@@ -48,7 +49,7 @@ export const metadata: Metadata = {
 };
 
 export default function Home() {
-  const siteTitle = "Chroniq Now: Breaking Global News & Headlines Daily";
+  const siteTitle = "Chroniq Now: News, Context & Analysis";
   const siteUrl = "https://www.chroniqnow.com";
 
   const jsonLd = {

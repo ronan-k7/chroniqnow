@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import SearchBar from "./SearchBar";
+import { categoryLabel } from "@/lib/categories";
 
 // Split the date into parts so the header can style each piece separately
 // (big day number / weekday / month + year) instead of one plain text line.
@@ -21,17 +22,21 @@ const formatToday = () => {
 };
 
 export default function Navbar() {
-  // Start with a real date (not "") so the header has its final width on the
-  // very first paint. An empty date used to make the logo sit ~130px to the
-  // left and then jump to the right once the effect below ran – that was the
-  // "shaking" on every page load / page change.
-  const [today, setToday] = useState(formatToday);
+  // A static export cannot know the visitor's current day. Render a stable
+  // placeholder first, then keep the local date fresh without hydration errors.
+  const [today, setToday] = useState<ReturnType<typeof formatToday> | null>(null);
   const pathname = usePathname();
   const isHome = pathname === "/";
 
-  // Correct the date to the visitor's own timezone after hydration
   useEffect(() => {
-    setToday(formatToday());
+    const refreshDate = () => setToday(formatToday());
+    refreshDate();
+    const timer = window.setInterval(refreshDate, 60_000);
+    document.addEventListener("visibilitychange", refreshDate);
+    return () => {
+      window.clearInterval(timer);
+      document.removeEventListener("visibilitychange", refreshDate);
+    };
   }, []);
 
   // Site logo (public/images/chroniq-now-logo.webp, 696×118). The alt text is
@@ -67,15 +72,14 @@ export default function Navbar() {
       <div className="relative flex min-h-[48px] items-center justify-between px-2 py-2 md:min-h-0 md:px-20 md:py-8 lg:grid lg:grid-cols-[1fr_auto_1fr]">
         {/* Dateline: big serif day number in brand red, hairline divider, then tracked weekday + italic month/year (echoes the logo's bold serif + italic "Now") */}
         <time
-          dateTime={today.iso}
-          suppressHydrationWarning
-          className="hidden select-none items-center gap-2 whitespace-nowrap md:mr-4 md:flex lg:mr-0 lg:gap-3 lg:justify-self-start"
+          dateTime={today?.iso}
+          aria-label={today ? `Your local date: ${today.weekday}, ${today.day} ${today.month} ${today.year}` : "Current date"}
+          className="hidden min-w-[160px] select-none items-center gap-2 whitespace-nowrap md:mr-4 md:flex lg:mr-0 lg:gap-3 lg:justify-self-start"
         >
           <span
-            suppressHydrationWarning
-            className="font-serif text-3xl font-bold lg:text-[2.6rem] leading-none tracking-tight text-[#B30D1D] tabular-nums"
+              className="font-serif text-3xl font-bold lg:text-[2.6rem] leading-none tracking-tight text-[#B30D1D] tabular-nums"
           >
-            {today.day}
+            {today?.day ?? "—"}
           </span>
           <span
             aria-hidden="true"
@@ -83,16 +87,14 @@ export default function Navbar() {
           />
           <span className="flex flex-col gap-1 leading-none">
             <span
-              suppressHydrationWarning
-              className="text-[10px] font-bold uppercase tracking-[0.2em] lg:text-[11px] lg:tracking-[0.24em] text-[#B30D1D]"
+                  className="text-[10px] font-bold uppercase tracking-[0.2em] lg:text-[11px] lg:tracking-[0.24em] text-[#B30D1D]"
             >
-              {today.weekday}
+              {today?.weekday ?? "Today"}
             </span>
             <span
-              suppressHydrationWarning
-              className="font-serif text-[13px] italic lg:text-[15px] lg:tracking-wide text-gray-800"
+                  className="font-serif text-[13px] italic lg:text-[15px] lg:tracking-wide text-gray-800"
             >
-              {today.month} {today.year}
+              {today ? `${today.month} ${today.year}` : "Current date"}
             </span>
           </span>
         </time>
@@ -112,20 +114,20 @@ export default function Navbar() {
 
       {/* desktop nav */}
       <div className="hidden md:flex items-center justify-between px-20 py-3 border-t border-red-100">
-        <ul className="flex space-x-8 text-sm font-medium text-gray-900">
+        <ul className="flex flex-wrap justify-center gap-x-6 gap-y-3 text-sm font-medium text-gray-900">
           {navItems.map((item, i) => (
             <li key={i} className="relative">
               {item === "home" ? (
-                <Link href="/" className="flex items-center" title={item.toUpperCase()}>
-                  {item.replace("-", " ").toUpperCase()}
+                <Link href="/" className="flex items-center whitespace-nowrap" title={categoryLabel(item)}>
+                  {categoryLabel(item).toUpperCase()}
                 </Link>
               ) : (
                 <Link
                   href={`/${item.toLowerCase()}/`}
-                  className="flex items-center"
-                  title={item.toUpperCase()}
+                  className="flex items-center whitespace-nowrap"
+                  title={categoryLabel(item)}
                 >
-                  {item.replace("-", " ").toUpperCase()}
+                  {categoryLabel(item).toUpperCase()}
                 </Link>
               )}
             </li>
@@ -139,16 +141,16 @@ export default function Navbar() {
           {navItems.map((item, i) => (
             <li key={i} className="relative pr-1">
               {item === "home" ? (
-                <Link href="/" className="flex items-center" title={item.toUpperCase()}>
-                  {item.replace("-", " ").toUpperCase()}
+                <Link href="/" className="flex items-center whitespace-nowrap" title={categoryLabel(item)}>
+                  {categoryLabel(item).toUpperCase()}
                 </Link>
               ) : (
                 <Link
                   href={`/${item.toLowerCase()}/`}
-                  className="flex items-center"
-                  title={item.toUpperCase()}
+                  className="flex items-center whitespace-nowrap"
+                  title={categoryLabel(item)}
                 >
-                  {item.replace("-", " ").toUpperCase()}
+                  {categoryLabel(item).toUpperCase()}
                 </Link>
               )}
             </li>

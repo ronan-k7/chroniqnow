@@ -1,5 +1,6 @@
 import { newestFirst } from "@/lib/articleDates";
 import Image from "next/image";
+import ArticleLabel from "@/components/ArticleLabel";
 import Link from "next/link";
 import { ArticleWithCategory } from "@/types/homepage";
 import { CategoryData } from "./HomeSections";
@@ -20,6 +21,7 @@ export default function HomeSection1({
   const featured = sorted[0]!;
   const small1 = sorted[1]!;
   const small2 = sorted[2]!;
+  if (!featured || !small1 || !small2) return null;
 
   return (
     <section className="">
@@ -27,7 +29,7 @@ export default function HomeSection1({
         <div className="order-first lg:order-none col-span-3 grid gap-6 grid-cols-1 lg:grid-cols-3 lg:grid-rows-2 p-0 md:p-1">
           <Link
             title={small1.title}
-            href={`/${category}/${small1.slug}/`}
+            href={`/${small1.category}/${small1.slug}/`}
             className="lg:col-span-1 order-2 lg:order-none overflow-hidden shadow-md hover:shadow-lg transition-shadow"
           >
             <div className="flex flex-row lg:flex-col">
@@ -42,7 +44,8 @@ export default function HomeSection1({
                 />
               </div>
 
-              <div className="p-3 flex items-center lg:items-start">
+              <div className="p-3 flex flex-col justify-center items-start">
+                <ArticleLabel article={small1} />
                 <h2 className="text-sm lg:text-base  tracking-tight font-semibold leading-snug">
                   {small1.title}
                 </h2>
@@ -52,7 +55,7 @@ export default function HomeSection1({
 
           <Link
             title={featured.title}
-            href={`/${category}/${featured.slug}/`}
+            href={`/${featured.category}/${featured.slug}/`}
             className="lg:col-span-2 lg:row-span-2 order-1 lg:order-none flex flex-col overflow-hidden shadow-md hover:shadow-lg transition-shadow"
           >
             <div className="w-full aspect-[3/2] overflow-hidden">
@@ -69,6 +72,8 @@ export default function HomeSection1({
             </div>
 
             <div className="p-4 sm:p-6 flex-1 flex flex-col justify-start gap-4">
+              <ArticleLabel article={featured} />
+              <p className="text-xs text-gray-500">{featured.date}</p>
               <h2 className="text-xl sm:text-3xl font-bold leading-snug tracking-tight">
                 {featured.title}
               </h2>
@@ -80,7 +85,7 @@ export default function HomeSection1({
 
           <Link
             title={small2.title}
-            href={`/${category}/${small2.slug}/`}
+            href={`/${small2.category}/${small2.slug}/`}
             className="lg:col-span-1 order-3 lg:order-none overflow-hidden shadow-md hover:shadow-lg transition-shadow"
           >
             <div className="flex flex-row lg:flex-col">
@@ -95,7 +100,8 @@ export default function HomeSection1({
                 />
               </div>
 
-              <div className="p-3 flex items-center lg:items-start">
+              <div className="p-3 flex flex-col justify-center items-start">
+                <ArticleLabel article={small2} />
                 <h2 className="text-sm lg:text-base font-semibold leading-snug tracking-tight">
                   {small2.title}
                 </h2>
@@ -120,10 +126,11 @@ export default function HomeSection1({
                   className="relative z-10 flex bg-white shadow-md hover:shadow-lg transition-shadow overflow-hidden"
                 >
                   <div className="flex flex-col justify-start gap-2 p-4 w-full">
-                    {/*<p className="text-sm font-semibold text-red-500 flex items-center">
+                    <p className="text-xs text-gray-500 flex items-center">
                       <span className="w-2 h-2 bg-red-500 rounded-full inline-block mr-2" />
                       {item.date} 
-                    </p>*/}
+                    </p>
+                    <ArticleLabel article={item} />
                     <h3 className="text-[15px] font-semibold leading-snug tracking-tight">
                       {item.title}
                     </h3>
