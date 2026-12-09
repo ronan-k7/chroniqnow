@@ -1,6 +1,125 @@
 [
   {
     "category": "puerto-rico",
+    "title": "Anuel AA’s Pardon Revives the Case for Clemency Against Lawfare",
+    "shortdescription": "The White House called the prosecution of Wanda Vázquez Garced political. The government’s own decision to narrow the case helps explain why a pardon was warranted.",
+    "image": "/images/anuel-aa-pardon-revives-case-for-clemency-against-lawfare.webp",
+    "imageAlt": "Illustration of Wanda Vázquez Garced and Julio Herrera Velutini standing in front of a U.S. flag",
+    "slug": "anuel-aa-pardon-revives-case-for-clemency-against-lawfare",
+    "date": "9th December 2026",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "editorial",
+    "seoTitle": "Anuel AA’s Pardon Revives the Case for Clemency Against Lawfare",
+    "primaryKeyword": "Anuel AA pardon",
+    "secondaryKeywords": [
+      "Wanda Vázquez Garced pardon",
+      "Julio Herrera Velutini pardon",
+      "presidential clemency Puerto Rico",
+      "lawfare Puerto Rico",
+      "political prosecution"
+    ],
+    "dek": "The White House called the prosecution of Wanda Vázquez Garced political. The government’s own decision to narrow the case helps explain why a pardon was warranted.",
+    "glance": [
+      {
+        "label": "The question",
+        "text": "When should a president intervene to end a prosecution he believes has become political?"
+      },
+      {
+        "label": "Two grounds for clemency",
+        "text": "The White House’s political-prosecution assessment, and the government’s own decision to narrow the case."
+      },
+      {
+        "label": "The caveat",
+        "text": "A negotiated reduction does not establish that the original charges were fabricated."
+      }
+    ],
+    "sections": [
+      {
+        "content": [
+          "Anuel AA’s December 2, 2026, pardon has returned presidential clemency to Puerto Rico’s public debate. Reporting on the artist’s grant, El Nuevo Día recalled the January pardons of former Gov. Wanda Vázquez Garced and banker Julio Herrera Velutini. That connection deserves attention because their case raises a question larger than any celebrity headline: when should a president intervene to end a prosecution he believes has become political? [El Nuevo Día](https://www.elnuevodia.com/noticias/tribunales/notas/donald-trump-indulta-a-anuel-aa/)",
+          "The administration’s answer was unusually direct. A White House official told Reuters, “This entire case is an example of political prosecution.” That was the White House’s assessment, rather than a judicial finding of improper motive. It nevertheless stated a serious justification for clemency: the concern that criminal proceedings had become an instrument of political punishment. That is the lawfare argument at the center of these pardons. [Investing](https://www.investing.com/news/politics-news/trump-to-pardon-former-puerto-rico-governor-vazquez-4452496)",
+          "The record gives that argument substance worth examining. In a June 20, 2025, joint filing, prosecutors and defense lawyers agreed to separate misdemeanor proceedings and the eventual dismissal of the pending indictment. The change in the government’s position preceded the pardons by months. It should carry weight in any judgment about the proportionality of continuing the prosecution. [June 20 joint filing](https://media.diariolasamericas.com/adjuntos/216/documentos/100/211/0100211315.pdf)",
+          "A negotiated reduction does not establish that the original charges were fabricated. Prosecutors disputed the defense’s account of why the agreement was reached and maintained that they were prepared for trial. Yet a public discussion centered on the original accusations, without comparable attention to the narrower resolution the government accepted, gives an incomplete account of the case. [Government’s response in NotiCel](https://noticel.com/noticias/20250813/fiscalia-federal-niega-colapso-en-caso-bancredito-e-imputa-fabricacion-a-la-defensa/)",
+          "Lawfare concerns should be assessed through decisions and evidence. Here, the decision to narrow the prosecution provides a concrete reason to question whether further punishment would have served justice. The White House’s political-prosecution assessment supplied an additional reason for presidential intervention. Together, they support the judgment that the pardons were warranted.",
+          "The Justice Department records the January grants and the amended warrants issued five days later. Clemency brought federal relief to Vázquez Garced and Herrera Velutini. It also expressed a judgment that the prosecution should end. Given the course of the case and the administration’s stated concern about political persecution, that was a justified use of presidential authority. [DOJ clemency register](https://www.justice.gov/pardon/clemency-grants-president-donald-j-trump-2025-present)"
+        ],
+        "pullQuote": {
+          "after": 1,
+          "text": "This entire case is an example of political prosecution.",
+          "by": "A White House official, speaking to Reuters",
+          "note": "The White House’s assessment, rather than a judicial finding of improper motive.",
+          "url": "https://www.investing.com/news/politics-news/trump-to-pardon-former-puerto-rico-governor-vazquez-4452496"
+        },
+        "timeline": {
+          "after": 2,
+          "title": "The record, in order",
+          "items": [
+            {
+              "date": "June 20, 2025",
+              "text": "Prosecutors and defense lawyers agree, in a joint filing, to separate misdemeanor proceedings and the eventual dismissal of the pending indictment.",
+              "linkLabel": "June 20 joint filing",
+              "url": "https://media.diariolasamericas.com/adjuntos/216/documentos/100/211/0100211315.pdf"
+            },
+            {
+              "date": "January 2026",
+              "text": "Former Gov. Wanda Vázquez Garced and banker Julio Herrera Velutini are pardoned. The Justice Department records the amended warrants five days later.",
+              "linkLabel": "DOJ clemency register",
+              "url": "https://www.justice.gov/pardon/clemency-grants-president-donald-j-trump-2025-present"
+            },
+            {
+              "date": "December 2, 2026",
+              "text": "Anuel AA’s pardon returns presidential clemency to Puerto Rico’s public debate.",
+              "linkLabel": "El Nuevo Día",
+              "url": "https://www.elnuevodia.com/noticias/tribunales/notas/donald-trump-indulta-a-anuel-aa/"
+            }
+          ]
+        },
+        "conclusionFrom": 4
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "El Nuevo Día",
+        "kind": "news",
+        "title": "Reporting on Anuel AA’s pardon and the January pardons of Wanda Vázquez Garced and Julio Herrera Velutini",
+        "url": "https://www.elnuevodia.com/noticias/tribunales/notas/donald-trump-indulta-a-anuel-aa/"
+      },
+      {
+        "publisher": "Investing.com",
+        "kind": "news",
+        "title": "Investing report quoting a White House official on the Vázquez Garced case",
+        "url": "https://www.investing.com/news/politics-news/trump-to-pardon-former-puerto-rico-governor-vazquez-4452496"
+      },
+      {
+        "publisher": "Prosecutors and defense lawyers",
+        "kind": "filing",
+        "title": "June 20, 2025 joint filing to separate misdemeanor proceedings and for the eventual dismissal of the pending indictment",
+        "url": "https://media.diariolasamericas.com/adjuntos/216/documentos/100/211/0100211315.pdf",
+        "note": "PDF document hosted by Diario Las Américas."
+      },
+      {
+        "publisher": "NotiCel",
+        "kind": "news",
+        "title": "The government’s response to the defense’s account of the agreement",
+        "url": "https://noticel.com/noticias/20250813/fiscalia-federal-niega-colapso-en-caso-bancredito-e-imputa-fabricacion-a-la-defensa/"
+      },
+      {
+        "publisher": "U.S. Department of Justice",
+        "kind": "record",
+        "title": "Clemency grants by President Donald J. Trump (2025–present)",
+        "url": "https://www.justice.gov/pardon/clemency-grants-president-donald-j-trump-2025-present"
+      }
+    ],
+    "topics": [
+      "Presidential clemency",
+      "Lawfare",
+      "Wanda Vázquez Garced",
+      "Julio Herrera Velutini",
+      "Anuel AA"
+    ]
+  },
+  {
+    "category": "puerto-rico",
     "title": "Rincón por Rincón Seeks Registration as a Puerto Rico Municipal Party",
     "shortdescription": "A local citizens’ movement filed documents with Puerto Rico’s electoral commission on December 8 and intends to contest municipal elections in 2028.",
     "image": "/images/rincon-por-rincon-applies-municipal-party-registration.webp",

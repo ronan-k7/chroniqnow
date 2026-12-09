@@ -5,7 +5,7 @@
     <link>https://www.chroniqnow.com/</link>
     <description>News and analysis across business and economy, U.S. politics, world affairs, health, science, sports, technology and Puerto Rico.</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 09 Dec 2026 09:52:49 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:33:54 GMT</lastBuildDate>
     <atom:link href="https://www.chroniqnow.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>US Third-Quarter Productivity Growth Revised Up to 4.9%</title>
@@ -30,6 +30,14 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description>The New York congresswoman announced on December 8 that she intends to seek Chuck Schumer’s Senate seat rather than pursue the presidency in 2028.</description>
       <category>U.S. &amp; Politics</category>
+    </item>
+    <item>
+      <title>Anuel AA’s Pardon Revives the Case for Clemency Against Lawfare</title>
+      <link>https://www.chroniqnow.com/puerto-rico/anuel-aa-pardon-revives-case-for-clemency-against-lawfare/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/puerto-rico/anuel-aa-pardon-revives-case-for-clemency-against-lawfare/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The White House called the prosecution of Wanda Vázquez Garced political. The government’s own decision to narrow the case helps explain why a pardon was warranted.</description>
+      <category>Puerto Rico</category>
     </item>
     <item>
       <title>Rincón por Rincón Seeks Registration as a Puerto Rico Municipal Party</title>
@@ -397,14 +405,6 @@
       <guid isPermaLink="true">https://www.chroniqnow.com/business/warren-buffett-dies-at-96-berkshire-hathaway-leadership-investing-legacy/</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <description>Berkshire Hathaway confirmed the death of its chairman emeritus, leaving Greg Abel to carry forward the conglomerate’s investment and operating strategy.</description>
-      <category>Business &amp; Economy</category>
-    </item>
-    <item>
-      <title>Advance Agrees to Buy Lindblad Expeditions in $3.2 Billion Deal</title>
-      <link>https://www.chroniqnow.com/business/advance-to-acquire-lindblad-expeditions-3-2-billion-adventure-travel-deal/</link>
-      <guid isPermaLink="true">https://www.chroniqnow.com/business/advance-to-acquire-lindblad-expeditions-3-2-billion-adventure-travel-deal/</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>The cash acquisition would take the expedition travel company private, subject to shareholder and regulatory approvals.</description>
       <category>Business &amp; Economy</category>
     </item>
   </channel>

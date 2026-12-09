@@ -33,6 +33,9 @@ import EditorialContext from "@/components/EditorialContext";
 import NewspaperArticlePage, {
   type NewspaperArticleData,
 } from "@/components/NewspaperArticlePage";
+import EditorialArticlePage, {
+  type EditorialArticleData,
+} from "@/components/EditorialArticlePage";
 import ArticleLabel from "@/components/ArticleLabel";
 
 /* ─────────────────────────────────────────────────────────────────────────────
@@ -381,6 +384,7 @@ export default async function DetailPage({ params }: DetailPageProps) {
   const featureData = article as unknown as FeatureArticleData;
   const caseFileData = article as unknown as CaseFileArticleData;
   const newspaperData = article as unknown as NewspaperArticleData;
+  const editorialData = article as unknown as EditorialArticleData;
   const standardExtras = article as unknown as {
     sections?: { heading?: string; content?: string[] }[];
     sources?: { title: string; url?: string; publisher?: string }[];
@@ -425,10 +429,21 @@ export default async function DetailPage({ params }: DetailPageProps) {
       )}
 
       <Navbar />
-      {!preserve && !legacyLayout && <EditorialContext article={article} />}
+      {!preserve && !legacyLayout && editorialData.articleType !== "editorial" && (
+        <EditorialContext article={article} />
+      )}
 
-      {/* ── CASE FILE layout (legal / document-driven explainer) ───────── */}
-      {caseFileData.articleType === "casefile" ? (
+      {/* ── EDITORIAL layout (series argument piece with source chips) ──── */}
+      {editorialData.articleType === "editorial" ? (
+        <EditorialArticlePage
+          article={editorialData}
+          displayDate={displayDate}
+          publishedISO={publishedISO}
+          latestArticles={latestArticles}
+          moreArticles={moreArticles}
+        />
+      ) : /* ── CASE FILE layout (legal / document-driven explainer) ───────── */
+      caseFileData.articleType === "casefile" ? (
         <CaseFileArticlePage
           article={caseFileData}
           displayDate={displayDate}
