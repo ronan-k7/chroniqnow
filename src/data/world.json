@@ -1,6 +1,55 @@
 [
   {
     "category": "world",
+    "title": "Airline System Failures Disrupt More Than 100 Domestic Flights Across Japan",
+    "shortdescription": "A technology outage affected airport operations across Japan on December 9, delaying and canceling domestic flights before services were restored.",
+    "image": "/images/japan-airline-system-failures-flight-disruptions-december-2026.webp",
+    "slug": "japan-airline-system-failures-flight-disruptions-december-2026",
+    "date": "10th December 2026",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "Airline System Failures Disrupt More Than 100 Domestic Flights Across Japan",
+    "primaryKeyword": "Japan airline system failures December 2026",
+    "secondaryKeywords": [
+      "Japan Airlines",
+      "All Nippon Airways",
+      "Amadeus outage"
+    ],
+    "contentLabel": "News",
+    "sections": [
+      {
+        "heading": "Airport systems fail across multiple cities",
+        "content": [
+          "More than 100 domestic flights were delayed or canceled in Japan on December 9 after technical failures disrupted several airlines. The Associated Press reported problems with passenger processing at major airports, including Tokyo’s Haneda Airport. Thousands of travelers were affected as carriers worked to restore normal operations.",
+          "Japan Airlines and All Nippon Airways were among the companies affected. The disruption extended beyond a single terminal or carrier because several airlines relied on related reservation and airport processing technology."
+        ]
+      },
+      {
+        "heading": "Japan Airlines reports dozens of cancellations",
+        "content": [
+          "Jiji Press reported that Japan Airlines had canceled 84 domestic services by midafternoon, affecting 9,278 travelers. Some passenger procedures had to be performed manually. All Nippon Airways also reported difficulty with baggage processing and boarding equipment.",
+          "Both major airlines subsequently reported that their systems had been restored. Those announcements marked the end of the immediate technical disruption, rather than a guarantee that every passenger would be able to reach their destination on their originally scheduled flight."
+        ]
+      },
+      {
+        "heading": "Software provider identifies the cause",
+        "content": [
+          "According to AP, Spanish aviation technology company Amadeus attributed the incident to a change in its infrastructure configuration and said that service had been restored. The provider ruled out a cyberattack or security breach. The outage also disrupted some passenger processing in Hong Kong.",
+          "The incident illustrates how airlines depend on shared digital infrastructure for tasks that extend beyond online ticket sales. Airports must coordinate reservations, passenger eligibility, baggage acceptance and boarding information before an aircraft can depart. Manual alternatives can allow some operations to continue, but they may take longer and have limited capacity.",
+          "Restoring a system is only one part of the recovery process: carriers may still need to rebook travelers and reposition aircraft or crews. Passengers affected by cancellations should consult their airline for the status of individual bookings."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Associated Press — Japan flight disruptions and recovery](https://apnews.com/article/9284a8caf85bbdf47427096e3ca8f083)",
+          "• [Jiji Press via Nippon.com — airline impact and restoration](https://www.nippon.com/en/articles/-/58643)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "world",
     "title": "AfD’s Ulrich Siegmund Elected Premier of Germany’s Saxony-Anhalt",
     "shortdescription": "The state parliament elected the Alternative for Germany politician on December 8 in a major shift in German regional politics.",
     "image": "/images/germany-afd-ulrich-siegmund-saxony-anhalt-premier-december-2026.webp",

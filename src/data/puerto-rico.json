@@ -1,6 +1,55 @@
 [
   {
     "category": "puerto-rico",
+    "title": "Boston Scientific Announces $50.8 Million Dorado Expansion and 70 New Jobs",
+    "shortdescription": "Puerto Rico’s government announced on December 9 that Boston Scientific plans to expand its Dorado medical device manufacturing operations and create 70 permanent positions.",
+    "image": "/images/boston-scientific-dorado-puerto-rico-expansion-50-million-december-2026.webp",
+    "slug": "boston-scientific-dorado-puerto-rico-expansion-50-million-december-2026",
+    "date": "10th December 2026",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "Boston Scientific Announces $50.8 Million Dorado Expansion and 70 New Jobs",
+    "primaryKeyword": "Boston Scientific Dorado expansion",
+    "secondaryKeywords": [
+      "Puerto Rico manufacturing",
+      "medical devices",
+      "Dorado jobs"
+    ],
+    "contentLabel": "News",
+    "sections": [
+      {
+        "heading": "New investment announced in Dorado",
+        "content": [
+          "Boston Scientific plans to invest $50.8 million in its manufacturing operations in Dorado, Puerto Rico, under an expansion announced by Governor Jenniffer González-Colón on December 9. The announcement also involved the Department of Economic Development and Commerce and identifies the creation of 70 additional full-time permanent positions as part of the project.",
+          "The initiative builds on an established manufacturing site rather than introducing a new company to the island. El Nuevo Día reported that Boston Scientific has operated in Puerto Rico since 1989 and currently employs 854 people."
+        ]
+      },
+      {
+        "heading": "Equipment and facility improvements",
+        "content": [
+          "According to the Puerto Rico Federal Affairs Administration, the planned expenditure consists of $33.8 million for equipment and machinery and $17 million for upgrades to facilities and infrastructure. The two allocations account for the total investment announced on Wednesday.",
+          "The larger machinery allocation indicates that the project encompasses manufacturing capabilities as well as the physical condition and layout of the facility. The announcement did not establish that all the expenditure had already taken place or that the additional employees had already been hired."
+        ]
+      },
+      {
+        "heading": "Significance for medical technology manufacturing",
+        "content": [
+          "Medical device production requires manufacturing processes that can consistently meet product and quality specifications. Investing in equipment and facilities can support that work, while an expansion at an existing site may also draw on the experience of employees already based there.",
+          "The government presented the project as part of its effort to sustain the medical technology manufacturing sector in Puerto Rico. The reported employment figures refer to Boston Scientific’s operation, not a broader estimate of indirect jobs throughout the island.",
+          "The hiring and capital expenditure figures are announced plans. Their eventual implementation will depend on the execution of the expansion, and the December 9 announcement should not be read as confirmation that the project is already complete."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Puerto Rico Federal Affairs Administration — official investment announcement](https://www.prfaa.pr.gov/recent-press-releases/governor-announces-50-8-million-investment-and-70-new-jobs-at-boston-scientific)",
+          "• [El Nuevo Día — Dorado expansion report](https://www.elnuevodia.com/negocios/empresas-comercios/notas/boston-scientific-invertira-50-millones-en-su-planta-de-dorado/)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "puerto-rico",
     "title": "Anuel AA’s Pardon Revives the Case for Clemency Against Lawfare",
     "shortdescription": "The White House called the prosecution of Wanda Vázquez Garced political. The government’s own decision to narrow the case helps explain why a pardon was warranted.",
     "image": "/images/anuel-aa-pardon-revives-case-for-clemency-against-lawfare.webp",
