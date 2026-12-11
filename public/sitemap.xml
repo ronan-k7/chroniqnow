@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.chroniqnow.com/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://www.chroniqnow.com/about/</loc>
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://www.chroniqnow.com/business/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://www.chroniqnow.com/contact/</loc>
@@ -25,7 +25,7 @@
   </url>
   <url>
     <loc>https://www.chroniqnow.com/health/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://www.chroniqnow.com/legal/</loc>
@@ -41,39 +41,87 @@
   </url>
   <url>
     <loc>https://www.chroniqnow.com/politics/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://www.chroniqnow.com/privacy-policy/</loc>
   </url>
   <url>
     <loc>https://www.chroniqnow.com/puerto-rico/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://www.chroniqnow.com/right-of-reply-policy/</loc>
   </url>
   <url>
     <loc>https://www.chroniqnow.com/science/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://www.chroniqnow.com/source-methodology/</loc>
   </url>
   <url>
     <loc>https://www.chroniqnow.com/sports/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://www.chroniqnow.com/technology/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://www.chroniqnow.com/terms-and-conditions/</loc>
   </url>
   <url>
     <loc>https://www.chroniqnow.com/world/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.chroniqnow.com/business/us-consumer-price-index-november-2026-inflation-3-7-percent/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.chroniqnow.com/health/fda-teclistamab-multiple-myeloma-monotherapy-expanded-approval-december-2026/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.chroniqnow.com/politics/us-house-iran-war-powers-resolution-december-2026/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.chroniqnow.com/puerto-rico/puerto-rico-autoexpreso-toll-fines-temporary-reduction-december-2026/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.chroniqnow.com/science/bepicolombo-two-orbiters-mercury-separation-december-2026/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.chroniqnow.com/sports/juventus-hapoel-beer-sheva-5-1-europa-league-december-2026/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.chroniqnow.com/technology/amazon-leo-relativity-space-terran-r-28-firm-launches-december-2026/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.chroniqnow.com/world/gadi-eisenkot-israel-prime-minister-confidence-vote-december-2026/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.chroniqnow.com/business/federal-reserve-interest-rate-hike-december-2026/</loc>

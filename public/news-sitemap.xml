@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.chroniqnow.com/business/us-consumer-price-index-november-2026-inflation-3-7-percent/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Chroniq Now</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>US Consumer Prices Fall 0.1% in November as Annual Inflation Remains at 3.7%</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.chroniqnow.com/health/fda-teclistamab-multiple-myeloma-monotherapy-expanded-approval-december-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Chroniq Now</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>FDA Expands Teclistamab Approval for Multiple Myeloma</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.chroniqnow.com/politics/us-house-iran-war-powers-resolution-december-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Chroniq Now</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>US House Approves Resolution Seeking to End Iran War</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.chroniqnow.com/puerto-rico/puerto-rico-autoexpreso-toll-fines-temporary-reduction-december-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Chroniq Now</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Puerto Rico Announces Temporary Reduction in AutoExpreso Toll Fines to $5</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.chroniqnow.com/science/bepicolombo-two-orbiters-mercury-separation-december-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Chroniq Now</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>BepiColombo Successfully Separates Into Two Spacecraft in Mercury Orbit</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.chroniqnow.com/sports/juventus-hapoel-beer-sheva-5-1-europa-league-december-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Chroniq Now</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Juventus Tops Europa League Standings After 5–1 Victory Over Hapoel Beer-Sheva</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.chroniqnow.com/technology/amazon-leo-relativity-space-terran-r-28-firm-launches-december-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Chroniq Now</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Amazon Leo Secures 28 Firm Rocket Launches in Expanded Relativity Space Deal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.chroniqnow.com/world/gadi-eisenkot-israel-prime-minister-confidence-vote-december-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Chroniq Now</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Gadi Eisenkot Replaces Benjamin Netanyahu as Israeli Prime Minister</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.chroniqnow.com/business/federal-reserve-interest-rate-hike-december-2026/</loc>
     <news:news>
       <news:publication>
@@ -86,105 +174,6 @@
       </news:publication>
       <news:publication_date>2026-12-10</news:publication_date>
       <news:title>Airline System Failures Disrupt More Than 100 Domestic Flights Across Japan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.chroniqnow.com/business/us-third-quarter-productivity-revised-4-9-percent-december-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Chroniq Now</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>US Third-Quarter Productivity Growth Revised Up to 4.9%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.chroniqnow.com/health/hhs-awards-20-million-dementia-community-care-grants/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Chroniq Now</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>HHS Awards $20.1 Million to Expand Community Dementia Care</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.chroniqnow.com/politics/alexandria-ocasio-cortez-announces-2028-new-york-senate-bid/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Chroniq Now</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Alexandria Ocasio-Cortez Announces 2028 New York Senate Bid</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.chroniqnow.com/puerto-rico/anuel-aa-pardon-revives-case-for-clemency-against-lawfare/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Chroniq Now</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Anuel AA’s Pardon Revives the Case for Clemency Against Lawfare</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.chroniqnow.com/puerto-rico/rincon-por-rincon-applies-municipal-party-registration/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Chroniq Now</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Rincón por Rincón Seeks Registration as a Puerto Rico Municipal Party</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.chroniqnow.com/science/nasa-imap-reveals-heliosphere-filament-solar-system-edge/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Chroniq Now</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>NASA’s IMAP Mission Detects New Structure at the Solar System’s Edge</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.chroniqnow.com/sports/slavia-prague-beat-bayern-munich-5-3-champions-league-december-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Chroniq Now</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Slavia Prague Stun Bayern Munich 5–3 in Champions League</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.chroniqnow.com/technology/eu-designates-aws-microsoft-azure-dma-cloud-gatekeepers/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Chroniq Now</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>EU Designates AWS and Microsoft Azure as Cloud Gatekeepers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.chroniqnow.com/world/germany-afd-ulrich-siegmund-saxony-anhalt-premier-december-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Chroniq Now</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>AfD’s Ulrich Siegmund Elected Premier of Germany’s Saxony-Anhalt</news:title>
     </news:news>
   </url>
 </urlset>

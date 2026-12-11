@@ -1,6 +1,54 @@
 [
   {
     "category": "puerto-rico",
+    "title": "Puerto Rico Announces Temporary Reduction in AutoExpreso Toll Fines to $5",
+    "shortdescription": "Puerto Rico’s transportation secretary announced a phased penalty schedule on December 10 that would initially reduce new insufficient-balance fines from $15 to $5.",
+    "image": "/images/puerto-rico-autoexpreso-toll-fines-temporary-reduction-december-2026.webp",
+    "slug": "puerto-rico-autoexpreso-toll-fines-temporary-reduction-december-2026",
+    "date": "11th December 2026",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "Puerto Rico Announces Temporary Reduction in AutoExpreso Toll Fines to $5",
+    "primaryKeyword": "Puerto Rico AutoExpreso toll fines",
+    "secondaryKeywords": [
+      "AutoExpreso penalty reduction",
+      "DTOP Puerto Rico",
+      "electronic toll payments"
+    ],
+    "contentLabel": "News",
+    "sections": [
+      {
+        "heading": "A temporary reduction in penalties",
+        "content": [
+          "Puerto Rico’s transportation secretary, Edwin González Montalvo, announced on December 10 a plan to reduce penalties for drivers who pass through electronic toll stations without sufficient funds in their AutoExpreso accounts. The measure would be implemented through an executive order by Governor Jenniffer González Colón, local outlets NotiCel and Metro Puerto Rico reported.",
+          "The proposed schedule begins with a $5 fine during the first three months. It then increases to $7 in the next three months and $10 in the following three months, before returning to $15. The announcement described temporary relief rather than a permanent change in the penalty."
+        ]
+      },
+      {
+        "heading": "Existing fines are treated separately",
+        "content": [
+          "Metro Puerto Rico reported that the lower amount would apply from the date the order is signed. Existing $15 fines would not automatically be reduced under the plan described by the transportation secretary. Motorists with unresolved charges would still need to settle them before renewing vehicle registration.",
+          "The distinction matters for drivers who already received notices. The December 10 reports described the executive order as pending signature at the time of the announcement; they did not establish a verified effective date. Motorists should consult official notices before assuming that a new rate applies to a particular transaction."
+        ]
+      },
+      {
+        "heading": "Additional assistance for motorists",
+        "content": [
+          "NotiCel reported that the department also planned to extend weekday service hours at toll plazas until 8 p.m. and provide additional support at selected locations for account or transponder issues.",
+          "The secretary outlined improvements to the complaint process, including a planned online form reported by Metro. These measures are intended to help drivers address disputed transactions. The announcement leaves the underlying prepaid toll system in place, with the penalty schedule and assistance arrangements intended to ease the transition."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [NotiCel — transportation secretary’s announcement](https://noticel.com/en/noticias/20261210/seran-escalonadas-las-multas-por-sellos-de-autoexpreso-sin-balance/)",
+          "• [Metro Puerto Rico — existing fines and implementation details](https://www.metro.pr/noticias/2026/12/10/bajaran-las-multas-de-autoexpreso-pero-si-ya-se-las-dieron-esta-chavao/)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "puerto-rico",
     "title": "Boston Scientific Announces $50.8 Million Dorado Expansion and 70 New Jobs",
     "shortdescription": "Puerto Rico’s government announced on December 9 that Boston Scientific plans to expand its Dorado medical device manufacturing operations and create 70 permanent positions.",
     "image": "/images/boston-scientific-dorado-puerto-rico-expansion-50-million-december-2026.webp",

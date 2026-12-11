@@ -1,6 +1,55 @@
 [
   {
     "category": "science",
+    "title": "BepiColombo Successfully Separates Into Two Spacecraft in Mercury Orbit",
+    "shortdescription": "ESA and JAXA confirmed on December 10 that BepiColombo’s European and Japanese science orbiters had separated successfully near Mercury.",
+    "image": "/images/bepicolombo-two-orbiters-mercury-separation-december-2026.webp",
+    "slug": "bepicolombo-two-orbiters-mercury-separation-december-2026",
+    "date": "11th December 2026",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "BepiColombo Successfully Separates Into Two Spacecraft in Mercury Orbit",
+    "primaryKeyword": "BepiColombo Mercury orbiters separation",
+    "secondaryKeywords": [
+      "ESA JAXA mission",
+      "Mercury Planetary Orbiter",
+      "Mio spacecraft"
+    ],
+    "contentLabel": "News",
+    "sections": [
+      {
+        "heading": "A milestone after eight years in space",
+        "content": [
+          "The European Space Agency and Japan Aerospace Exploration Agency confirmed on December 10 that the two science orbiters of their BepiColombo mission had successfully separated near Mercury. The spacecraft had traveled together since their launch in October 2018. Their separation took place late on December 9.",
+          "The mission consists of Europe’s Mercury Planetary Orbiter, known as MPO, and Japan’s Mercury Magnetospheric Orbiter, called Mio. Mission teams established communication with both vehicles following separation and examined telemetry to confirm their condition. The achievement makes BepiColombo the first mission to operate two independent orbiters at Mercury."
+        ]
+      },
+      {
+        "heading": "Recovering from a difficult arrival",
+        "content": [
+          "The spacecraft entered orbit on November 21. ESA said a software problem shortened a planned engine burn, placing the combined vehicle in a wider orbit than intended. Engineers revised the subsequent maneuver sequence to bring it to the position required for the separation.",
+          "Operating close to Mercury presents unusual engineering challenges because of the planet’s proximity to the Sun. Each vehicle must manage its own energy supply, temperature and communications. Mio began generating electricity using its own solar arrays once it emerged from its protective structure."
+        ]
+      },
+      {
+        "heading": "Different orbits, complementary science",
+        "content": [
+          "The two vehicles have distinct scientific roles. MPO will examine Mercury’s surface and interior from a lower orbit, while Mio will study its magnetic surroundings and interactions with solar particles from a higher orbit. Combined observations could help researchers distinguish changes in the environment from differences across locations.",
+          "Further commissioning and orbital adjustments are still required. The agencies plan to begin routine scientific work in April 2027. The separation therefore represents the successful completion of an important engineering stage, rather than the announcement of new scientific findings about Mercury itself."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [ESA — confirmed spacecraft separation, December 10](https://www.esa.int/es/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury)",
+          "• [ESA — mission arrival updates](https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury)",
+          "• [Reuters — Mercury orbit separation](https://www.reuters.com/science/bepicolombo-spacecraft-successfully-separates-into-two-mercury-orbit-2026-12-10/)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "science",
     "title": "NASA’s Chandra Confirms Record-Breaking Supermassive Black Hole Pair",
     "shortdescription": "NASA announced evidence on December 9 that two supermassive black holes were separated by about 570 light-years in a system seen in the early universe.",
     "image": "/images/nasa-chandra-supermassive-black-hole-pair-mg-b2016-112.webp",

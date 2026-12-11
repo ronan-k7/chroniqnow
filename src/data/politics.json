@@ -1,6 +1,54 @@
 [
   {
     "category": "politics",
+    "title": "US House Approves Resolution Seeking to End Iran War",
+    "shortdescription": "The House voted 213–208 on December 10 for a measure seeking to halt US hostilities against Iran without congressional authorization.",
+    "image": "/images/us-house-iran-war-powers-resolution-december-2026.webp",
+    "slug": "us-house-iran-war-powers-resolution-december-2026",
+    "date": "11th December 2026",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "US House Approves Resolution Seeking to End Iran War",
+    "primaryKeyword": "US House Iran war powers resolution",
+    "secondaryKeywords": [
+      "Congress war powers",
+      "Thomas Massie",
+      "US Iran policy"
+    ],
+    "contentLabel": "News",
+    "sections": [
+      {
+        "heading": "A narrow bipartisan vote",
+        "content": [
+          "The US House of Representatives approved a measure on December 10 calling for an end to American hostilities against Iran unless Congress authorizes them. The resolution passed 213–208, with four Republicans voting alongside Democrats, according to Reuters.",
+          "Republican Representative Thomas Massie of Kentucky and Democratic Representative Ro Khanna were behind the effort, The Washington Post reported. The result marks another attempt by lawmakers to assert a role in decisions about the ongoing conflict. It is a congressional action, not confirmation that military operations have ended."
+        ]
+      },
+      {
+        "heading": "The dispute over presidential authority",
+        "content": [
+          "Congress has the constitutional power to declare war, while the president serves as commander-in-chief of the armed forces. Disagreement over how those responsibilities apply to ongoing hostilities has repeatedly produced disputes between lawmakers and the executive branch.",
+          "Supporters of the resolution argue that continuing the conflict requires greater congressional control. The Trump administration opposed the measure, disputing its legal effect and arguing that restricting presidential authority could endanger American personnel. Those competing positions remain unresolved by the House vote alone."
+        ]
+      },
+      {
+        "heading": "What happens after the vote",
+        "content": [
+          "The Washington Post reported that separate discussions in the Senate and with the administration were considering restrictions on funding for offensive operations without congressional approval. Such a proposal would be distinct from the measure approved in the House.",
+          "The House vote also comes before a change in congressional leadership in January. The practical impact of the resolution will depend on subsequent legislative and executive actions. A vote in one chamber should not be confused with a completed statutory process or a ceasefire agreement."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Reuters — House vote on Iran hostilities](https://www.reuters.com/world/us/us-house-backs-resolution-seeking-end-iran-war-2026-12-10/)",
+          "• [The Washington Post — congressional war powers dispute](https://www.washingtonpost.com/politics/2026/12/10/house-votes-fourth-time-block-new-strikes-iran/)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "politics",
     "title": "US House Passes Funding Bill as Senate Deadlock Leaves Shutdown Risk Unresolved",
     "shortdescription": "The House approved a temporary spending measure by 344–74 on December 9, but the Senate had not agreed on a funding plan before the December 11 deadline.",
     "image": "/images/us-house-funding-bill-senate-shutdown-deadline-december-2026.webp",

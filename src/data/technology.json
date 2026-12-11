@@ -1,6 +1,55 @@
 [
   {
     "category": "technology",
+    "title": "Amazon Leo Secures 28 Firm Rocket Launches in Expanded Relativity Space Deal",
+    "shortdescription": "Amazon’s December 10 agreement makes more than 70 Terran R launches available, including 28 firm bookings, with Leo missions expected from 2028.",
+    "image": "/images/amazon-leo-relativity-space-terran-r-28-firm-launches-december-2026.webp",
+    "slug": "amazon-leo-relativity-space-terran-r-28-firm-launches-december-2026",
+    "date": "11th December 2026",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "Amazon Leo Secures 28 Firm Rocket Launches in Expanded Relativity Space Deal",
+    "primaryKeyword": "Amazon Leo Relativity Space launch deal",
+    "secondaryKeywords": [
+      "Terran R rocket",
+      "satellite broadband",
+      "low Earth orbit"
+    ],
+    "contentLabel": "News",
+    "sections": [
+      {
+        "heading": "New capacity for a satellite network",
+        "content": [
+          "Amazon announced an expanded agreement with Relativity Space on December 10 to carry satellites for its Leo broadband network aboard the Terran R rocket. The arrangement includes 28 confirmed launch commitments and access to at least 70 launches overall. Amazon expects its first flights on the vehicle to begin in 2028.",
+          "The company did not disclose the contract value. Reuters reported that the deal is the largest known launch order for Relativity Space, which is developing a partially reusable rocket. The difference between firm bookings and optional capacity is significant: the broader figure does not represent 70 completed or guaranteed flights."
+        ]
+      },
+      {
+        "heading": "Why multiple launch providers matter",
+        "content": [
+          "The new arrangement builds upon an earlier agreement between the two companies reached in 2024. It follows Amazon’s December 3 announcement of a separate contract for 120 additional launches with Blue Origin.",
+          "A broadband constellation requires satellites to be delivered into suitable orbits before it can serve customers at scale. Relying on more than one rocket operator can reduce exposure to delays affecting a particular vehicle. Heavy-lift rockets can also support larger payloads, although actual delivery depends on vehicle readiness and launch schedules."
+        ]
+      },
+      {
+        "heading": "Deployment still depends on execution",
+        "content": [
+          "Amazon says future versions of its network will include more powerful satellites and technology designed to connect directly to mobile devices. These are development plans rather than a guarantee of universal coverage or a particular service date.",
+          "The immediate milestone is the procurement of launch capacity. Relativity must still demonstrate operational performance with Terran R, while Amazon must coordinate spacecraft production, launches and network operations. The agreement expands its options as it develops a competing satellite internet service to SpaceX’s Starlink."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Amazon — official December 10 announcement](https://www.aboutamazon.com/news/amazon-leo/amazon-leo-relativity-space-terran-r-launches)",
+          "• [Reuters — Relativity Space launch agreement](https://www.reuters.com/legal/transactional/amazon-books-least-28-rocket-launches-with-relativity-space-2026-12-10/)",
+          "• [Amazon — December 3 Blue Origin announcement](https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "technology",
     "title": "UK Opens Investigation Into Meta’s Restrictions on Rival AI Agents on WhatsApp",
     "shortdescription": "Britain’s competition regulator opened a case on December 9 to examine whether Meta’s treatment of outside AI assistants on WhatsApp violates competition law.",
     "image": "/images/uk-cma-meta-whatsapp-rival-ai-agent-investigation-december-2026.webp",

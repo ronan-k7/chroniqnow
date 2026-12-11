@@ -1,6 +1,55 @@
 [
   {
     "category": "world",
+    "title": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israeli Prime Minister",
+    "shortdescription": "Israel’s parliament approved Gadi Eisenkot’s minority government on December 10, ending Benjamin Netanyahu’s latest term as prime minister.",
+    "image": "/images/gadi-eisenkot-israel-prime-minister-confidence-vote-december-2026.webp",
+    "slug": "gadi-eisenkot-israel-prime-minister-confidence-vote-december-2026",
+    "date": "11th December 2026",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israeli Prime Minister",
+    "primaryKeyword": "Gadi Eisenkot Israeli prime minister",
+    "secondaryKeywords": [
+      "Knesset confidence vote",
+      "Benjamin Netanyahu",
+      "Israel new government"
+    ],
+    "contentLabel": "News",
+    "sections": [
+      {
+        "heading": "Parliament confirms a change in leadership",
+        "content": [
+          "Gadi Eisenkot became Israel’s prime minister on December 10 after the Knesset backed his proposed government. The former military chief secured the confidence vote by 58 votes to 50, with 11 lawmakers abstaining, according to Reuters. He subsequently took the oath of office.",
+          "The result ends Benjamin Netanyahu’s latest period in government and follows the negotiations over Eisenkot’s cabinet reported earlier this week. Unlike an announcement of a proposed coalition, the parliamentary decision represents an actual transfer of executive leadership. Netanyahu’s Likud party moves into opposition."
+        ]
+      },
+      {
+        "heading": "A coalition with competing priorities",
+        "content": [
+          "The administration brings together parties with substantially different political and religious priorities. Its parliamentary support depends in part on Arab-led factions, while the participation of an ultra-Orthodox party adds another set of policy demands.",
+          "This configuration makes cooperation on legislation particularly important. A government may obtain the confidence of parliament without enjoying a reliable majority for every subsequent vote. Budget negotiations, disagreements over military service and decisions on regional policy could test the durability of the coalition."
+        ]
+      },
+      {
+        "heading": "Diplomacy and domestic challenges",
+        "content": [
+          "Eisenkot takes office amid regional conflict and difficult relations with several international partners. Reuters reported that US President Donald Trump congratulated him by telephone on Thursday. The two discussed their countries’ relationship and agreed to maintain contact.",
+          "The new prime minister has also pledged an independent inquiry into the October 2023 attacks. The appointment itself does not establish that the country’s security policies or diplomatic positions have changed. Those questions will depend on the decisions the cabinet makes and the parliamentary backing it can maintain."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Reuters — result of the confidence vote](https://www.reuters.com/world/middle-east/israeli-parliament-vote-new-government-pushing-netanyahu-office-2026-12-10/)",
+          "• [Reuters — Trump congratulates Eisenkot](https://www.reuters.com/world/us/trump-congratulates-israels-new-pm-eisenkot-2026-12-10/)",
+          "• [Reuters — challenges facing the new government](https://www.reuters.com/world/middle-east/challenges-awaiting-israels-eisenkot-if-he-ousts-netanyahu-2026-12-10/)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "world",
     "title": "Airline System Failures Disrupt More Than 100 Domestic Flights Across Japan",
     "shortdescription": "A technology outage affected airport operations across Japan on December 9, delaying and canceling domestic flights before services were restored.",
     "image": "/images/japan-airline-system-failures-flight-disruptions-december-2026.webp",

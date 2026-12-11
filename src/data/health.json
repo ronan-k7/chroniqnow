@@ -1,6 +1,54 @@
 [
   {
     "category": "health",
+    "title": "FDA Expands Teclistamab Approval for Multiple Myeloma",
+    "shortdescription": "The FDA approved expanded use of teclistamab alone for certain previously treated adults with relapsed or refractory multiple myeloma on December 10.",
+    "image": "/images/fda-teclistamab-multiple-myeloma-monotherapy-expanded-approval-december-2026.webp",
+    "slug": "fda-teclistamab-multiple-myeloma-monotherapy-expanded-approval-december-2026",
+    "date": "11th December 2026",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "FDA Expands Teclistamab Approval for Multiple Myeloma",
+    "primaryKeyword": "FDA teclistamab expanded approval",
+    "secondaryKeywords": [
+      "multiple myeloma",
+      "Tecvayli monotherapy",
+      "MajesTEC-9 trial"
+    ],
+    "contentLabel": "News",
+    "sections": [
+      {
+        "heading": "A new indication for an existing medicine",
+        "content": [
+          "The US Food and Drug Administration announced on December 10 that teclistamab, sold as Tecvayli, can be used alone in additional groups of adults whose multiple myeloma has returned or resisted treatment. Eligibility depends on the number and types of therapies previously received.",
+          "The newly approved population includes patients who have received one prior treatment line containing both an immunomodulatory medicine and an anti-CD38 antibody. It also includes patients treated with at least two prior lines that collectively included those drug classes and a proteasome inhibitor. The medicine was first approved in 2022."
+        ]
+      },
+      {
+        "heading": "Evidence from a randomized trial",
+        "content": [
+          "The FDA reviewed MajesTEC-9, a phase 3 study involving 593 participants. The trial compared teclistamab with physician-selected combinations of existing myeloma therapies. Its principal measure examined the length of time patients lived without their disease worsening.",
+          "Median progression-free survival in the comparison group was 8.2 months; the median had not been reached in the teclistamab group at the analysis cutoff. The reported hazard ratio was 0.29. This is a relative measure over the study period, not an assurance of a particular outcome for an individual patient."
+        ]
+      },
+      {
+        "heading": "Safety requirements remain important",
+        "content": [
+          "The medication carries a boxed warning covering potentially fatal cytokine release syndrome and serious neurological complications. Other identified risks include infections and abnormalities in blood cell counts. Access remains subject to a restricted risk-management program.",
+          "Oncology News Central noted that the new indication follows earlier changes to the drug’s authorization, including a combination-treatment approval in March 2026. The December decision is specifically about monotherapy eligibility. Treatment selection requires specialist assessment of a patient’s previous medicines, disease characteristics and individual risks."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [FDA — December 10 approval and trial evidence](https://www.fda.gov/drugs/cancer-approvals/fda-approves-teclistamab-relapsed-or-refractory-multiple-myeloma)",
+          "• [Oncology News Central — clinical reporting on the approval](https://www.oncologynewscentral.com/drugs/info/fda-approves-teclistamab-monotherapy-for-relapsed-or-refractory-multiple-myeloma)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "health",
     "title": "US Pediatricians Expand Early Measles Vaccination Guidance for Infants",
     "shortdescription": "The American Academy of Pediatrics issued updated guidance on December 9 allowing families to consider an early MMR dose for some infants at elevated exposure risk.",
     "image": "/images/aap-early-measles-vaccination-infants-domestic-travel-december-2026.webp",

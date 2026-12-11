@@ -1,6 +1,59 @@
 [
   {
     "category": "business",
+    "title": "US Consumer Prices Fall 0.1% in November as Annual Inflation Remains at 3.7%",
+    "shortdescription": "The December 10 inflation report showed falling gasoline prices outweighed rising food costs, while underlying consumer prices continued to increase.",
+    "image": "/images/us-consumer-price-index-november-2026-inflation-3-7-percent.webp",
+    "slug": "us-consumer-price-index-november-2026-inflation-3-7-percent",
+    "date": "11th December 2026",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "US Consumer Prices Fall 0.1% in November as Annual Inflation Remains at 3.7%",
+    "primaryKeyword": "US November 2026 inflation",
+    "secondaryKeywords": [
+      "consumer price index",
+      "US gasoline prices",
+      "core CPI"
+    ],
+    "contentLabel": "News",
+    "sections": [
+      {
+        "heading": "Energy prices drive the monthly decline",
+        "content": [
+          "The Bureau of Labor Statistics reported on December 10 that the US consumer price index declined by 0.1% in November on a seasonally adjusted basis. The reading followed an increase of 0.4% in October. Compared with November 2025, the overall price index was 3.7% higher.",
+          "Energy costs accounted for much of the monthly improvement. The energy index fell 4.6%, including an 8.6% drop in gasoline. Fuel oil also became less expensive during the month. However, gasoline remained substantially more expensive than a year earlier, showing why a single monthly decline does not erase the accumulated rise in household costs."
+        ]
+      },
+      {
+        "heading": "Grocery bills continue to rise",
+        "content": [
+          "The picture was different for food. The overall food index increased 0.5%, with grocery prices up 0.6% and restaurant prices up 0.3%. Fruit and vegetable prices rose 1.5%. These differences help explain why households may experience inflation differently depending on their budgets.",
+          "Core CPI, which removes food and energy, advanced 0.2% during November and 2.9% over the preceding 12 months. That measure is useful for examining broader price pressures without the large short-term swings often seen in fuel and food."
+        ]
+      },
+      {
+        "heading": "Implications for monetary policy",
+        "content": [
+          "The release followed the Federal Reserve’s December 9 increase in its benchmark interest rate. Reuters reported that economists remained cautious about interpreting the energy-led decline as evidence of a lasting shift toward price stability.",
+          "The Federal Reserve uses the personal consumption expenditures price index, rather than CPI itself, for its 2% inflation objective. Future readings will help determine whether underlying inflation is moderating sufficiently. The November figures describe prices already observed; they do not establish the timing or size of any future interest rate change."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Bureau of Labor Statistics — November 2026 CPI release](https://www.bls.gov/news.release/archives/cpi_12102026.htm)",
+          "• [Reuters — December 10 inflation report](https://www.reuters.com/business/lower-gasoline-prices-likely-provided-some-relief-us-inflation-november-2026-12-10/)"
+        ]
+      }
+    ],
+    "subcategory": "Economy",
+    "tags": [
+      "Economy",
+      "Markets"
+    ]
+  },
+  {
+    "category": "business",
     "title": "Federal Reserve Raises Interest Rates to 4%–4.25%, Signals Further Increases",
     "shortdescription": "The Federal Reserve raised its benchmark rate by a quarter percentage point on December 9, while new projections indicate a higher policy rate in 2027.",
     "image": "/images/federal-reserve-interest-rate-hike-december-2026.webp",
