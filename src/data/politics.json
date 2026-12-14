@@ -1,6 +1,54 @@
 [
   {
     "category": "politics",
+    "title": "Philadelphia Selected to Host the 2028 Democratic National Convention",
+    "shortdescription": "The Democratic National Committee has chosen Philadelphia’s Xfinity Mobile Arena for its August 2028 presidential nominating convention.",
+    "image": "/images/philadelphia-selected-2028-democratic-national-convention.webp",
+    "slug": "philadelphia-selected-2028-democratic-national-convention",
+    "date": "14th December 2026",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "Philadelphia Selected to Host the 2028 Democratic National Convention",
+    "primaryKeyword": "2028 Democratic National Convention Philadelphia",
+    "secondaryKeywords": [
+      "Democratic National Committee",
+      "Pennsylvania politics",
+      "2028 presidential election"
+    ],
+    "contentLabel": "News",
+    "sections": [
+      {
+        "heading": "Four-day convention scheduled for August",
+        "content": [
+          "The Democratic National Committee announced on December 13 that Philadelphia will host its 2028 national convention. The gathering is scheduled for August 7 through August 10 at Xfinity Mobile Arena. Delegates will assemble to formally nominate the party’s presidential ticket for the general election.",
+          "Philadelphia was selected after a review of proposals from five cities. The other contenders were Atlanta, Boston, Chicago and Denver. The DNC said the evaluation covered accommodation, travel infrastructure, accessibility, security and the ability of local facilities to support a major national event."
+        ]
+      },
+      {
+        "heading": "Pennsylvania’s electoral significance",
+        "content": [
+          "The decision puts the convention in a state that has frequently been competitive in presidential elections. The DNC pointed to Democratic gains in Pennsylvania during the 2026 midterms, including four congressional seats and control of the state Senate, as part of the context for its choice.",
+          "Philadelphia previously hosted the Democratic convention in 2016, when Hillary Clinton became the party’s presidential nominee. The Associated Press also reported that the Republican Party has selected Houston for its 2028 convention. Neither party has chosen its presidential nominee for that election."
+        ]
+      },
+      {
+        "heading": "Planning for 2028",
+        "content": [
+          "Alex Hornbrook, who led the Democratic site selection process, is set to serve as executive director of the convention. DNC leaders and Philadelphia officials are expected to discuss the announcement at a press conference on Wednesday, December 16.",
+          "The host city decision allows preparations to begin well ahead of the election. Convention organizers will need to coordinate with local authorities, venues and transportation providers. The DNC has separately identified Denver as the finalist for its 2032 convention, but that selection has not been finalized."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Democratic National Committee — official announcement](https://democrats.org/dnc-announces-philadelphia-to-host-2028-democratic-national-convention/)",
+          "• [Associated Press — Philadelphia convention selection](https://apnews.com/article/1e178ffa774fa746fab266ccd197cd61)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "politics",
     "title": "US House Approves Resolution Seeking to End Iran War",
     "shortdescription": "The House voted 213–208 on December 10 for a measure seeking to halt US hostilities against Iran without congressional authorization.",
     "image": "/images/us-house-iran-war-powers-resolution-december-2026.webp",

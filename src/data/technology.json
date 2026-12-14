@@ -1,6 +1,54 @@
 [
   {
     "category": "technology",
+    "title": "Deloitte Confirms Cybersecurity Incident Affecting US Employee Payroll Data",
+    "shortdescription": "Deloitte says some internal personnel payroll information was affected, but the firm says client systems and client information were not involved.",
+    "image": "/images/deloitte-us-employee-payroll-data-cybersecurity-incident-december-2026.webp",
+    "slug": "deloitte-us-employee-payroll-data-cybersecurity-incident-december-2026",
+    "date": "14th December 2026",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "Deloitte Confirms Cybersecurity Incident Affecting US Employee Payroll Data",
+    "primaryKeyword": "Deloitte US payroll data breach",
+    "secondaryKeywords": [
+      "Deloitte cybersecurity incident",
+      "employee data privacy",
+      "payroll records"
+    ],
+    "contentLabel": "News",
+    "sections": [
+      {
+        "heading": "Firm confirms internal data exposure",
+        "content": [
+          "Deloitte disclosed on December 11 that a cybersecurity incident had affected personal information associated with payroll records at its United States business. Reuters reported that the professional services firm said the incident did not affect its clients or their systems.",
+          "Bloomberg separately reported that unauthorized access occurred on September 21. The disclosure in December therefore concerns an earlier intrusion, rather than an attack that necessarily began on the day the company confirmed it."
+        ]
+      },
+      {
+        "heading": "Notifications and response",
+        "content": [
+          "According to Reuters, Deloitte informed law enforcement and was notifying regulatory authorities. The company also said it was providing assistance to affected personnel. The reporting reviewed for this article does not establish the total number of affected individuals or identify the party responsible.",
+          "An intrusion involving an employer’s internal payroll systems can have a different scope from a compromise of client-facing technology. Payroll records may contain sensitive details used to administer employment and compensation. The precise information exposed can vary between individuals and depends on what records were accessed."
+        ]
+      },
+      {
+        "heading": "Questions about the scope remain",
+        "content": [
+          "For those affected, the important distinction is between confirmed access to information and evidence of subsequent misuse. The available public reporting does not establish that the information was used for identity theft or other fraud. Nor does it provide a complete technical account of how the incident occurred.",
+          "The firm’s statements about client systems address a separate issue from the protection of personnel records. Further disclosures from the company or relevant authorities may provide a clearer picture of the information involved and the support available to employees."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Reuters — Deloitte statement on employee payroll information](https://www.reuters.com/technology/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident-2026-12-11/)",
+          "• [Bloomberg — initial report on September payroll incident](https://bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "technology",
     "title": "Amazon Leo Secures 28 Firm Rocket Launches in Expanded Relativity Space Deal",
     "shortdescription": "Amazon’s December 10 agreement makes more than 70 Terran R launches available, including 28 firm bookings, with Leo missions expected from 2028.",
     "image": "/images/amazon-leo-relativity-space-terran-r-28-firm-launches-december-2026.webp",

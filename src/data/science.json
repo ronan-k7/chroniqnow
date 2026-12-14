@@ -1,6 +1,55 @@
 [
   {
     "category": "science",
+    "title": "NASA Restores Engineering Data Transmission From Voyager 1",
+    "shortdescription": "Voyager 1 has resumed transmitting spacecraft health data, but scientific observations remain suspended while engineers investigate the malfunction.",
+    "image": "/images/nasa-voyager-1-engineering-data-restored-december-2026.webp",
+    "slug": "nasa-voyager-1-engineering-data-restored-december-2026",
+    "date": "14th December 2026",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "NASA Restores Engineering Data Transmission From Voyager 1",
+    "primaryKeyword": "Voyager 1 engineering data restored",
+    "secondaryKeywords": [
+      "NASA Voyager mission",
+      "flight data subsystem",
+      "interstellar space"
+    ],
+    "contentLabel": "News",
+    "sections": [
+      {
+        "heading": "Telemetry reaches Earth again",
+        "content": [
+          "NASA’s Voyager 1 spacecraft resumed sending engineering information on December 8 after an interruption that began on November 14. NASA announced the partial recovery on December 10, and follow-up reporting over the weekend confirmed that the spacecraft was not yet back to normal scientific operations.",
+          "During the interruption, ground stations continued to receive a radio carrier from the spacecraft, but the signal did not contain the expected engineering or science information. The renewed telemetry gives mission controllers access to information about the spacecraft’s condition, including power levels and temperatures."
+        ]
+      },
+      {
+        "heading": "Decades-old records help engineers",
+        "content": [
+          "The mission team reset Voyager 1’s flight data subsystem, the computer responsible for organizing data for transmission. NASA said that settings known as state vectors had become incorrectly configured. Engineers corrected the settings and were able to restore engineering transmissions.",
+          "The team drew on documentation from earlier communication failures, including a similar configuration issue recorded in 1981. Ars Technica reported on the role those old records played in resolving the immediate problem. Engineers are still investigating what caused the latest misconfiguration."
+        ]
+      },
+      {
+        "heading": "Science observations remain on hold",
+        "content": [
+          "Voyager 1 is around 16.1 billion miles from Earth, approximately one light-day away. At that distance, a command needs about 24 hours to arrive and a response requires another day to return. Even basic diagnostic steps consequently take considerable time.",
+          "NASA plans to obtain a fuller readout from the affected computer and assess the spacecraft’s condition before restoring science transmissions. The recovery of telemetry is an important operational milestone, but it should not be confused with confirmation that every instrument or science function has recovered."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [NASA — Voyager 1 engineering data recovery update](https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/)",
+          "• [Ars Technica — December 11 technical follow-up](https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/)",
+          "• [CNN Newsource via Scripps News — recovery remains partial](https://www.scrippsnews.com/science-and-tech/space/nasa-solves-part-of-voyager-1-mystery-but-spacecraft-isnt-fully-recovered)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "science",
     "title": "BepiColombo Successfully Separates Into Two Spacecraft in Mercury Orbit",
     "shortdescription": "ESA and JAXA confirmed on December 10 that BepiColombo’s European and Japanese science orbiters had separated successfully near Mercury.",
     "image": "/images/bepicolombo-two-orbiters-mercury-separation-december-2026.webp",

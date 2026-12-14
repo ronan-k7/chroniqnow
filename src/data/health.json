@@ -1,6 +1,54 @@
 [
   {
     "category": "health",
+    "title": "FDA Approves First Treatment for Rare Primary PDCD Disorder",
+    "shortdescription": "The FDA approved Kindosys for primary pyruvate dehydrogenase complex deficiency, citing survival evidence alongside important safety considerations.",
+    "image": "/images/fda-kindosys-primary-pyruvate-dehydrogenase-complex-deficiency-december-2026.webp",
+    "slug": "fda-kindosys-primary-pyruvate-dehydrogenase-complex-deficiency-december-2026",
+    "date": "14th December 2026",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "FDA Approves First Treatment for Rare Primary PDCD Disorder",
+    "primaryKeyword": "FDA Kindosys PDCD approval",
+    "secondaryKeywords": [
+      "sodium dichloroacetate",
+      "rare metabolic disease",
+      "primary pyruvate dehydrogenase complex deficiency"
+    ],
+    "contentLabel": "News",
+    "sections": [
+      {
+        "heading": "A first approved treatment",
+        "content": [
+          "The US Food and Drug Administration approved Kindosys, a sodium dichloroacetate medicine from Saol Therapeutics, on December 11. It is the first FDA-approved treatment for primary pyruvate dehydrogenase complex deficiency, commonly abbreviated as PDCD.",
+          "The inherited metabolic condition generally appears during infancy or early childhood. A defective enzyme complex limits the ability of cells to obtain usable energy from nutrients. The resulting metabolic problems can seriously affect the nervous system, causing symptoms that may include developmental delays, weakness and seizures."
+        ]
+      },
+      {
+        "heading": "Evidence considered by the regulator",
+        "content": [
+          "Kindosys acts by inhibiting an enzyme that reduces the activity of the pyruvate dehydrogenase complex. The FDA evaluated evidence from a placebo-controlled trial, a study of the disorder’s natural course and patients treated through expanded access.",
+          "The agency reported an estimated 83% lower risk of death over three and a half years in a comparison between treated patients and matched untreated patients. That is a relative risk estimate from a comparative survival analysis, rather than an assurance of an equivalent benefit for every individual."
+        ]
+      },
+      {
+        "heading": "Safety and individual care",
+        "content": [
+          "The FDA said genetic testing is needed before treatment to guide dosing, because metabolism of the drug differs between patients. Serious risks reported include peripheral neuropathy and ketoacidosis. The agency’s announcement also identified several common adverse effects and referred readers to the full drug labeling.",
+          "Approval establishes an authorized treatment option where none existed previously. It does not establish that the disease is curable or that all patients will respond in the same way. Decisions about starting or monitoring the medicine remain matters for the patient’s specialist medical team."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [FDA — December 11 approval announcement and clinical evidence](https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency)",
+          "• [FDA — novel drug approvals for 2026](https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "health",
     "title": "FDA Expands Teclistamab Approval for Multiple Myeloma",
     "shortdescription": "The FDA approved expanded use of teclistamab alone for certain previously treated adults with relapsed or refractory multiple myeloma on December 10.",
     "image": "/images/fda-teclistamab-multiple-myeloma-monotherapy-expanded-approval-december-2026.webp",

@@ -5,8 +5,72 @@
     <link>https://www.chroniqnow.com/</link>
     <description>News and analysis across business and economy, U.S. politics, world affairs, health, science, sports, technology and Puerto Rico.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:17:03 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:23:54 GMT</lastBuildDate>
     <atom:link href="https://www.chroniqnow.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Japan’s Manufacturing Confidence Reaches a 35-Year High in December Tankan Survey</title>
+      <link>https://www.chroniqnow.com/business/japan-manufacturing-confidence-35-year-high-december-2026-tankan/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/business/japan-manufacturing-confidence-35-year-high-december-2026-tankan/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The Bank of Japan’s December survey shows stronger business sentiment across company sizes, although firms expect conditions to soften in early 2027.</description>
+      <category>Business &amp; Economy</category>
+    </item>
+    <item>
+      <title>FDA Approves First Treatment for Rare Primary PDCD Disorder</title>
+      <link>https://www.chroniqnow.com/health/fda-kindosys-primary-pyruvate-dehydrogenase-complex-deficiency-december-2026/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/health/fda-kindosys-primary-pyruvate-dehydrogenase-complex-deficiency-december-2026/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The FDA approved Kindosys for primary pyruvate dehydrogenase complex deficiency, citing survival evidence alongside important safety considerations.</description>
+      <category>Health</category>
+    </item>
+    <item>
+      <title>Philadelphia Selected to Host the 2028 Democratic National Convention</title>
+      <link>https://www.chroniqnow.com/politics/philadelphia-selected-2028-democratic-national-convention/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/politics/philadelphia-selected-2028-democratic-national-convention/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The Democratic National Committee has chosen Philadelphia’s Xfinity Mobile Arena for its August 2028 presidential nominating convention.</description>
+      <category>U.S. &amp; Politics</category>
+    </item>
+    <item>
+      <title>Victoria Ciudadana Approves Pursuing Electoral Alliance With PIP for 2028</title>
+      <link>https://www.chroniqnow.com/puerto-rico/puerto-rico-victoria-ciudadana-pip-electoral-alliance-2028-december-2026/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/puerto-rico/puerto-rico-victoria-ciudadana-pip-electoral-alliance-2028-december-2026/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Members of Movimiento Victoria Ciudadana backed talks with the Puerto Rican Independence Party on a proposed shared electoral column for the 2028 elections.</description>
+      <category>Puerto Rico</category>
+    </item>
+    <item>
+      <title>NASA Restores Engineering Data Transmission From Voyager 1</title>
+      <link>https://www.chroniqnow.com/science/nasa-voyager-1-engineering-data-restored-december-2026/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/science/nasa-voyager-1-engineering-data-restored-december-2026/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Voyager 1 has resumed transmitting spacecraft health data, but scientific observations remain suspended while engineers investigate the malfunction.</description>
+      <category>Science</category>
+    </item>
+    <item>
+      <title>Arsenal Beat Bournemouth 4–1 as Ødegaard Double Extends Premier League Lead</title>
+      <link>https://www.chroniqnow.com/sports/arsenal-bournemouth-4-1-odegaard-premier-league-december-2026/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/sports/arsenal-bournemouth-4-1-odegaard-premier-league-december-2026/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Martin Ødegaard scored twice as Arsenal ended a winless run and moved six points clear at the top of the Premier League.</description>
+      <category>Sports</category>
+    </item>
+    <item>
+      <title>Deloitte Confirms Cybersecurity Incident Affecting US Employee Payroll Data</title>
+      <link>https://www.chroniqnow.com/technology/deloitte-us-employee-payroll-data-cybersecurity-incident-december-2026/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/technology/deloitte-us-employee-payroll-data-cybersecurity-incident-december-2026/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Deloitte says some internal personnel payroll information was affected, but the firm says client systems and client information were not involved.</description>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>Canada and India Conclude Negotiations on Comprehensive Trade Agreement</title>
+      <link>https://www.chroniqnow.com/world/canada-india-conclude-cepa-trade-negotiations-december-2026/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/world/canada-india-conclude-cepa-trade-negotiations-december-2026/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Mark Carney and Narendra Modi announced the conclusion of trade negotiations in Ottawa, with formal signing targeted for 2027.</description>
+      <category>World</category>
+    </item>
     <item>
       <title>US Consumer Prices Fall 0.1% in November as Annual Inflation Remains at 3.7%</title>
       <link>https://www.chroniqnow.com/business/us-consumer-price-index-november-2026-inflation-3-7-percent/</link>
@@ -341,70 +405,6 @@
       <guid isPermaLink="true">https://www.chroniqnow.com/business/us-weekly-jobless-claims-fall-181000-continuing-claims-rise/</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
       <description>New unemployment benefit applications fell to their lowest level since 1969, while the number of people continuing to receive benefits increased.</description>
-      <category>Business &amp; Economy</category>
-    </item>
-    <item>
-      <title>CDC Outlines Five-Point Strategy to Regain US Measles Elimination Status</title>
-      <link>https://www.chroniqnow.com/health/cdc-five-point-strategy-restore-us-measles-elimination-status/</link>
-      <guid isPermaLink="true">https://www.chroniqnow.com/health/cdc-five-point-strategy-restore-us-measles-elimination-status/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>CDC Director Erica Schwartz outlined a forthcoming strategy focused on earlier detection, vaccination and public health preparedness after the loss of US elimination status.</description>
-      <category>Health</category>
-    </item>
-    <item>
-      <title>US Senate Negotiators Seek Funding Deal Before December 11 Shutdown Deadline</title>
-      <link>https://www.chroniqnow.com/politics/us-senate-funding-negotiations-december-11-government-shutdown-deadline/</link>
-      <guid isPermaLink="true">https://www.chroniqnow.com/politics/us-senate-funding-negotiations-december-11-government-shutdown-deadline/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Senators from both parties expressed cautious optimism on December 3 as federal funding talks continued over spending and restrictions on the Iran war.</description>
-      <category>U.S. &amp; Politics</category>
-    </item>
-    <item>
-      <title>Puerto Rico Adopts Five-Cent Rounding Rules for Cash Transactions</title>
-      <link>https://www.chroniqnow.com/puerto-rico/puerto-rico-law-242-cash-transaction-five-cent-rounding-penny/</link>
-      <guid isPermaLink="true">https://www.chroniqnow.com/puerto-rico/puerto-rico-law-242-cash-transaction-five-cent-rounding-penny/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Governor Jenniffer González signed legislation establishing uniform rounding for cash payments as the supply of one-cent coins gradually diminishes.</description>
-      <category>Puerto Rico</category>
-    </item>
-    <item>
-      <title>NASA’s Europa Clipper Uses Earth Flyby to Continue Its Journey to Jupiter</title>
-      <link>https://www.chroniqnow.com/science/nasa-europa-clipper-earth-gravity-assist-flyby-jupiter-icy-moon/</link>
-      <guid isPermaLink="true">https://www.chroniqnow.com/science/nasa-europa-clipper-earth-gravity-assist-flyby-jupiter-icy-moon/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>NASA’s spacecraft passed near Earth on December 3 for a gravity assist, advancing its mission to investigate the habitability of Jupiter’s icy moon Europa.</description>
-      <category>Science</category>
-    </item>
-    <item>
-      <title>Luka Dončić Records Historic 45-Point Triple-Double as Lakers Beat Pelicans</title>
-      <link>https://www.chroniqnow.com/sports/luka-doncic-45-point-triple-double-lakers-pelicans-comeback/</link>
-      <guid isPermaLink="true">https://www.chroniqnow.com/sports/luka-doncic-45-point-triple-double-lakers-pelicans-comeback/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>The Lakers rallied for a 129–123 win in New Orleans on December 2 behind a historic all-round performance from Luka Dončić.</description>
-      <category>Sports</category>
-    </item>
-    <item>
-      <title>Major Technology Companies Back Faster Migration to Post-Quantum Encryption</title>
-      <link>https://www.chroniqnow.com/technology/technology-companies-accelerate-post-quantum-encryption-nist-standards/</link>
-      <guid isPermaLink="true">https://www.chroniqnow.com/technology/technology-companies-accelerate-post-quantum-encryption-nist-standards/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Technology companies endorsed US guidance to adopt quantum-resistant cryptography, while Cloudflare announced a faster transition timeline.</description>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>Haitian and Salvadoran Forces Report Recovery of Key Infrastructure Near Port-au-Prince</title>
-      <link>https://www.chroniqnow.com/world/haiti-el-salvador-forces-recover-infrastructure-carrefour-port-au-prince/</link>
-      <guid isPermaLink="true">https://www.chroniqnow.com/world/haiti-el-salvador-forces-recover-infrastructure-carrefour-port-au-prince/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Haitian authorities and El Salvador reported progress in Carrefour on December 3, as efforts to restore public security continued.</description>
-      <category>World</category>
-    </item>
-    <item>
-      <title>US Private Employers Add 76,000 Jobs in November as October Hiring Is Revised Lower</title>
-      <link>https://www.chroniqnow.com/business/us-private-payrolls-november-adp-hiring-october-revision/</link>
-      <guid isPermaLink="true">https://www.chroniqnow.com/business/us-private-payrolls-november-adp-hiring-october-revision/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description>ADP reported modest private-sector employment growth on December 2, with hiring concentrated in services and a weaker estimate for October.</description>
       <category>Business &amp; Economy</category>
     </item>
   </channel>

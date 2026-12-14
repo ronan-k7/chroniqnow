@@ -1,6 +1,60 @@
 [
   {
     "category": "business",
+    "title": "Japan’s Manufacturing Confidence Reaches a 35-Year High in December Tankan Survey",
+    "shortdescription": "The Bank of Japan’s December survey shows stronger business sentiment across company sizes, although firms expect conditions to soften in early 2027.",
+    "image": "/images/japan-manufacturing-confidence-35-year-high-december-2026-tankan.webp",
+    "slug": "japan-manufacturing-confidence-35-year-high-december-2026-tankan",
+    "date": "14th December 2026",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "Japan’s Manufacturing Confidence Reaches a 35-Year High in December Tankan Survey",
+    "primaryKeyword": "Japan December 2026 Tankan",
+    "secondaryKeywords": [
+      "Bank of Japan",
+      "manufacturing confidence",
+      "Japan interest rates"
+    ],
+    "contentLabel": "News",
+    "sections": [
+      {
+        "heading": "Business sentiment strengthens",
+        "content": [
+          "Japan’s largest manufacturers reported their strongest business confidence in roughly 35 years in the Bank of Japan’s quarterly Tankan survey, released on December 14. The index for large industrial companies climbed from 24 in September to 27 in December. Reuters reported that the reading was slightly above economists’ expectations.",
+          "The improvement was not confined to manufacturing. The corresponding index for large nonmanufacturing companies increased from 35 to 36. Medium-sized manufacturers registered 25, up from 23, while smaller manufacturers moved from 14 to 18."
+        ]
+      },
+      {
+        "heading": "What the survey measures",
+        "content": [
+          "The central bank surveyed 9,067 enterprises, receiving responses from 99.4% of its sample between November 10 and December 11. The Tankan calculates sentiment by subtracting the proportion of businesses reporting unfavorable conditions from the proportion reporting favorable conditions. A reading of 27 therefore represents a net balance in percentage points, not a 27% growth rate.",
+          "Expectations for the next quarter were less positive. Large manufacturers projected a reading of 23 for March 2027, and large nonmanufacturing businesses forecast 31. Both would be below their December results."
+        ]
+      },
+      {
+        "heading": "Attention turns to monetary policy",
+        "content": [
+          "The survey arrives ahead of the Bank of Japan’s December policy meeting. Reuters reported that a rate increase to 1.5% is widely expected, while the Associated Press noted the current benchmark stands at 1.25%. The outcome has not yet been announced.",
+          "Stronger sentiment gives policymakers another piece of evidence when evaluating whether the economy can accommodate higher borrowing costs. The more cautious outlook also matters: the current assessment and companies’ expectations describe different periods, and neither establishes how output or prices will actually evolve."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Bank of Japan — December 2026 Tankan outline](https://www.boj.or.jp/en/statistics/tk/yoshi/tk2612.htm)",
+          "• [Reuters — December 14 business sentiment report](https://www.reuters.com/markets/europe/japan-business-mood-improves-boj-tankan-shows-2026-12-14/)",
+          "• [Associated Press — Japan business survey](https://apnews.com/article/ddedf14ec7b6e43e12ea4d7ddd220b57)"
+        ]
+      }
+    ],
+    "subcategory": "Economy",
+    "tags": [
+      "Economy",
+      "Markets"
+    ]
+  },
+  {
+    "category": "business",
     "title": "US Consumer Prices Fall 0.1% in November as Annual Inflation Remains at 3.7%",
     "shortdescription": "The December 10 inflation report showed falling gasoline prices outweighed rising food costs, while underlying consumer prices continued to increase.",
     "image": "/images/us-consumer-price-index-november-2026-inflation-3-7-percent.webp",
