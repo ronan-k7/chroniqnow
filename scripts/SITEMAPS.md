@@ -21,11 +21,11 @@ Submit `https://www.chroniqnow.com/sitemap.xml` and `https://www.chroniqnow.com/
 - Regular sitemap `lastmod` uses a valid `dateModified` only when it is no earlier than publication and no later than the current time. Otherwise, it uses the stored publication date. Fixed pages have no guessed modification dates.
 - More than 1,000 eligible news stories stops generation so that the sitemap can be split properly. Empty news sitemaps are allowed when no eligible stories were published in the last two days.
 - Existing category paths remain unchanged. A separate `section` value can affect display labels without changing article URLs.
-- The protected Rossini article keeps its existing URL and sitemap entry, including `2026-11-18` as `lastmod`.
+- All URLs follow the same exclusion flags. The December 15 archive notices use their own modification date. Undated archive entries may appear in the regular sitemap only.
 
 ## Checks
 
-`npm run check:feeds` tests date parsing, 48-hour boundaries, future-date handling, editorial exclusions, XML escaping, the 1,000-entry ceiling and preservation of the protected article. `npm run check:export` checks a completed `out/` directory without rebuilding it.
+`npm run check:feeds` tests date parsing, 48-hour boundaries, future-date handling, editorial exclusions, XML escaping, the 1,000-entry ceiling and archive exclusions. `npm run check:export` checks a completed `out/` directory without rebuilding it.
 
 The two URLs identified in the audit, plus one additional stale sports URL found during the source check, have no source article in this archive and are therefore removed from the generated sitemap. No unrelated redirect or invented replacement article is created:
 

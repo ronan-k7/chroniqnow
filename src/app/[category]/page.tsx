@@ -20,7 +20,7 @@ import SectionTopics from "@/components/SectionTopics";
 
 function safeISOString(value: string | undefined | null): string | undefined {
   const timestamp = articleTimestamp(value);
-  return Number.isFinite(timestamp) ? new Date(timestamp).toISOString() : undefined;
+  return value && /^\d{4}-\d{2}-\d{2}$/.test(value) ? value : Number.isFinite(timestamp) ? new Date(timestamp).toISOString() : undefined;
 }
 
 function capitalize(slug: string) {
@@ -186,7 +186,7 @@ export async function generateMetadata({
   const capitalized = capitalize(category);
 
   // FIX #1: Guard against null OR empty array
-  if (!articles || articles.length === 0) {
+  if (!articles) {
     return {
       title: "Category Not Found",
       robots: { index: false, follow: false },
@@ -235,7 +235,13 @@ export default async function CategoryPage({
   const articles = await loadArticles(category);
 
   // FIX #1: Guard against null OR empty array to prevent 500 errors
-  if (!articles || articles.length === 0) return notFound();
+  if (!articles) return notFound();
+  if (!articles.length) return <>
+    <Navbar /><main className="mx-auto max-w-4xl py-20 px-5">
+    <h1 className="text-4xl font-bold">{capitalize(category)}</h1>
+    <p className="my-5">No stories in this section have cleared the archive review yet.</p>
+    <Link href="/editorial-policy/" className="underline">How we review articles</Link>
+    </main><Footer /></>;
 
   const pageArticles = articles.slice(0, 11);
   const featuredArticle = pageArticles[0];
@@ -259,7 +265,7 @@ export default async function CategoryPage({
     name: `${capitalized} News`,
     url: canonical,
     // FIX #4: Add dateModified using the most recent article's date
-    dateModified: safeISOString(articles[0]?.date),
+    dateModified: articles.map(a => a.dateModified || safeISOString(a.date)).sort().at(-1),
     publisher: { "@id": "https://www.chroniqnow.com/#organization" },
     breadcrumb: { "@id": `${canonical}#breadcrumb` },
     mainEntity: { "@id": `${canonical}#itemlist` },

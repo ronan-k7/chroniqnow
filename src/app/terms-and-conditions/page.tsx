@@ -60,7 +60,7 @@ export default function TermsPage() {
               "@id": "https://www.chroniqnow.com/terms-and-conditions#tos",
               url: "https://www.chroniqnow.com/terms-and-conditions",
               name: "Our Terms and Conditions",
-              dateModified: "2025-08-16",
+              dateModified: "2026-12-15",
               publisher: { "@id": "https://www.chroniqnow.com/#newsorg" },
             },
             {
@@ -113,7 +113,7 @@ export default function TermsPage() {
               Our Terms and Conditions
             </h1>
             <p className="mt-3 text-sm sm:text-[0.95rem] text-neutral-600">
-              Last Updated: <span className="font-semibold">June 19, 2026</span>
+              Last Updated: <span className="font-semibold">December 15, 2026</span>
             </p>
             <p className="mt-5 max-w-3xl text-pretty text-neutral-700 text-base sm:text-lg md:text-[1.05rem] leading-relaxed">
               This page outlines the ground rules for using the Chroniq Now website. We’ve done our best to keep it simple and straightforward.

@@ -1,26 +1,12 @@
-import fs from "fs";
-import path from "path";
+import { loadArticles } from "../../scripts/feed-utils.cjs";
+import { cache } from "react";
 import { Article } from "@/types/homepage";
 import { newestFirst } from "@/lib/articleDates";
 import { articleSection } from "@/lib/categories";
 import { isCategoryListingEligible, isNewsListingEligible } from "@/lib/editorial";
 
-const dataDir = path.join(process.cwd(), "src", "data");
-
-// read every json files from data folder
-export function loadAllArticles(): Article[] {
-  const files = fs
-    .readdirSync(dataDir)
-    .filter((file) => file.endsWith(".json"));
-
-  return files.flatMap((file) => {
-    const filePath = path.join(dataDir, file);
-    const fileContent = fs.readFileSync(filePath, "utf-8");
-    const articles: Article[] = JSON.parse(fileContent);
-    return articles;
-  });
-}
-
+export const loadAllArticles = cache((): Article[] => loadArticles(process.cwd(), true));
+ 
 //return all articles across all data files.
 
 export function getAllArticles(): Article[] {
@@ -52,8 +38,8 @@ export function getArticlesByCategory(category: string): Article[] {
 
 /** Section listings may differ from an article's permanent URL category. */
 export function getArticlesBySection(section: string): Article[] {
-  return getAllArticles()
+  const list = getAllArticles()
     .filter(isCategoryListingEligible)
-    .filter((article) => articleSection(article) === section)
-    .sort(newestFirst);
+    .filter((article) => articleSection(article) === section);
+  return section === "politics" || section === "puerto-rico" ? list : list.sort(newestFirst);
 }

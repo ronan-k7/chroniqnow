@@ -1,3 +1,4 @@
+import { ArchiveNotice, ArchiveHold, holdMetadata } from "@/components/ArchiveNotice";
 import { articleTimestamp, newestFirst } from "@/lib/articleDates";
 import fs from "fs";
 import path from "path";
@@ -44,6 +45,7 @@ import ArticleLabel from "@/components/ArticleLabel";
 
 function safeISOString(value: string | undefined | null): string {
   if (!value) return "";
+  if (/^\d{4}-\d{2}-\d{2}$/.test(value)) return value;
   const d = new Date(articleTimestamp(value));
   return isNaN(d.getTime()) ? "" : d.toISOString();
 }
@@ -135,10 +137,10 @@ function buildMetadata({
   const safeDescription = description ?? "Chroniq Now – Global News Hub";
   const capitalized = preserve ? capitalize(category) : categoryLabel(articleSection(article ?? { category }));
   const publishedTime = safeISOString(date);
-  const modifiedTime = (!preserve && article?.dateModified ? safeISOString(article.dateModified) : publishedTime) || undefined;
+  const modifiedTime = (article?.dateModified ? safeISOString(article.dateModified) : publishedTime) || undefined;
   const authorUrl = EDITORIAL_DESK_URL;
-  const imageUrl = preserve ? image : absoluteUrl(image);
-  const indexable = preserve || (!article?.noindex && article?.editorialStatus !== "review-required" && article?.isPublished !== false);
+  const imageUrl = absoluteUrl(image);
+  const indexable = (!article?.noindex && article?.editorialStatus !== "review-required" && article?.isPublished !== false);
 
   return {
     metadataBase: new URL("https://www.chroniqnow.com"),
@@ -217,6 +219,9 @@ export async function generateMetadata({
     };
   }
 
+  if (article.archiveState === "held" || article.archiveState === "withdrawn")
+    return holdMetadata(`/${category}/${slug}/`, article.archiveState === "withdrawn");
+
   // For longform articles, use seoTitle if available
   const title =
     (article as unknown as LongFormArticleData).seoTitle ?? article.title;
@@ -284,6 +289,8 @@ export default async function DetailPage({ params }: DetailPageProps) {
 
   const article = getArticleBySlug(slug, category);
   if (!article || article.isPublished === false) return notFound();
+  if (article.archiveState === "held" || article.archiveState === "withdrawn")
+    return <ArchiveHold path={`/${category}/${slug}/`} withdrawn={article.archiveState === "withdrawn"} />;
   const preserve = isProtectedArticle(article);
   const section = articleSection(article);
   const legacyLayout = [
@@ -310,7 +317,7 @@ export default async function DetailPage({ params }: DetailPageProps) {
 
   const articleUrl = `https://www.chroniqnow.com/${category}/${slug}/`;
   const publishedISO = safeISOString(article.date);
-  const modifiedISO = (!preserve && article.dateModified ? safeISOString(article.dateModified) : publishedISO) || undefined;
+  const modifiedISO = (article.dateModified ? safeISOString(article.dateModified) : publishedISO) || undefined;
   const displayDate = formatDisplayDate(article.date);
 
   /* ── JSON-LD (shared by all layouts) ──────────────────────────────────── */
@@ -322,7 +329,7 @@ export default async function DetailPage({ params }: DetailPageProps) {
     description: article.shortdescription,
     url: articleUrl,
     inLanguage: "en-US",
-    image: {
+    image: article.imageVariants?.length ? article.imageVariants.map(absoluteUrl) : {
       "@type": "ImageObject",
       url: preserve ? article.image : absoluteUrl(article.image),
       width: 1200,
@@ -429,8 +436,9 @@ export default async function DetailPage({ params }: DetailPageProps) {
       )}
 
       <Navbar />
+      {article.dateModified && (article.date === "" || article.date.slice(0,10) <= "2026-12-15") && <ArchiveNotice undated={!article.date} verified={article.independentlyChecked} modified={article.dateModified} />}
       {!preserve && !legacyLayout && editorialData.articleType !== "editorial" && (
-        <EditorialContext article={article} />
+        <EditorialContext article={article.date.slice(0,10) <= "2026-12-15" ? {...article, dateModified: undefined} : article} />
       )}
 
       {/* ── EDITORIAL layout (series argument piece with source chips) ──── */}

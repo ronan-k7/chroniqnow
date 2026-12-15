@@ -25,6 +25,7 @@ export default function OurTeamPage() {
 
   return (
     <PublisherPage slug="our-team" title={title} description={description} kicker="Authors and accountability">
+      <p className="text-sm leading-relaxed">The December 15, 2026 archive notices distinguish byline changes from verification of the reporting.</p>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
       <section className="rounded-2xl border border-neutral-200 bg-neutral-50 p-5 sm:p-7">
         <h2 className="text-xl font-bold">About our editorial byline</h2>

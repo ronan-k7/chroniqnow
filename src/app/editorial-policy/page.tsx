@@ -17,6 +17,7 @@ const labels = [
 export default function EditorialPolicyPage() {
   return (
     <PublisherPage slug="editorial-policy" title={title} description={description} kicker="Editorial standards">
+      <p className="text-sm leading-relaxed">We prioritize Puerto Rico coverage. We set no daily quota by section. Each story should identify what it adds through reporting, analysis of records, local knowledge or comparison of primary sources.</p>
       <section className="rounded-2xl border border-neutral-200 bg-neutral-50 p-5 sm:p-8">
         <h2 className="text-xl font-bold sm:text-2xl">Accuracy and accountable decisions</h2>
         <p className="mt-4 leading-relaxed text-neutral-700">These standards guide new work and the review of existing articles. They do not certify that every article in the archive has completed a full editorial review. Publication decisions should be made on the evidence available for the specific story.</p>

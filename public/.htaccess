@@ -1,4 +1,6 @@
 RewriteEngine On
+# Withdrawn report. Keep the URL crawlable so clients can observe 410.
+RewriteRule ^politics/kennedy-cancels-preventive-health-panel-meeting(?:/index\.html|/)?$ - [G,L,NC]
 
 # Redirect HTTP to HTTPS and non-WWW to WWW in one step
 RewriteCond %{HTTPS} off [OR]
@@ -80,6 +82,8 @@ RewriteRule ^our-team/(antonio-davis|arthur-johnson|camila-torres|chelsea-wheatl
 ErrorDocument 404 /404.html
 <IfModule mod_rewrite.c>
     RewriteEngine On
+# Withdrawn report. Keep the URL crawlable so clients can observe 410.
+RewriteRule ^politics/kennedy-cancels-preventive-health-panel-meeting(?:/index\.html|/)?$ - [G,L,NC]
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteCond %{REQUEST_FILENAME} !-d
     RewriteRule ^ /404.html [L]

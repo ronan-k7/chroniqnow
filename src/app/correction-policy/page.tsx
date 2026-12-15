@@ -120,6 +120,7 @@ export default function CorrectionPolicyPage() {
               <h2 id="owning-mistakes" className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight">
                 Owning Our Mistakes. It's That Simple.
               </h2>
+              <p className="my-4 leading-relaxed">On December 15, 2026, we withdrew a report about a preventive services meeting. It misstated Robert F. Kennedy Jr.’s role and the meeting timeline. We could not substantiate its quotations. See the <a className="underline" href="https://www.hhs.gov/press-room/eo-maha.html">HHS announcement</a> and <a className="underline" href="https://www.axios.com/2025/07/09/rfk-jr-hhs-aca-uspstf-meeting">July coverage by Axios</a>.</p>
               <p className="mt-4 text-base sm:text-[1.05rem] md:text-lg leading-relaxed text-neutral-800">
                 We're obsessed with getting things right. But let's be realistic—nobody is perfect. In the fast-moving world of news, mistakes can happen. A fact can be misheard, a number can be transposed, or new information can come to light.
               </p>

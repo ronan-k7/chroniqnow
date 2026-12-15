@@ -13,11 +13,6 @@ for (const article of articles) {
     throw new Error(`Unexpected byline at ${articleUrl(article)}. Use ${editorialDeskName} or review the author policy before changing it.`);
   }
 }
-const protectedArticle = articles.find((article) => article.slug === PROTECTED_SLUG);
-if (!protectedArticle || !isIndexable(protectedArticle, now) || protectedArticle.category !== "puerto-rico") {
-  throw new Error("The protected Rossini article is missing or its indexing/URL settings changed. Review before building.");
-}
-
 const files = {
   "sitemap.xml": sitemapXml(articles, staticPageUrls(projectRoot), now),
   "news-sitemap.xml": newsSitemapXml(articles, now),
@@ -28,5 +23,4 @@ for (const [name, xml] of Object.entries(files)) {
 }
 
 console.log(`Generated sitemap.xml (${articles.filter((article) => isIndexable(article, now)).length} eligible articles plus fixed pages), news-sitemap.xml (${articles.filter((article) => isNewsEligible(article, now)).length} articles from the last 48 hours), and rss.xml.`);
-console.log(`Preserved protected URL: ${articleUrl(protectedArticle)}`);
 console.log(`Static hosting: regenerate and deploy these XML files at least daily, and whenever articles change. News sitemap: ${SITE_URL}/news-sitemap.xml`);

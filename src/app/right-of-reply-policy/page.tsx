@@ -65,6 +65,7 @@ export default function RightOfReplyPage() {
             <section className="rounded-2xl border border-neutral-200 bg-white p-6 sm:p-8 space-y-6">
               <div>
                 <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight">When We Seek a Response</h2>
+              <p className="my-4 leading-relaxed">Before publishing supplied allegations, editors must record the source of the material, independent supporting evidence, the questions sent, the response deadline and any reply.</p>
                 <p className="mt-4 text-base sm:text-[1.05rem] md:text-lg leading-relaxed text-neutral-800">
                   If a story includes criticism, allegations, serious factual disagreement, or materially harmful claims about a person or institution, Chroniq Now intends to request a response before publication when reasonably possible and when doing so does not interfere with necessary reporting, safety concerns, or legitimate public‑interest journalism.
                 </p>

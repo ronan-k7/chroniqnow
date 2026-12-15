@@ -35,13 +35,9 @@ export function isNewsListingEligible(article: EditorialArticle): boolean {
     (!article.contentLabel || article.contentLabel === "News" || article.contentLabel === "Investigation");
 }
 
-/**
- * Category pages (and "More in …" lists) show every published article in
- * normal date order. Homepage / news-feed exclusions and noindex do not
- * remove an article from its own category listing.
- */
 export function isCategoryListingEligible(article: EditorialArticle): boolean {
-  return article.isPublished !== false && hasSelfCanonical(article);
+  return article.isPublished !== false && hasSelfCanonical(article) &&
+    (article.preserveListing === true || (!article.noindex && article.editorialStatus !== "review-required"));
 }
 
 /** Search and byline archives: everything listed in a category except noindex pages. */

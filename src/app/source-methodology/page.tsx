@@ -55,6 +55,7 @@ const sections = [
 export default function SourceMethodologyPage() {
   return (
     <PublisherPage slug="source-methodology" title={title} description={description} kicker="Sourcing and verification">
+      <p className="text-sm leading-relaxed">A source link lets readers inspect a reference. Reviewers must also match claims and quotations to the underlying evidence and check when the article first appeared.</p>
       <p className="max-w-4xl leading-relaxed text-neutral-700">These are the standards expected of new and revised articles. They are not a claim that every item in the archive has completed the same review. Article-specific sourcing and any review notices remain relevant.</p>
       {sections.map((section) => <section key={section.title} className="rounded-2xl border border-neutral-200 bg-white p-5 sm:p-8"><h2 className="text-xl font-bold sm:text-2xl">{section.title}</h2>{section.paragraphs.map((paragraph) => <p key={paragraph} className="mt-4 leading-relaxed text-neutral-700">{paragraph}</p>)}</section>)}
       <section className="rounded-2xl border border-red-100 bg-red-50 p-5 sm:p-8">

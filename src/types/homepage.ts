@@ -1,4 +1,8 @@
 export interface EditorialFields {
+  preserveListing?: boolean;
+  archiveState?: "held" | "withdrawn" | "pending";
+  independentlyChecked?: boolean;
+  imageVariants?: string[];
   /** Display section only. The original category continues to identify the URL. */
   section?: string;
   subcategory?: string;

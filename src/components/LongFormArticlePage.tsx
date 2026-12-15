@@ -355,11 +355,11 @@ function DocumentsNeeded({ docs }: { docs: string[] }) {
    INTERNAL LINKS
 ───────────────────────────────────────────────────────────────────────────── */
 
-function RelatedTopics({ links }: { links: InternalLink[] }) {
+function RelatedTopics({ links, original }: { links: InternalLink[]; original?: boolean }) {
   return (
     <div className="mb-6 lg:mb-10">
       <h3 className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-widest">
-        Related Coverage
+        {original ? "Related Coverage" : "Sources and related coverage"}
       </h3>
       <ul className="space-y-2">
         {links.map((link, i) => (
@@ -508,7 +508,7 @@ export default function LongFormArticlePage({
 
           {/* ── Related topics ───────────────────────────────────────────── */}
           {article.internalLinks && article.internalLinks.length > 0 && (
-            <RelatedTopics links={article.internalLinks} />
+            <RelatedTopics links={article.internalLinks} original={article.slug === "natalia-zequeira-ocif-investigation-croqueta-fee-allied-aaa"} />
           )}
 
           {/* ── FAQ ──────────────────────────────────────────────────────── */}

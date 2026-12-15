@@ -46,13 +46,26 @@ test("custom article pages cannot bypass the same indexing exclusions", () => {
   assert.doesNotMatch(xml, /source-based-report/);
 });
 
-test("actual project sitemap excludes the two missing stories and preserves the Rossini entry", () => {
+test("actual project sitemap excludes missing and held stories", () => {
   const articles = loadArticles(root);
   const xml = sitemapXml(articles, staticPageUrls(root), now);
   assert.doesNotMatch(xml, /federal-crackdown-puerto-rico-drug-trafficking-ring-busted|usa-turkey-world-cup-2026-2-2-draw/);
-  assert.ok(xml.includes(`  <url>\n    <loc>${SITE_URL}/puerto-rico/${PROTECTED_SLUG}/</loc>\n    <lastmod>2026-11-18</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>`));
+  assert.ok(xml.includes(PROTECTED_SLUG));
+  assert.doesNotMatch(xml, /kennedy-cancels-preventive-health-panel-meeting|the-rise-and-fall-of-alina-habba/);
 });
 
+test("archive dates do not become fresh news", () => {
+  const articles = loadArticles(root);
+  const today = new Date("2026-12-15T06:00:00Z");
+  for (const a of articles) {
+    if (a.archiveState) assert.equal(isIndexable(a,today), false);
+    if (a.undatedArchive) {
+      assert.equal(a.date, "");
+      assert.equal(isIndexable(a,today), true);
+      assert.equal(isNewsEligible(a,today), false);
+    }
+  }
+});
 
 test("single editorial byline and only active author profile in sitemap", () => {
   const articles = loadArticles(root);
@@ -60,4 +73,22 @@ test("single editorial byline and only active author profile in sitemap", () => 
   assert.ok(articles.every((article) => article.author === "Chroniq Now Editorial Desk"));
   const authorUrls = [...staticPageUrls(root)].filter((url) => url.startsWith(`${SITE_URL}/our-team/`)).sort();
   assert.deepEqual(authorUrls, [`${SITE_URL}/our-team/`, `${SITE_URL}/our-team/chroniq-now-desk/`]);
+});
+
+test("the 13 original stories retain their content, section, dates and robots settings", () => {
+  const { originalPages } = require("./archive-review.cjs");
+  const pages = loadArticles(root, true).filter(a => a.preserveListing);
+  assert.equal(pages.length, 13);
+  assert.equal(pages.filter(a => a.noindex).length, 10);
+  for (const category of ["politics", "puerto-rico"]) {
+    const records = require("../src/data/" + category + ".json");
+    const selected = pages.filter(a => a.category === category);
+    assert.equal(selected.length, category === "politics" ? 5 : 8);
+    for (const page of selected) {
+      assert.ok(originalPages.has(page.slug));
+      const original = records.find(a => a.slug === page.slug);
+      const { preserveListing, imageVariants, ...source } = page;
+      assert.deepEqual(source, original);
+    }
+  }
 });

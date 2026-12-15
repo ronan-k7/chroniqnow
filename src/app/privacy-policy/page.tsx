@@ -274,7 +274,7 @@ export default function PrivacyPolicyPage() {
 
               <p className="mt-6 text-sm sm:text-[0.95rem] text-neutral-600">
                 This policy was last updated on{" "}
-                <span className="font-semibold">May 26, 2026</span>.
+                <span className="font-semibold">December 15, 2026</span>.
               </p>
             </section>
 

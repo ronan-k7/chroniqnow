@@ -59,9 +59,32 @@ const sitemap = requireFile("sitemap.xml");
 const sitemapUrls = extractLocs(sitemap);
 if (new Set(sitemapUrls).size !== sitemapUrls.length) errors.push("sitemap.xml contains duplicate URLs.");
 for (const url of sitemapUrls) checkPage(url, "sitemap.xml");
-const protectedUrl = `${SITE_URL}/puerto-rico/${PROTECTED_SLUG}/`;
-if (!sitemapUrls.includes(protectedUrl)) errors.push("Protected Rossini URL is missing from sitemap.xml.");
-
+for (const [url, article] of byUrl) {
+  if (sitemapUrls.includes(url) !== isIndexable(article, now)) errors.push("Sitemap mismatch " + url);
+  if (article.isPublished === false) continue;
+  if (article.preserveListing) {
+    const page = requireFile(new URL(url).pathname.slice(1) + "index.html");
+    const section = requireFile((article.section || article.category) + "/index.html");
+    if (!section.includes(article.slug)) errors.push("Missing category listing " + url);
+    if (/Article under review|Authorship notice · December 15/.test(page)) errors.push("Archive notice on preserved page " + url);
+    if (/<meta name="robots" content="noindex/.test(page) !== !!article.noindex) errors.push("Changed robots setting " + url);
+  }
+  if (isIndexable(article, now)) {
+    const page = requireFile(new URL(url).pathname.slice(1) + "index.html");
+    if (article.undatedArchive && /article:published_time|"datePublished":/.test(page))
+      errors.push("Unverified date exposed " + url);
+    if (article.dateModified && !page.includes('"dateModified":"' + article.dateModified + '"'))
+      errors.push("Missing modified date " + url);
+    for (const image of article.imageVariants || []) {
+      if (!page.includes(image) || !fs.existsSync(path.join(outDir, image))) errors.push("Missing image variant " + image);
+    }
+  }
+  if (!article.archiveState) continue;
+  const html = requireFile(new URL(url).pathname.slice(1) + "index.html");
+  if (!/<meta name="robots" content="noindex/.test(html) || /article:published_time|"datePublished":/.test(html))
+    errors.push("Archive metadata error " + url);
+  if (article.archiveState !== "pending" && html.includes(article.title)) errors.push("Held headline exposed " + url);
+}
 const news = requireFile("news-sitemap.xml");
 if (!news.includes('xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"')) errors.push("News namespace is missing.");
 const entries = [...news.matchAll(/<url>([\s\S]*?)<\/url>/g)];

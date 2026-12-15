@@ -1,4 +1,7 @@
-import { articleTimestamp } from "@/lib/articleDates";
+import { newestFirst } from "@/lib/articleDates";
+import { articlePath } from "@/lib/categories";
+import { isPublicListingEligible } from "@/lib/editorial";
+import PuertoRicoHero from "./PuertoRicoHero";
 import Navbar from "./Navbar";
 import HomeSection1 from "./HomeSection1";
 import HomeSections, { CategoryData } from "./HomeSections";
@@ -7,70 +10,73 @@ import ThreeColSection from "@/components/ThreeColSection";
 import Footer from "@/components/Footer";
 
 import { getLatestArticles, getArticlesBySection } from "@/lib/readAlljsonfiles";
-import type { ArticleWithCategory } from "@/types/homepage";
 
 export default function HomePage() {
-  const latestArticles = getLatestArticles(20) as ArticleWithCategory[];
-
-  const latestDate = latestArticles[0]?.date;
-  const latestTime = articleTimestamp(latestDate);
+  const puertoRico = getArticlesBySection("puerto-rico")
+    .filter(isPublicListingEligible)
+    .sort(newestFirst)
+    .slice(0, 5);
+  const featuredPaths = new Set(puertoRico.map(articlePath));
+  const latestArticles = getLatestArticles(20 + featuredPaths.size)
+    .filter(item => !featuredPaths.has(articlePath(item)))
+    .slice(0, 20);
 
   const businessSection: CategoryData = {
     category: "business",
-    articles: getArticlesBySection("business"),
+    articles: getArticlesBySection("business").filter(a => !a.excludeFromHomepage),
   };
   const politicsSection: CategoryData = {
     category: "politics",
-    articles: getArticlesBySection("politics"),
+    articles: getArticlesBySection("politics").filter(a => !a.excludeFromHomepage),
   };
   const worldSection: CategoryData = {
     category: "world",
-    articles: getArticlesBySection("world"),
+    articles: getArticlesBySection("world").filter(a => !a.excludeFromHomepage),
   };
   const healthSection: CategoryData = {
     category: "health",
-    articles: getArticlesBySection("health"),
+    articles: getArticlesBySection("health").filter(a => !a.excludeFromHomepage),
   };
   const sportsSection: CategoryData = {
     category: "sports",
-    articles: getArticlesBySection("sports"),
+    articles: getArticlesBySection("sports").filter(a => !a.excludeFromHomepage),
   };
-const puertoricoSection: CategoryData = {
-  category: "puerto-rico",
-  label: "Puerto Rico",
-  articles: getArticlesBySection("puerto-rico"),
-};
   const scienceSection: CategoryData = {
     category: "science",
-    articles: getArticlesBySection("science"),
+    articles: getArticlesBySection("science").filter(a => !a.excludeFromHomepage),
   };
   const technologySection: CategoryData = {
     category: "technology",
-    articles: getArticlesBySection("technology"),
+    articles: getArticlesBySection("technology").filter(a => !a.excludeFromHomepage),
   };
+
+  if (!puertoRico.length && ![businessSection, politicsSection, worldSection, healthSection, sportsSection, scienceSection, technologySection].some(s => s.articles.length)) {
+    return <><Navbar /><main className="mx-auto max-w-4xl px-6 py-20">
+      <h1 className="text-4xl font-bold">Archive review</h1>
+      <p className="my-6 text-lg">We are checking publication dates, bylines and sources. Stories will return to the front page as they clear review.</p>
+      <a className="underline" href="/editorial-policy/">Editorial standards</a> · <a className="underline" href="/correction-policy/">Corrections</a> · <a className="underline" href="/contact/">Contact the desk</a>
+    </main><Footer /></>;
+  }
 
   return (
     <>
       <Navbar />
 
-      <div className="px-5 pb-5 pt-5 sm:px-20 sm:pb-20 sm:pt-6 space-y-10">
-        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-gray-200 pb-3 text-sm text-gray-600">
-          <p>News and analysis across our eight sections.</p>
-          {Number.isFinite(latestTime) && <p>Latest publication: <time dateTime={new Date(latestTime).toISOString()}>{new Date(latestTime).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}</time></p>}
-        </div>
-        <HomeSection1
+      <main className="px-4 pb-5 pt-4 sm:px-8 md:px-12 lg:px-20 sm:pb-20 sm:pt-6 space-y-8">
+        <PuertoRicoHero articles={puertoRico} />
+        {businessSection.articles.length < 3 ? <HomeSections data={businessSection} /> : <HomeSection1
           categoryData={businessSection}
           latestArticles={latestArticles}
-        />
+        />}
         <HomeSections data={politicsSection} />
         <FiveCardsSection data={worldSection} />
         <HomeSections data={healthSection} />
         <FiveCardsSection data={sportsSection} />
-        <FiveCardsSection data={puertoricoSection} />
+        
         <ThreeColSection
-          data={[scienceSection, technologySection, businessSection]}
+          data={[scienceSection, technologySection, businessSection].filter(s => s.articles.length)}
         />
-      </div>
+      </main>
 
       <Footer />
     </>

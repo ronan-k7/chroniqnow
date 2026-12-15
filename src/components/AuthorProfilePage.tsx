@@ -65,6 +65,7 @@ export default function AuthorProfilePage({ slug }: { slug: string }) {
             <div className="min-w-0">
               <p className="text-xs font-semibold uppercase tracking-widest text-red-800">{author.type === "Organization" ? "Newsroom byline" : "Byline profile"}</p>
               <h1 className="mt-3 text-3xl font-extrabold leading-tight tracking-tight sm:text-5xl">{author.name}</h1>
+              <p className="mt-3 text-sm">See our <a className="underline" href="/our-team/">December 15, 2026 authorship notice</a> for details of the archive review.</p>
               <p className="mt-4 max-w-3xl text-base leading-relaxed text-neutral-700 sm:text-lg">{author.summary}</p>
             </div>
           </div>
@@ -95,7 +96,7 @@ export default function AuthorProfilePage({ slug }: { slug: string }) {
                 <ArticleLabel article={article} />
                 <h3 className="mt-3 text-xl font-semibold leading-snug"><Link href={`/${article.category}/${article.slug}/`} className="hover:underline">{article.title}</Link></h3>
                 <p className="mt-3 text-sm leading-relaxed text-neutral-700">{article.shortdescription}</p>
-                <p className="mt-4 text-xs text-neutral-500">Published {article.date}</p>
+                <p className="mt-4 text-xs text-neutral-500">{article.date ? `Published ${article.date}` : "Archive · publication date unconfirmed"}</p>
               </article>
             ))}</div>}
           </section>

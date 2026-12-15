@@ -3,6 +3,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 
+const { applyReview, readReviews, noticeDate } = require("./archive-review.cjs");
 const SITE_URL = "https://www.chroniqnow.com";
 const NEWS_WINDOW_MS = 48 * 60 * 60 * 1000;
 const PROTECTED_SLUG = "mark-rossini-two-pardons-explained-january-15-january-20";
@@ -93,6 +94,7 @@ function isIndexable(article, now = new Date()) {
   const canonical = article.canonicalUrl || article.canonical;
   if (canonical && normalizeUrl(canonical) !== url) return false;
   const published = parsePublicationDate(article.datePublished || article.date);
+  if (article.undatedArchive) return !published;
   return Boolean(published && published.timestamp <= now.getTime());
 }
 
@@ -104,14 +106,14 @@ function isNewsEligible(article, now = new Date()) {
 }
 
 function isNewsContent(article) {
-  return article.excludeFromNews !== true && (!article.contentLabel || article.contentLabel === "News" || article.contentLabel === "Investigation");
+  return !article.undatedArchive && article.excludeFromNews !== true && (!article.contentLabel || article.contentLabel === "News" || article.contentLabel === "Investigation");
 }
 
 function newestFirst(a, b) {
   return (parsePublicationDate(b.datePublished || b.date)?.timestamp ?? -Infinity) - (parsePublicationDate(a.datePublished || a.date)?.timestamp ?? -Infinity);
 }
 
-function loadArticles(projectRoot) {
+function loadArticles(projectRoot, originalOrder = false) {
   const dataDir = path.join(projectRoot, "src", "data");
   const articles = [];
   for (const file of fs.readdirSync(dataDir).sort()) {
@@ -127,7 +129,17 @@ function loadArticles(projectRoot) {
     seen.add(url);
     if (!parsePublicationDate(article.datePublished || article.date)) throw new Error(`Missing or invalid original publication date: ${url}`);
   }
-  return articles;
+  // Preserve relative category order before any unconfirmed dates are hidden.
+  if (originalOrder) articles.sort(newestFirst);
+  const reviews = readReviews(projectRoot);
+  return articles.map(a => {
+    const article = applyReview(a, reviews, parsePublicationDate);
+    if (isIndexable(article) && /^\/images\/[^/]+$/i.test(a.image)) {
+      article.imageVariants = ["16x9","4x3","1x1"].map(ratio =>
+        `/article-images/${a.category}-${a.slug}-${ratio}.webp`);
+    }
+    return article;
+  });
 }
 
 /** Actual fixed pages plus the eight generated category routes. */
@@ -143,6 +155,7 @@ function staticPageUrls(projectRoot) {
       } else if (/^page\.(?:tsx|jsx|ts|js)$/.test(entry.name) && segments.join("/") !== "search") {
         // Only the active organizational author profile is indexable.
         if (segments[0] === "our-team" && segments.length > 1 && segments.join("/") !== "our-team/chroniq-now-desk") continue;
+        if (segments.length > 1 && Object.hasOwn(CATEGORY_LABELS, segments[0])) continue;
         urls.add(`${SITE_URL}/${segments.length ? `${segments.join("/")}/` : ""}`);
       }
     }
@@ -155,6 +168,7 @@ function staticPageUrls(projectRoot) {
 function lastModified(article, now = new Date()) {
   const original = parsePublicationDate(article.datePublished || article.date);
   const modified = parsePublicationDate(article.dateModified || article.updatedAt);
+  if (article.undatedArchive) return modified?.value;
   return modified && modified.timestamp >= original.timestamp && modified.timestamp <= now.getTime() ? modified.value : original.value;
 }
 
@@ -169,7 +183,8 @@ function sitemapXml(articles, staticUrls, now = new Date()) {
     const isListing = pathname === "/" || Object.hasOwn(CATEGORY_LABELS, pathname.replace(/^\/+|\/+$/g, ""));
     const listingArticles = pathname === "/" ? eligible : eligible.filter((article) => `/${article.section || article.category}/` === pathname);
     const dates = isListing ? listingArticles.map((article) => lastModified(article, now)).sort().reverse() : [];
-    urls.set(url, { url, lastmod: dates[0] });
+    const changed = isListing || ["/our-team/", "/our-team/chroniq-now-desk/", "/privacy-policy/", "/terms-and-conditions/", "/editorial-policy/", "/correction-policy/", "/right-of-reply-policy/", "/source-methodology/"].includes(pathname);
+    urls.set(url, { url, lastmod: changed && (!dates[0] || dates[0] < noticeDate) ? noticeDate : dates[0] });
   }
   for (const article of eligible) {
     urls.set(articleUrl(article), { url: articleUrl(article), lastmod: lastModified(article, now), article: true });
