@@ -1,4 +1,4 @@
-import { ArchiveNotice, ArchiveHold, holdMetadata } from "@/components/ArchiveNotice";
+import { ArchiveHold, holdMetadata } from "@/components/ArchiveNotice";
 import { articleTimestamp, newestFirst } from "@/lib/articleDates";
 import fs from "fs";
 import path from "path";
@@ -436,7 +436,6 @@ export default async function DetailPage({ params }: DetailPageProps) {
       )}
 
       <Navbar />
-      {article.dateModified && (article.date === "" || article.date.slice(0,10) <= "2026-12-15") && <ArchiveNotice undated={!article.date} verified={article.independentlyChecked} modified={article.dateModified} />}
       {!preserve && !legacyLayout && editorialData.articleType !== "editorial" && (
         <EditorialContext article={article.date.slice(0,10) <= "2026-12-15" ? {...article, dateModified: undefined} : article} />
       )}
