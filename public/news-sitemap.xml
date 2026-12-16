@@ -1,91 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://www.chroniqnow.com/business/japan-manufacturing-confidence-35-year-high-december-2026-tankan/</loc>
+    <loc>https://www.chroniqnow.com/business/us-producer-prices-gasoline-retail-margins-november-2026/</loc>
     <news:news>
       <news:publication>
         <news:name>Chroniq Now</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Japan’s Manufacturing Confidence Reaches a 35-Year High in December Tankan Survey</news:title>
+      <news:publication_date>2026-12-16</news:publication_date>
+      <news:title>U.S. Producer Prices Fell 0.1% in November as Gasoline Prices Dropped 15.6%</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://www.chroniqnow.com/health/fda-kindosys-primary-pyruvate-dehydrogenase-complex-deficiency-december-2026/</loc>
+    <loc>https://www.chroniqnow.com/puerto-rico/luma-puerto-rico-electric-bills-january-2027/</loc>
     <news:news>
       <news:publication>
         <news:name>Chroniq Now</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>FDA Approves First Treatment for Rare Primary PDCD Disorder</news:title>
+      <news:publication_date>2026-12-16</news:publication_date>
+      <news:title>LUMA’s January Estimates Put Puerto Rico Power Bills $38.73 Apart</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://www.chroniqnow.com/politics/philadelphia-selected-2028-democratic-national-convention/</loc>
+    <loc>https://www.chroniqnow.com/world/japan-november-trade-deficit-imports-exports-2026/</loc>
     <news:news>
       <news:publication>
         <news:name>Chroniq Now</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Philadelphia Selected to Host the 2028 Democratic National Convention</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.chroniqnow.com/puerto-rico/puerto-rico-victoria-ciudadana-pip-electoral-alliance-2028-december-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Chroniq Now</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Victoria Ciudadana Approves Pursuing Electoral Alliance With PIP for 2028</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.chroniqnow.com/science/nasa-voyager-1-engineering-data-restored-december-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Chroniq Now</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>NASA Restores Engineering Data Transmission From Voyager 1</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.chroniqnow.com/sports/arsenal-bournemouth-4-1-odegaard-premier-league-december-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Chroniq Now</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Arsenal Beat Bournemouth 4–1 as Ødegaard Double Extends Premier League Lead</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.chroniqnow.com/technology/deloitte-us-employee-payroll-data-cybersecurity-incident-december-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Chroniq Now</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Deloitte Confirms Cybersecurity Incident Affecting US Employee Payroll Data</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.chroniqnow.com/world/canada-india-conclude-cepa-trade-negotiations-december-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Chroniq Now</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Canada and India Conclude Negotiations on Comprehensive Trade Agreement</news:title>
+      <news:publication_date>2026-12-16</news:publication_date>
+      <news:title>Japan’s Trade Deficit Hits ¥1.22 Trillion as Imports Rise 27.5%</news:title>
     </news:news>
   </url>
 </urlset>

@@ -1,6 +1,107 @@
 [
   {
     "category": "puerto-rico",
+    "title": "LUMA’s January Estimates Put Puerto Rico Power Bills $38.73 Apart",
+    "shortdescription": "For a household using 800 kWh a month, LUMA calculated outcomes ranging from a $6.98 cut to a $31.75 increase. Puerto Rico’s Energy Bureau will decide which costs customers pay.",
+    "image": "/images/luma-puerto-rico-electric-bills-january-2027.webp",
+    "slug": "luma-puerto-rico-electric-bills-january-2027",
+    "date": "2026-12-16",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "Puerto Rico Electric Bills in January 2027 | LUMA Estimates",
+    "primaryKeyword": "Puerto Rico electricity bills",
+    "secondaryKeywords": [
+      "LUMA Energy",
+      "Puerto Rico Energy Bureau",
+      "Fuel costs"
+    ],
+    "contentLabel": "News",
+    "subcategory": "Energy",
+    "tags": [
+      "Puerto Rico electricity bills",
+      "LUMA Energy",
+      "Puerto Rico Energy Bureau",
+      "Fuel costs"
+    ],
+    "sections": [
+      {
+        "heading": "",
+        "content": [
+          "A Puerto Rico household that uses the same amount of electricity every month could see its January bill fall below $264 or climb above $302. The difference turns on two decisions about who pays for fuel and when.",
+          "LUMA Energy filed three calculations with the Puerto Rico Energy Bureau on December 15 for the first three months of 2027. In each, the company used a residential customer who receives no subsidy and consumes 800 kilowatt-hours a month. The starting bill was $270.86.",
+          "The bureau can choose a combination of costs different from any of the three examples. Customers will need its decision before they know how much to budget for January."
+        ]
+      },
+      {
+        "heading": "How a $6.98 saving becomes an $11.70 increase",
+        "content": [
+          "The lowest estimate, **$263.88 a month**, accounts for differences between earlier estimates and actual costs from September through November, together with forecasts for January through March. In that calculation, a lower fuel charge more than offsets a higher charge for electricity purchased from other generators.",
+          "One additional expense takes the bill to **$282.56**. Genera PR put the preliminary annual payment under a gas supply contract between the Puerto Rico Electric Power Authority and NFEnergía at about $80.1 million. The contract’s take-or-pay provision can require payment for a minimum quantity of gas even if the buyer takes less.",
+          "For the example household, including that payment adds $18.68 to the lowest estimate. That is enough to wipe out the projected $6.98 saving and leave the customer paying $11.70 more than today."
+        ]
+      },
+      {
+        "heading": "A separate decision about older charges",
+        "content": [
+          "The highest figure, **$302.61**, includes another $85.9 million in fuel costs the bureau previously put off collecting. Recovering those costs in the coming quarter would add a further $20.05 a month to the second estimate. That step alone accounts for just over half of the $38.73 difference between the lowest and highest bills.",
+          "At the same consumption each month, the difference between the lowest and highest bills would reach $116.19 by the end of March. Chroniq Now calculated the three-month totals below from LUMA’s monthly examples."
+        ],
+        "table": {
+          "headers": [
+            "Costs included",
+            "Monthly bill",
+            "Monthly change",
+            "Jan–Mar total"
+          ],
+          "rows": [
+            [
+              "Current bill for comparison",
+              "$270.86",
+              "—",
+              "$812.58"
+            ],
+            [
+              "Reconciliation alone",
+              "$263.88",
+              "−$6.98",
+              "$791.64"
+            ],
+            [
+              "With gas contract payment",
+              "$282.56",
+              "+$11.70",
+              "$847.68"
+            ],
+            [
+              "With gas payment and deferred costs",
+              "$302.61",
+              "+$31.75",
+              "$907.83"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "What to check on a household bill",
+        "content": [
+          "The quickest comparison starts with the number of kilowatt-hours on a recent bill. At 800 kWh, every one-cent change in a per-kilowatt-hour charge is worth $8 a month. At 500 kWh, the same change is worth $5. A household receiving a subsidy may see a different result.",
+          "LUMA’s filing separates fuel purchases, identified as FCA, from purchased power, identified as PPCA. Those two charges move independently. In the lowest calculation, the purchased-power charge actually rises even as the total bill falls.",
+          "The bureau had ordered LUMA on December 14 to complete the calculations after an earlier submission supplied data without the requested figures. The new filing gives the regulator the three alternatives and leaves out any allowance for unpaid customer accounts. The decision about collecting those costs also remains with the bureau."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [LUMA Energy — December 15 filing, three calculations on pages 4–6](https://energia.pr.gov/wp-content/uploads/sites/7/2026/12/MI20200001-LUMA-Calculated-September-November-2026-FCA-and-PPCA-Reconciliations-and-January-March-2027-FCA-PP.pdf)",
+          "• [Puerto Rico Energy Bureau — December 14 order](https://energia.pr.gov/wp-content/uploads/sites/7/2026/12/20261214-MI20200001-Resolucion-y-Orden.pdf)",
+          "• [Primera Hora — How the three proposals affect bills](https://www.primerahora.com/noticias/puerto-rico/notas/luma-propone-tres-cambios-al-costo-de-la-luz-cuanto-podrias-pagar-de-enero-a-marzo/)",
+          "• [Ey Boricua — Residential bill comparison and regulatory status](https://eyboricua.com/luma-presenta-tres-escenarios-factura-luz-enero-marzo-2027/)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "puerto-rico",
     "title": "Victoria Ciudadana Approves Pursuing Electoral Alliance With PIP for 2028",
     "shortdescription": "Members of Movimiento Victoria Ciudadana backed talks with the Puerto Rican Independence Party on a proposed shared electoral column for the 2028 elections.",
     "image": "/images/puerto-rico-victoria-ciudadana-pip-electoral-alliance-2028-december-2026.webp",

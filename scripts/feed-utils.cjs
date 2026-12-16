@@ -229,7 +229,9 @@ function rssXml(articles, now = new Date()) {
     `      <title>${escapeXml(article.title)}</title>`,
     `      <link>${escapeXml(articleUrl(article))}</link>`,
     `      <guid isPermaLink="true">${escapeXml(articleUrl(article))}</guid>`,
-    `      <pubDate>${new Date(parsePublicationDate(article.datePublished || article.date).timestamp).toUTCString()}</pubDate>`,
+    // RSS publication times are optional. Never infer midnight from a calendar day.
+    ...(parsePublicationDate(article.datePublished || article.date).dateOnly ? [] :
+      [`      <pubDate>${new Date(parsePublicationDate(article.datePublished || article.date).timestamp).toUTCString()}</pubDate>`]),
     `      <description>${escapeXml(plainText(article.shortdescription))}</description>`,
     `      <category>${escapeXml(CATEGORY_LABELS[article.section || article.category] || article.category)}</category>`,
     "    </item>",

@@ -1,6 +1,92 @@
 [
   {
     "category": "world",
+    "title": "Japan’s Trade Deficit Hits ¥1.22 Trillion as Imports Rise 27.5%",
+    "shortdescription": "Japan sold more goods abroad in November, but its import bill grew by more than twice the increase in export receipts. The trade surplus with the United States narrowed sharply.",
+    "image": "/images/japan-november-trade-deficit-imports-exports-2026.webp",
+    "slug": "japan-november-trade-deficit-imports-exports-2026",
+    "date": "2026-12-16",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "Japan Records ¥1.22 Trillion Trade Deficit in November 2026",
+    "primaryKeyword": "Japan trade deficit",
+    "secondaryKeywords": [
+      "Japan exports",
+      "US-Japan trade",
+      "Energy imports"
+    ],
+    "contentLabel": "News",
+    "subcategory": "International trade",
+    "tags": [
+      "Japan trade deficit",
+      "Japan exports",
+      "US-Japan trade",
+      "Energy imports"
+    ],
+    "sections": [
+      {
+        "heading": "",
+        "content": [
+          "Japan recorded a merchandise trade deficit of ¥1.22 trillion in November, more than double the shortfall economists expected, as higher energy costs pushed up the country’s import bill.",
+          "Provisional figures released December 16 by Japan’s Finance Ministry put imports at ¥12.05 trillion, up 27.5% from a year earlier. Exports rose 11.5% to ¥10.83 trillion. Economists surveyed by Reuters had expected a deficit of ¥602.1 billion.",
+          "Japanese exporters have now recorded 15 consecutive months of growth in the value of shipments, according to Reuters. Demand for products used in semiconductor manufacturing helped sustain sales. The Associated Press reported that the rising cost of imported energy continued to weigh on the balance."
+        ]
+      },
+      {
+        "heading": "How a surplus turned into a deficit",
+        "content": [
+          "A year earlier, Japan had a ¥261.2 billion surplus. The shift is easier to see by comparing the extra yen earned on exports with the extra yen spent on imports.",
+          "Using the ministry’s figures in millions of yen, Chroniq Now calculated that Japan took in about ¥1.12 trillion more from exports than it did in November 2025. It spent about ¥2.60 trillion more on imports. The difference accounts for the roughly ¥1.48 trillion swing in the trade balance.",
+          "The figures measure the value of goods crossing the border in yen. A higher bill can reflect changes in prices, exchange rates or the quantities purchased. The 27.5% increase in import value alone cannot establish how much more cargo arrived."
+        ],
+        "table": {
+          "headers": [
+            "Trade in goods",
+            "November 2025",
+            "November 2026"
+          ],
+          "rows": [
+            [
+              "Exports",
+              "¥9.709 trillion",
+              "¥10.830 trillion"
+            ],
+            [
+              "Imports",
+              "¥9.447 trillion",
+              "¥12.046 trillion"
+            ],
+            [
+              "Balance",
+              "+¥0.261 trillion",
+              "−¥1.217 trillion"
+            ]
+          ]
+        },
+        "afterTable": [
+          "Japan’s Finance Ministry reports these provisional figures without seasonal adjustment. Rounding can cause small differences in the totals."
+        ]
+      },
+      {
+        "heading": "A smaller surplus with the United States",
+        "content": [
+          "The United States remained a market where Japan sold more goods than it bought. Japanese exports to the U.S. grew 6.6% to ¥1.94 trillion, while imports from the U.S. jumped 39.8% to ¥1.51 trillion. That left a Japanese surplus of ¥421.7 billion, down 42.5% from a year earlier.",
+          "Across Asia, Japan came much closer to breaking even. Exports to the region rose 15.5% and imports increased 24.4%, leaving a surplus of just ¥59.1 billion. The regional total masks a large difference between trading partners. Japan ran a ¥943.8 billion deficit with China and a ¥243.8 billion surplus with Taiwan.",
+          "The ministry’s figures cover goods and exclude services such as travel. The report therefore leaves out one source of foreign earnings for Japan, the money overseas visitors spend during their stay."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Japan Ministry of Finance — Provisional November totals and trade by country, pages 1–2](https://www.customs.go.jp/toukei/shinbun/trade-st_e/2026/2026114e.pdf)",
+          "• [Reuters — November export growth and energy import costs](https://www.reuters.com/markets/asia/japans-exports-rise-november-surging-imports-weigh-trade-balance-2026-12-16/)",
+          "• [Associated Press — Japan’s energy purchases and trade deficit](https://apnews.com/article/67f81b31d8ed5e7bbba6def592870ba9)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "world",
     "title": "Canada and India Conclude Negotiations on Comprehensive Trade Agreement",
     "shortdescription": "Mark Carney and Narendra Modi announced the conclusion of trade negotiations in Ottawa, with formal signing targeted for 2027.",
     "image": "/images/canada-india-conclude-cepa-trade-negotiations-december-2026.webp",

@@ -1,6 +1,65 @@
 [
   {
     "category": "business",
+    "title": "U.S. Producer Prices Fell 0.1% in November as Gasoline Prices Dropped 15.6%",
+    "shortdescription": "Fuel helped pull down the price of goods while wider retail margins pushed up the cost of services. The two movements explain why the overall index barely moved.",
+    "image": "/images/us-producer-prices-gasoline-retail-margins-november-2026.webp",
+    "slug": "us-producer-prices-gasoline-retail-margins-november-2026",
+    "date": "2026-12-16",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "US Producer Prices Fall 0.1% in November as Gasoline Slides",
+    "primaryKeyword": "US producer prices",
+    "secondaryKeywords": [
+      "Gasoline",
+      "Retail margins",
+      "Bureau of Labor Statistics"
+    ],
+    "contentLabel": "News",
+    "subcategory": "Economy",
+    "tags": [
+      "US producer prices",
+      "Gasoline",
+      "Retail margins",
+      "Bureau of Labor Statistics"
+    ],
+    "sections": [
+      {
+        "heading": "",
+        "content": [
+          "Gasoline accounted for more than four-fifths of the November drop in U.S. producer prices for goods. On the services side of the same government report, retailers selling fuel and lubricants accounted for more than two-fifths of an increase.",
+          "Both figures come from the Producer Price Index released December 15 by the Bureau of Labor Statistics. Together they help explain why a 15.6% plunge in the gasoline index produced a decline of just 0.1% in the overall measure of final demand.",
+          "Prices for goods fell 1.4% in November, the sharpest monthly drop since June. Services rose 0.5%, reversing a 0.2% decline in October. Economists surveyed by Reuters had expected the overall index to fall 0.2%."
+        ]
+      },
+      {
+        "heading": "Why fuel shows up on both sides",
+        "content": [
+          "The goods index tracks the price producers receive for gasoline. For retailers, the bureau measures the service of getting a product to a customer by tracking the difference between what the retailer pays to acquire the product and what it receives on resale.",
+          "Consider a station that buys a gallon for $3 and sells it for $3.30. Its margin is 30 cents. If the acquisition price drops to $2.60 and the pump price drops to $3, the driver saves 30 cents while the station’s margin rises to 40 cents. The figures are illustrative and exclude the station’s operating expenses.",
+          "In November, the bureau’s margin index for fuel and lubricant retailers rose 27.4%. That figure measures the change in the margin. It tells drivers little about the percentage of each sale a station keeps after paying wages, rent and other expenses."
+        ]
+      },
+      {
+        "heading": "What changed beyond the gas station",
+        "content": [
+          "Energy prices overall fell 6.8% and food prices declined 0.8%. Goods outside those two groups rose 0.4%. The bureau recorded higher prices for electronic components including printed circuit assemblies, while beef, veal and fresh vegetables became cheaper.",
+          "Airline passenger services and legal services also rose. Transport and warehousing services together increased 0.9%. Even after excluding trade margins, transportation and warehousing, the remaining services rose 0.3%.",
+          "A broader measure that strips out food, energy and trade services rose 0.4% for the second consecutive month. Over the year through November it gained 4.9%, compared with 5.7% for the overall index. Those annual gains help explain why a buyer negotiating a new supply contract could still face higher prices than a year ago despite November’s decline."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Bureau of Labor Statistics — November 2026 producer prices, tables A and 2](https://www.dol.gov/newsroom/economicdata/ppi_12152026.pdf)",
+          "• [Bureau of Labor Statistics — How wholesale and retail margins are measured](https://www.bls.gov/opub/btn/volume-1/wholesale-and-retail-producer-price-indexes-margin-prices.htm)",
+          "• [Reuters — Producer prices, forecasts and services inflation](https://www.reuters.com/markets/us/us-producer-prices-ease-november-amid-lower-energy-prices-2026-12-15/)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "business",
     "title": "Japan’s Manufacturing Confidence Reaches a 35-Year High in December Tankan Survey",
     "shortdescription": "The Bank of Japan’s December survey shows stronger business sentiment across company sizes, although firms expect conditions to soften in early 2027.",
     "image": "/images/japan-manufacturing-confidence-35-year-high-december-2026-tankan.webp",

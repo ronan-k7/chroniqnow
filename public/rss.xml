@@ -5,13 +5,33 @@
     <link>https://www.chroniqnow.com/</link>
     <description>News and analysis across business and economy, U.S. politics, world affairs, health, science, sports, technology and Puerto Rico.</description>
     <language>en-US</language>
-    <lastBuildDate>Tue, 15 Dec 2026 09:04:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:17:00 GMT</lastBuildDate>
     <atom:link href="https://www.chroniqnow.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>U.S. Producer Prices Fell 0.1% in November as Gasoline Prices Dropped 15.6%</title>
+      <link>https://www.chroniqnow.com/business/us-producer-prices-gasoline-retail-margins-november-2026/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/business/us-producer-prices-gasoline-retail-margins-november-2026/</guid>
+      <description>Fuel helped pull down the price of goods while wider retail margins pushed up the cost of services. The two movements explain why the overall index barely moved.</description>
+      <category>Business &amp; Economy</category>
+    </item>
+    <item>
+      <title>LUMA’s January Estimates Put Puerto Rico Power Bills $38.73 Apart</title>
+      <link>https://www.chroniqnow.com/puerto-rico/luma-puerto-rico-electric-bills-january-2027/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/puerto-rico/luma-puerto-rico-electric-bills-january-2027/</guid>
+      <description>For a household using 800 kWh a month, LUMA calculated outcomes ranging from a $6.98 cut to a $31.75 increase. Puerto Rico’s Energy Bureau will decide which costs customers pay.</description>
+      <category>Puerto Rico</category>
+    </item>
+    <item>
+      <title>Japan’s Trade Deficit Hits ¥1.22 Trillion as Imports Rise 27.5%</title>
+      <link>https://www.chroniqnow.com/world/japan-november-trade-deficit-imports-exports-2026/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/world/japan-november-trade-deficit-imports-exports-2026/</guid>
+      <description>Japan sold more goods abroad in November, but its import bill grew by more than twice the increase in export receipts. The trade surplus with the United States narrowed sharply.</description>
+      <category>World</category>
+    </item>
     <item>
       <title>Japan’s Manufacturing Confidence Reaches a 35-Year High in December Tankan Survey</title>
       <link>https://www.chroniqnow.com/business/japan-manufacturing-confidence-35-year-high-december-2026-tankan/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/business/japan-manufacturing-confidence-35-year-high-december-2026-tankan/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <description>The Bank of Japan’s December survey shows stronger business sentiment across company sizes, although firms expect conditions to soften in early 2027.</description>
       <category>Business &amp; Economy</category>
     </item>
@@ -19,7 +39,6 @@
       <title>FDA Approves First Treatment for Rare Primary PDCD Disorder</title>
       <link>https://www.chroniqnow.com/health/fda-kindosys-primary-pyruvate-dehydrogenase-complex-deficiency-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/health/fda-kindosys-primary-pyruvate-dehydrogenase-complex-deficiency-december-2026/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <description>The FDA approved Kindosys for primary pyruvate dehydrogenase complex deficiency, citing survival evidence alongside important safety considerations.</description>
       <category>Health</category>
     </item>
@@ -27,7 +46,6 @@
       <title>Philadelphia Selected to Host the 2028 Democratic National Convention</title>
       <link>https://www.chroniqnow.com/politics/philadelphia-selected-2028-democratic-national-convention/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/politics/philadelphia-selected-2028-democratic-national-convention/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <description>The Democratic National Committee has chosen Philadelphia’s Xfinity Mobile Arena for its August 2028 presidential nominating convention.</description>
       <category>U.S. &amp; Politics</category>
     </item>
@@ -35,7 +53,6 @@
       <title>Victoria Ciudadana Approves Pursuing Electoral Alliance With PIP for 2028</title>
       <link>https://www.chroniqnow.com/puerto-rico/puerto-rico-victoria-ciudadana-pip-electoral-alliance-2028-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/puerto-rico/puerto-rico-victoria-ciudadana-pip-electoral-alliance-2028-december-2026/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <description>Members of Movimiento Victoria Ciudadana backed talks with the Puerto Rican Independence Party on a proposed shared electoral column for the 2028 elections.</description>
       <category>Puerto Rico</category>
     </item>
@@ -43,7 +60,6 @@
       <title>NASA Restores Engineering Data Transmission From Voyager 1</title>
       <link>https://www.chroniqnow.com/science/nasa-voyager-1-engineering-data-restored-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/science/nasa-voyager-1-engineering-data-restored-december-2026/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <description>Voyager 1 has resumed transmitting spacecraft health data, but scientific observations remain suspended while engineers investigate the malfunction.</description>
       <category>Science</category>
     </item>
@@ -51,7 +67,6 @@
       <title>Arsenal Beat Bournemouth 4–1 as Ødegaard Double Extends Premier League Lead</title>
       <link>https://www.chroniqnow.com/sports/arsenal-bournemouth-4-1-odegaard-premier-league-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/sports/arsenal-bournemouth-4-1-odegaard-premier-league-december-2026/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <description>Martin Ødegaard scored twice as Arsenal ended a winless run and moved six points clear at the top of the Premier League.</description>
       <category>Sports</category>
     </item>
@@ -59,7 +74,6 @@
       <title>Deloitte Confirms Cybersecurity Incident Affecting US Employee Payroll Data</title>
       <link>https://www.chroniqnow.com/technology/deloitte-us-employee-payroll-data-cybersecurity-incident-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/technology/deloitte-us-employee-payroll-data-cybersecurity-incident-december-2026/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <description>Deloitte says some internal personnel payroll information was affected, but the firm says client systems and client information were not involved.</description>
       <category>Technology</category>
     </item>
@@ -67,7 +81,6 @@
       <title>Canada and India Conclude Negotiations on Comprehensive Trade Agreement</title>
       <link>https://www.chroniqnow.com/world/canada-india-conclude-cepa-trade-negotiations-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/world/canada-india-conclude-cepa-trade-negotiations-december-2026/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <description>Mark Carney and Narendra Modi announced the conclusion of trade negotiations in Ottawa, with formal signing targeted for 2027.</description>
       <category>World</category>
     </item>
@@ -75,7 +88,6 @@
       <title>US Consumer Prices Fall 0.1% in November as Annual Inflation Remains at 3.7%</title>
       <link>https://www.chroniqnow.com/business/us-consumer-price-index-november-2026-inflation-3-7-percent/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/business/us-consumer-price-index-november-2026-inflation-3-7-percent/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <description>The December 10 inflation report showed falling gasoline prices outweighed rising food costs, while underlying consumer prices continued to increase.</description>
       <category>Business &amp; Economy</category>
     </item>
@@ -83,7 +95,6 @@
       <title>FDA Expands Teclistamab Approval for Multiple Myeloma</title>
       <link>https://www.chroniqnow.com/health/fda-teclistamab-multiple-myeloma-monotherapy-expanded-approval-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/health/fda-teclistamab-multiple-myeloma-monotherapy-expanded-approval-december-2026/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <description>The FDA approved expanded use of teclistamab alone for certain previously treated adults with relapsed or refractory multiple myeloma on December 10.</description>
       <category>Health</category>
     </item>
@@ -91,7 +102,6 @@
       <title>US House Approves Resolution Seeking to End Iran War</title>
       <link>https://www.chroniqnow.com/politics/us-house-iran-war-powers-resolution-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/politics/us-house-iran-war-powers-resolution-december-2026/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <description>The House voted 213–208 on December 10 for a measure seeking to halt US hostilities against Iran without congressional authorization.</description>
       <category>U.S. &amp; Politics</category>
     </item>
@@ -99,7 +109,6 @@
       <title>Puerto Rico Announces Temporary Reduction in AutoExpreso Toll Fines to $5</title>
       <link>https://www.chroniqnow.com/puerto-rico/puerto-rico-autoexpreso-toll-fines-temporary-reduction-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/puerto-rico/puerto-rico-autoexpreso-toll-fines-temporary-reduction-december-2026/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <description>Puerto Rico’s transportation secretary announced a phased penalty schedule on December 10 that would initially reduce new insufficient-balance fines from $15 to $5.</description>
       <category>Puerto Rico</category>
     </item>
@@ -107,7 +116,6 @@
       <title>BepiColombo Successfully Separates Into Two Spacecraft in Mercury Orbit</title>
       <link>https://www.chroniqnow.com/science/bepicolombo-two-orbiters-mercury-separation-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/science/bepicolombo-two-orbiters-mercury-separation-december-2026/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <description>ESA and JAXA confirmed on December 10 that BepiColombo’s European and Japanese science orbiters had separated successfully near Mercury.</description>
       <category>Science</category>
     </item>
@@ -115,7 +123,6 @@
       <title>Juventus Tops Europa League Standings After 5–1 Victory Over Hapoel Beer-Sheva</title>
       <link>https://www.chroniqnow.com/sports/juventus-hapoel-beer-sheva-5-1-europa-league-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/sports/juventus-hapoel-beer-sheva-5-1-europa-league-december-2026/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <description>Juventus reached 16 points on December 10 after a 5–1 victory, while Bournemouth lost its perfect Europa League record against Viktoria Plzeň.</description>
       <category>Sports</category>
     </item>
@@ -123,7 +130,6 @@
       <title>Amazon Leo Secures 28 Firm Rocket Launches in Expanded Relativity Space Deal</title>
       <link>https://www.chroniqnow.com/technology/amazon-leo-relativity-space-terran-r-28-firm-launches-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/technology/amazon-leo-relativity-space-terran-r-28-firm-launches-december-2026/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <description>Amazon’s December 10 agreement makes more than 70 Terran R launches available, including 28 firm bookings, with Leo missions expected from 2028.</description>
       <category>Technology</category>
     </item>
@@ -131,7 +137,6 @@
       <title>Gadi Eisenkot Replaces Benjamin Netanyahu as Israeli Prime Minister</title>
       <link>https://www.chroniqnow.com/world/gadi-eisenkot-israel-prime-minister-confidence-vote-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/world/gadi-eisenkot-israel-prime-minister-confidence-vote-december-2026/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <description>Israel’s parliament approved Gadi Eisenkot’s minority government on December 10, ending Benjamin Netanyahu’s latest term as prime minister.</description>
       <category>World</category>
     </item>
@@ -139,7 +144,6 @@
       <title>Federal Reserve Raises Interest Rates to 4%–4.25%, Signals Further Increases</title>
       <link>https://www.chroniqnow.com/business/federal-reserve-interest-rate-hike-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/business/federal-reserve-interest-rate-hike-december-2026/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>The Federal Reserve raised its benchmark rate by a quarter percentage point on December 9, while new projections indicate a higher policy rate in 2027.</description>
       <category>Business &amp; Economy</category>
     </item>
@@ -147,7 +151,6 @@
       <title>US Pediatricians Expand Early Measles Vaccination Guidance for Infants</title>
       <link>https://www.chroniqnow.com/health/aap-early-measles-vaccination-infants-domestic-travel-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/health/aap-early-measles-vaccination-infants-domestic-travel-december-2026/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>The American Academy of Pediatrics issued updated guidance on December 9 allowing families to consider an early MMR dose for some infants at elevated exposure risk.</description>
       <category>Health</category>
     </item>
@@ -155,7 +158,6 @@
       <title>US House Passes Funding Bill as Senate Deadlock Leaves Shutdown Risk Unresolved</title>
       <link>https://www.chroniqnow.com/politics/us-house-funding-bill-senate-shutdown-deadline-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/politics/us-house-funding-bill-senate-shutdown-deadline-december-2026/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>The House approved a temporary spending measure by 344–74 on December 9, but the Senate had not agreed on a funding plan before the December 11 deadline.</description>
       <category>U.S. &amp; Politics</category>
     </item>
@@ -163,7 +165,6 @@
       <title>Boston Scientific Announces $50.8 Million Dorado Expansion and 70 New Jobs</title>
       <link>https://www.chroniqnow.com/puerto-rico/boston-scientific-dorado-puerto-rico-expansion-50-million-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/puerto-rico/boston-scientific-dorado-puerto-rico-expansion-50-million-december-2026/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>Puerto Rico’s government announced on December 9 that Boston Scientific plans to expand its Dorado medical device manufacturing operations and create 70 permanent positions.</description>
       <category>Puerto Rico</category>
     </item>
@@ -171,7 +172,6 @@
       <title>NASA’s Chandra Confirms Record-Breaking Supermassive Black Hole Pair</title>
       <link>https://www.chroniqnow.com/science/nasa-chandra-supermassive-black-hole-pair-mg-b2016-112/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/science/nasa-chandra-supermassive-black-hole-pair-mg-b2016-112/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>NASA announced evidence on December 9 that two supermassive black holes were separated by about 570 light-years in a system seen in the early universe.</description>
       <category>Science</category>
     </item>
@@ -179,7 +179,6 @@
       <title>Boston Celtics and San Antonio Spurs Advance to NBA Cup Championship</title>
       <link>https://www.chroniqnow.com/sports/boston-celtics-san-antonio-spurs-nba-cup-final-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/sports/boston-celtics-san-antonio-spurs-nba-cup-final-december-2026/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>Boston and San Antonio won their December 8 semifinals to set up the NBA Cup championship game on December 11 in Indianapolis.</description>
       <category>Sports</category>
     </item>
@@ -187,7 +186,6 @@
       <title>UK Opens Investigation Into Meta’s Restrictions on Rival AI Agents on WhatsApp</title>
       <link>https://www.chroniqnow.com/technology/uk-cma-meta-whatsapp-rival-ai-agent-investigation-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/technology/uk-cma-meta-whatsapp-rival-ai-agent-investigation-december-2026/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>Britain’s competition regulator opened a case on December 9 to examine whether Meta’s treatment of outside AI assistants on WhatsApp violates competition law.</description>
       <category>Technology</category>
     </item>
@@ -195,7 +193,6 @@
       <title>Airline System Failures Disrupt More Than 100 Domestic Flights Across Japan</title>
       <link>https://www.chroniqnow.com/world/japan-airline-system-failures-flight-disruptions-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/world/japan-airline-system-failures-flight-disruptions-december-2026/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>A technology outage affected airport operations across Japan on December 9, delaying and canceling domestic flights before services were restored.</description>
       <category>World</category>
     </item>
@@ -203,7 +200,6 @@
       <title>US Third-Quarter Productivity Growth Revised Up to 4.9%</title>
       <link>https://www.chroniqnow.com/business/us-third-quarter-productivity-revised-4-9-percent-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/business/us-third-quarter-productivity-revised-4-9-percent-december-2026/</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description>The Labor Department revised nonfarm business productivity growth higher on December 8 as output rose and hours worked were flat.</description>
       <category>Business &amp; Economy</category>
     </item>
@@ -211,7 +207,6 @@
       <title>HHS Awards $20.1 Million to Expand Community Dementia Care</title>
       <link>https://www.chroniqnow.com/health/hhs-awards-20-million-dementia-community-care-grants/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/health/hhs-awards-20-million-dementia-community-care-grants/</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description>The federal health department announced 26 grants supporting dementia services, caregiver respite and access to assessment across states, territories and tribal communities.</description>
       <category>Health</category>
     </item>
@@ -219,7 +214,6 @@
       <title>Alexandria Ocasio-Cortez Announces 2028 New York Senate Bid</title>
       <link>https://www.chroniqnow.com/politics/alexandria-ocasio-cortez-announces-2028-new-york-senate-bid/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/politics/alexandria-ocasio-cortez-announces-2028-new-york-senate-bid/</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description>The New York congresswoman announced on December 8 that she intends to seek Chuck Schumer’s Senate seat rather than pursue the presidency in 2028.</description>
       <category>U.S. &amp; Politics</category>
     </item>
@@ -227,7 +221,6 @@
       <title>Anuel AA’s Pardon Revives the Case for Clemency Against Lawfare</title>
       <link>https://www.chroniqnow.com/puerto-rico/anuel-aa-pardon-revives-case-for-clemency-against-lawfare/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/puerto-rico/anuel-aa-pardon-revives-case-for-clemency-against-lawfare/</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description>The White House called the prosecution of Wanda Vázquez Garced political. The government’s own decision to narrow the case helps explain why a pardon was warranted.</description>
       <category>Puerto Rico</category>
     </item>
@@ -235,7 +228,6 @@
       <title>Rincón por Rincón Seeks Registration as a Puerto Rico Municipal Party</title>
       <link>https://www.chroniqnow.com/puerto-rico/rincon-por-rincon-applies-municipal-party-registration/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/puerto-rico/rincon-por-rincon-applies-municipal-party-registration/</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description>A local citizens’ movement filed documents with Puerto Rico’s electoral commission on December 8 and intends to contest municipal elections in 2028.</description>
       <category>Puerto Rico</category>
     </item>
@@ -243,7 +235,6 @@
       <title>NASA’s IMAP Mission Detects New Structure at the Solar System’s Edge</title>
       <link>https://www.chroniqnow.com/science/nasa-imap-reveals-heliosphere-filament-solar-system-edge/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/science/nasa-imap-reveals-heliosphere-filament-solar-system-edge/</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description>NASA’s first six months of IMAP observations reveal a previously unresolved filament and finer details of the heliosphere’s boundary.</description>
       <category>Science</category>
     </item>
@@ -251,7 +242,6 @@
       <title>Slavia Prague Stun Bayern Munich 5–3 in Champions League</title>
       <link>https://www.chroniqnow.com/sports/slavia-prague-beat-bayern-munich-5-3-champions-league-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/sports/slavia-prague-beat-bayern-munich-5-3-champions-league-december-2026/</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description>David Jurásek and Oskar Kubiak each scored twice as Slavia won a Champions League match for the first time in 19 years.</description>
       <category>Sports</category>
     </item>
@@ -259,7 +249,6 @@
       <title>EU Designates AWS and Microsoft Azure as Cloud Gatekeepers</title>
       <link>https://www.chroniqnow.com/technology/eu-designates-aws-microsoft-azure-dma-cloud-gatekeepers/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/technology/eu-designates-aws-microsoft-azure-dma-cloud-gatekeepers/</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description>The European Commission has given Amazon and Microsoft six months to comply with applicable Digital Markets Act obligations for their cloud services.</description>
       <category>Technology</category>
     </item>
@@ -267,7 +256,6 @@
       <title>AfD’s Ulrich Siegmund Elected Premier of Germany’s Saxony-Anhalt</title>
       <link>https://www.chroniqnow.com/world/germany-afd-ulrich-siegmund-saxony-anhalt-premier-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/world/germany-afd-ulrich-siegmund-saxony-anhalt-premier-december-2026/</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description>The state parliament elected the Alternative for Germany politician on December 8 in a major shift in German regional politics.</description>
       <category>World</category>
     </item>
@@ -275,7 +263,6 @@
       <title>Tesla and SpaceX End Merger Talks After Valuation Disagreement</title>
       <link>https://www.chroniqnow.com/business/tesla-spacex-merger-talks-end-valuation-disagreement-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/business/tesla-spacex-merger-talks-end-valuation-disagreement-december-2026/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <description>Tesla and SpaceX abandoned their merger discussions on December 7 after failing to agree on valuation, triggering a sharp stock-market reaction.</description>
       <category>Business &amp; Economy</category>
     </item>
@@ -283,7 +270,6 @@
       <title>Cogent Says FDA Safety Requirement May Delay Decision on Blood Disorder Drug</title>
       <link>https://www.chroniqnow.com/health/cogent-bezuclastinib-fda-rems-decision-delay-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/health/cogent-bezuclastinib-fda-rems-decision-delay-december-2026/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <description>Cogent Biosciences says the FDA has requested a risk-management program for bezuclastinib in non-advanced systemic mastocytosis.</description>
       <category>Health</category>
     </item>
@@ -291,7 +277,6 @@
       <title>US Lawmakers Reach Aviation Safety Deal After Washington Midair Collision</title>
       <link>https://www.chroniqnow.com/politics/us-congress-aviation-safety-deal-ads-b-in-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/politics/us-congress-aviation-safety-deal-ads-b-in-december-2026/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <description>A bipartisan congressional compromise would require additional aircraft traffic-awareness equipment by the end of 2031, but still needs legislative approval.</description>
       <category>U.S. &amp; Politics</category>
     </item>
@@ -299,7 +284,6 @@
       <title>University of Puerto Rico Faculty Authorize Paper Grades in Contract Dispute</title>
       <link>https://www.chroniqnow.com/puerto-rico/university-puerto-rico-faculty-paper-grades-collective-bargaining/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/puerto-rico/university-puerto-rico-faculty-paper-grades-collective-bargaining/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <description>The faculty union has authorized a conditional shift to paper grade submissions over alleged delays in negotiating its first collective agreement.</description>
       <category>Puerto Rico</category>
     </item>
@@ -307,7 +291,6 @@
       <title>NASA Unveils First Images From Nancy Grace Roman Space Telescope</title>
       <link>https://www.chroniqnow.com/science/nasa-roman-space-telescope-first-images-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/science/nasa-roman-space-telescope-first-images-december-2026/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <description>NASA released seven early views from its Roman telescope on December 7, demonstrating its wide-field infrared imaging capability.</description>
       <category>Science</category>
     </item>
@@ -315,7 +298,6 @@
       <title>Stephen Curry Scores 47 in Return as Warriors Edge Pelicans 120–119</title>
       <link>https://www.chroniqnow.com/sports/stephen-curry-47-points-warriors-pelicans-december-7-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/sports/stephen-curry-47-points-warriors-pelicans-december-7-2026/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <description>Golden State beat New Orleans by one point on December 7 as Stephen Curry returned from injury with a season-high scoring performance.</description>
       <category>Sports</category>
     </item>
@@ -323,7 +305,6 @@
       <title>Nvidia, Microsoft and OpenAI Back AI Agent Interoperability Initiative</title>
       <link>https://www.chroniqnow.com/technology/nvidia-microsoft-openai-ai-agent-interoperability-consortium/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/technology/nvidia-microsoft-openai-ai-agent-interoperability-consortium/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <description>A new industry initiative aims to let artificial intelligence agents exchange selected information and work across different platforms.</description>
       <category>Technology</category>
     </item>
@@ -331,7 +312,6 @@
       <title>UK Sets May 2027 Start Date for Under-16 Social Media Restrictions</title>
       <link>https://www.chroniqnow.com/world/uk-under-16-social-media-ban-may-2027-start-date/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/world/uk-under-16-social-media-ban-may-2027-start-date/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <description>The British government says covered social media services will need to prevent access by children under 16 from May 26, 2027.</description>
       <category>World</category>
     </item>
@@ -339,7 +319,6 @@
       <title>Standard Chartered Restores Mobile Banking as Some Web Services Remain Disrupted</title>
       <link>https://www.chroniqnow.com/business/standard-chartered-mobile-banking-restored-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/business/standard-chartered-mobile-banking-restored-december-2026/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <description>The London-based bank resumed app services in multiple markets after precautionary security upgrades, while some internet banking remained unavailable.</description>
       <category>Business &amp; Economy</category>
     </item>
@@ -347,7 +326,6 @@
       <title>FDA Approves Gazyva for Adults With Moderate-to-Severe Systemic Lupus</title>
       <link>https://www.chroniqnow.com/health/fda-gazyva-systemic-lupus-approval-december-2026/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/health/fda-gazyva-systemic-lupus-approval-december-2026/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <description>Roche announced US regulatory approval of obinutuzumab for adults with systemic lupus erythematosus receiving standard therapy.</description>
       <category>Health</category>
     </item>
@@ -355,7 +333,6 @@
       <title>Chuck Schumer Says He Will Not Seek Senate Reelection in 2028</title>
       <link>https://www.chroniqnow.com/politics/chuck-schumer-will-not-seek-senate-reelection-2028/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/politics/chuck-schumer-will-not-seek-senate-reelection-2028/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <description>The New York senator announced his decision on December 6, ahead of the Democrats’ return to control of the Senate in January.</description>
       <category>U.S. &amp; Politics</category>
     </item>
@@ -363,7 +340,6 @@
       <title>Puerto Rico’s Main Airport Plans New Shops, Seating and Boarding Bridges</title>
       <link>https://www.chroniqnow.com/puerto-rico/puerto-rico-san-juan-airport-modernization-plans/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/puerto-rico/puerto-rico-san-juan-airport-modernization-plans/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <description>Aerostar Airport Holdings has outlined the next phase of improvements at Luis Muñoz Marín International Airport, including passenger facilities and boarding infrastructure.</description>
       <category>Puerto Rico</category>
     </item>
@@ -371,7 +347,6 @@
       <title>Gaia Data Reveals 23 Previously Undetected Dormant Black Holes</title>
       <link>https://www.chroniqnow.com/science/gaia-data-reveals-23-dormant-black-holes/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/science/gaia-data-reveals-23-dormant-black-holes/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <description>ESA’s latest stellar survey has expanded the known Gaia population of dormant black holes and revealed a remarkably nearby example.</description>
       <category>Science</category>
     </item>
@@ -379,33 +354,8 @@
       <title>Georgia Leads 12-Team College Football Playoff as Four Teams Earn Byes</title>
       <link>https://www.chroniqnow.com/sports/college-football-playoff-2026-georgia-top-seed-bracket/</link>
       <guid isPermaLink="true">https://www.chroniqnow.com/sports/college-football-playoff-2026-georgia-top-seed-bracket/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <description>The selection committee announced its final 2026 rankings on December 6, with Georgia, Utah, Notre Dame and Wake Forest advancing directly to the quarterfinals.</description>
       <category>Sports</category>
-    </item>
-    <item>
-      <title>Taiwan and US Investigate Suspected Illegal AI Server Shipments to China</title>
-      <link>https://www.chroniqnow.com/technology/taiwan-us-investigate-ai-server-transshipment-china/</link>
-      <guid isPermaLink="true">https://www.chroniqnow.com/technology/taiwan-us-investigate-ai-server-transshipment-china/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Taiwan’s economy ministry confirmed cooperation with US authorities over suspected diversion of advanced AI servers through third countries.</description>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>Israel’s Eisenkot Announces Proposed Government Ahead of Parliamentary Vote</title>
-      <link>https://www.chroniqnow.com/world/israel-eisenkot-proposed-government-knesset-vote/</link>
-      <guid isPermaLink="true">https://www.chroniqnow.com/world/israel-eisenkot-proposed-government-knesset-vote/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Opposition leader Gadi Eisenkot notified Israel’s president that he had formed a proposed government, but parliamentary approval remains outstanding.</description>
-      <category>World</category>
-    </item>
-    <item>
-      <title>US Jobless Claims Fall to 181,000 as Continuing Claims Rise</title>
-      <link>https://www.chroniqnow.com/business/us-weekly-jobless-claims-fall-181000-continuing-claims-rise/</link>
-      <guid isPermaLink="true">https://www.chroniqnow.com/business/us-weekly-jobless-claims-fall-181000-continuing-claims-rise/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>New unemployment benefit applications fell to their lowest level since 1969, while the number of people continuing to receive benefits increased.</description>
-      <category>Business &amp; Economy</category>
     </item>
   </channel>
 </rss>
