@@ -5,8 +5,22 @@
     <link>https://www.chroniqnow.com/</link>
     <description>News and analysis across business and economy, U.S. politics, world affairs, health, science, sports, technology and Puerto Rico.</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:17:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:36:27 GMT</lastBuildDate>
     <atom:link href="https://www.chroniqnow.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Australia’s Unemployment Rate Falls to 4.8% as Full-Time Work Shrinks</title>
+      <link>https://www.chroniqnow.com/business/australia-unemployment-hours-worked-november-2026/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/business/australia-unemployment-hours-worked-november-2026/</guid>
+      <description>Australia added 17,900 people in work in November. A shift toward part-time work left the country working fewer hours overall.</description>
+      <category>Business &amp; Economy</category>
+    </item>
+    <item>
+      <title>New Zealand Economy Grows 0.3% as Services Offset a Drop in Construction</title>
+      <link>https://www.chroniqnow.com/world/new-zealand-gdp-services-september-quarter-2026/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/world/new-zealand-gdp-services-september-quarter-2026/</guid>
+      <description>Eight of the nine industries that expanded were in services. Stats NZ also revised away the modest growth it had reported for the June quarter.</description>
+      <category>World</category>
+    </item>
     <item>
       <title>U.S. Producer Prices Fell 0.1% in November as Gasoline Prices Dropped 15.6%</title>
       <link>https://www.chroniqnow.com/business/us-producer-prices-gasoline-retail-margins-november-2026/</link>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://www.chroniqnow.com/puerto-rico/puerto-rico-san-juan-airport-modernization-plans/</guid>
       <description>Aerostar Airport Holdings has outlined the next phase of improvements at Luis Muñoz Marín International Airport, including passenger facilities and boarding infrastructure.</description>
       <category>Puerto Rico</category>
-    </item>
-    <item>
-      <title>Gaia Data Reveals 23 Previously Undetected Dormant Black Holes</title>
-      <link>https://www.chroniqnow.com/science/gaia-data-reveals-23-dormant-black-holes/</link>
-      <guid isPermaLink="true">https://www.chroniqnow.com/science/gaia-data-reveals-23-dormant-black-holes/</guid>
-      <description>ESA’s latest stellar survey has expanded the known Gaia population of dormant black holes and revealed a remarkably nearby example.</description>
-      <category>Science</category>
-    </item>
-    <item>
-      <title>Georgia Leads 12-Team College Football Playoff as Four Teams Earn Byes</title>
-      <link>https://www.chroniqnow.com/sports/college-football-playoff-2026-georgia-top-seed-bracket/</link>
-      <guid isPermaLink="true">https://www.chroniqnow.com/sports/college-football-playoff-2026-georgia-top-seed-bracket/</guid>
-      <description>The selection committee announced its final 2026 rankings on December 6, with Georgia, Utah, Notre Dame and Wake Forest advancing directly to the quarterfinals.</description>
-      <category>Sports</category>
     </item>
   </channel>
 </rss>

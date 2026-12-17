@@ -1,6 +1,81 @@
 [
   {
     "category": "business",
+    "title": "Australia’s Unemployment Rate Falls to 4.8% as Full-Time Work Shrinks",
+    "shortdescription": "Australia added 17,900 people in work in November. A shift toward part-time work left the country working fewer hours overall.",
+    "image": "/images/australia-unemployment-hours-worked-november-2026.webp",
+    "slug": "australia-unemployment-hours-worked-november-2026",
+    "date": "2026-12-17",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "Australia Unemployment Falls to 4.8% as Hours Worked Drop",
+    "primaryKeyword": "Australian unemployment",
+    "secondaryKeywords": [
+      "Full-time employment",
+      "Underemployment",
+      "Australian Bureau of Statistics"
+    ],
+    "contentLabel": "News",
+    "subcategory": "Labor market",
+    "tags": [
+      "Australian unemployment",
+      "Full-time employment",
+      "Underemployment",
+      "Australian Bureau of Statistics"
+    ],
+    "sections": [
+      {
+        "heading": "",
+        "content": [
+          "Australia had 17,900 more people in work in November than in October, yet the country’s workers put in 0.2% fewer hours. The explanation lies in the kinds of work that grew as employment picked up for the first time in three months.",
+          "The number of people in full-time work fell by 41,800. Part-time employment rose by nearly 60,000, enough to cover that loss and lift total employment to 14.73 million, according to figures the Australian Bureau of Statistics released on December 17.",
+          "The seasonally adjusted unemployment rate edged down from 4.9% to 4.8%. Economists had expected it to stay at 4.9%, according to Reuters. They had also expected a stronger hiring figure, with a gain of 25,000."
+        ]
+      },
+      {
+        "heading": "Why the official table shows a change of zero",
+        "content": [
+          "There is a small puzzle in the bureau’s table. October’s rate reads 4.9% and November’s reads 4.8%, but the column for the monthly change shows 0.0 percentage points.",
+          "The answer is rounding. Divide the published number of unemployed people by the combined number of employed and unemployed people for each month. The result is about 4.86% for October and 4.83% for November. The two figures sit on opposite sides of the 4.85% rounding threshold.",
+          "The difference is only about three hundredths of a percentage point. At the one decimal place used in the table, that change rounds to zero. The bureau still counted about 4,200 fewer unemployed people in November."
+        ]
+      },
+      {
+        "heading": "How much of October’s fall did November reverse?",
+        "content": [
+          "In October, employment fell by 43,900. November’s increase recovered about 41% of that decline, leaving roughly 26,000 fewer people employed than in September. That comparison uses the net changes for the two months. It cannot tell us how many of the people who lost work in October found it again in November.",
+          "The same caution applies to the split between full-time and part-time work. A worker who moves from a five-day schedule to a shorter week can change categories without leaving an employer. Someone taking a second job still counts as one employed person. The survey measures people, so the figures alone cannot establish how many positions employers created or eliminated.",
+          "Hours offer a second way to read the month. With employment up about 0.1% and hours down 0.2%, average hours per worker fell roughly 0.3%. That is an estimate across the workforce. Individual workers may have seen no change at all in their schedules."
+        ]
+      },
+      {
+        "heading": "More workers wanted extra hours",
+        "content": [
+          "Part-time work suits many people. The bureau also measures how many workers want and are available for more hours. That measure, the underemployment rate, rose from 6.2% to 6.3% in November.",
+          "The distinction matters for a shop assistant who wants another shift. Even if the store has no extra hours to offer, the assistant already has paid work and so falls outside the unemployment count. A lower unemployment rate can therefore coexist with growing demand for extra shifts.",
+          "Two other indicators barely moved. The share of the working-age population either employed or looking and available for work held at 66.5%. The share in employment stayed at 63.3%."
+        ]
+      },
+      {
+        "heading": "The longer view for young workers",
+        "content": [
+          "Among 15- to 24-year-olds in the labor force, unemployment eased slightly in November to 11.2%. That still left the rate 1.1 percentage points above its level a year earlier. The bureau counted 32,000 more young people out of work and looking for a job over that period.",
+          "Across all ages, the number unemployed rose by 91,100 over the year. Comparing those two figures puts young people at roughly a third of the annual increase, even after November’s improvement.",
+          "The bureau’s trend series, which smooths out monthly fluctuations, shows why hours deserve attention alongside the next hiring figure. Over the past year, employment grew 0.8% on that measure. The total hours those workers put in grew half as fast."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Australian Bureau of Statistics — November employment, hours and youth unemployment](https://www.abs.gov.au/media-centre/media-releases/unemployment-rate-falls-48)",
+          "• [Australian Bureau of Statistics — Labour Force, Australia, monthly data tables (rolling release)](https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release)",
+          "• [Reuters — October losses, November employment and market forecasts](https://www.reuters.com/world/asia-pacific/australia-unemployment-dips-november-market-still-seeks-rate-cuts-2026-12-17/)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "business",
     "title": "U.S. Producer Prices Fell 0.1% in November as Gasoline Prices Dropped 15.6%",
     "shortdescription": "Fuel helped pull down the price of goods while wider retail margins pushed up the cost of services. The two movements explain why the overall index barely moved.",
     "image": "/images/us-producer-prices-gasoline-retail-margins-november-2026.webp",

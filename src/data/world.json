@@ -1,6 +1,73 @@
 [
   {
     "category": "world",
+    "title": "New Zealand Economy Grows 0.3% as Services Offset a Drop in Construction",
+    "shortdescription": "Eight of the nine industries that expanded were in services. Stats NZ also revised away the modest growth it had reported for the June quarter.",
+    "image": "/images/new-zealand-gdp-services-september-quarter-2026.webp",
+    "slug": "new-zealand-gdp-services-september-quarter-2026",
+    "date": "2026-12-17",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "New Zealand GDP Grows 0.3% as Services Lift Output",
+    "primaryKeyword": "New Zealand GDP",
+    "secondaryKeywords": [
+      "Stats NZ",
+      "Business services",
+      "Construction"
+    ],
+    "contentLabel": "News",
+    "subcategory": "Asia Pacific",
+    "tags": [
+      "New Zealand GDP",
+      "Stats NZ",
+      "Business services",
+      "Construction"
+    ],
+    "sections": [
+      {
+        "heading": "",
+        "content": [
+          "New Zealand’s economy grew 0.3% in the three months through September, half the pace its central bank expected. Business services provided the biggest lift, while construction took more off growth than any other industry.",
+          "The figures released by Stats NZ on December 17 also changed the starting point for the recovery. The agency now estimates that output was flat in the June quarter. In September it had reported a 0.2% gain for that period.",
+          "Taken together, the revisions and the new figures leave the economy just 0.3% larger than it was in the March quarter, after adjusting for price changes. The entire increase over those six months came in the second half of the period."
+        ]
+      },
+      {
+        "heading": "Where the growth came from",
+        "content": [
+          "Nine of the 16 industries tracked by Stats NZ expanded in the September quarter. Eight of those nine were in services. Output across the service industries grew 0.6%, three times the pace in the previous quarter. Both primary industries and goods producers lost ground.",
+          "The agency’s breakdown shows how heavily the result depended on a few activities. Business services contributed 0.18 percentage points to the change in gross domestic product. Retail trade and accommodation added another 0.10 points, and health care and social assistance contributed 0.09 points.",
+          "Those three contributions alone add up to 0.37 percentage points, more than the rounded increase for the whole economy. The difference reflects the balance of everything else, including losses in construction and gains in smaller contributors such as financial services.",
+          "An industry’s contribution depends on its size as well as how fast it grows. Health care and social assistance, for example, expanded 1.1% during the quarter. Its effect on the national growth figure was about half that of business services."
+        ]
+      },
+      {
+        "heading": "Output per person barely moved",
+        "content": [
+          "Once Stats NZ allowed for population growth, the increase in output came to 0.1% per person. That gives a sense of how little extra production there was to go around, though the average says nothing about how individual households fared.",
+          "Another figure in the release looks considerably stronger. New Zealand’s spending on domestic output rose 1.3% in dollar terms. After adjusting for changes in prices, the increase on that spending measure was 0.6%.",
+          "The distinction helps explain why businesses can record rising sales in dollars during a quarter of modest economic growth. The official 0.3% headline comes from measuring what industries produced. Stats NZ also estimates GDP from purchases of final goods and services. The two approaches draw on different records and can give different readings for a single quarter."
+        ]
+      },
+      {
+        "heading": "A smaller rebound than the central bank expected",
+        "content": [
+          "Economists surveyed by Reuters expected production to grow 0.5%. The Reserve Bank of New Zealand had projected 0.6%. The shortfall comes after three increases in the official cash rate since July brought it to 3%.",
+          "The next question for the central bank is how much pressure the recovery is putting on prices. According to Reuters, Westpac senior economist Michael Gordon said the growth figures made a February rate increase harder to justify. He singled out January’s inflation figures as the more important evidence for that decision."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Stats NZ — September 2026 GDP, industry contributions, expenditure and output per person](https://www.stats.govt.nz/information-releases/gross-domestic-product-september-2026-quarter/)",
+          "• [Stats NZ — Original June quarter release, September 17](https://www.stats.govt.nz/information-releases/gross-domestic-product-june-2026-quarter/)",
+          "• [Reuters — New Zealand growth forecasts and the interest rate outlook](https://www.reuters.com/world/asia-pacific/new-zealand-economy-grows-q3-misses-forecasts-2026-12-16/)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "world",
     "title": "Japan’s Trade Deficit Hits ¥1.22 Trillion as Imports Rise 27.5%",
     "shortdescription": "Japan sold more goods abroad in November, but its import bill grew by more than twice the increase in export receipts. The trade surplus with the United States narrowed sharply.",
     "image": "/images/japan-november-trade-deficit-imports-exports-2026.webp",
