@@ -1,6 +1,79 @@
 [
   {
     "category": "sports",
+    "title": "Smith-Njigba Sets Seahawks Record as Seattle Rallies Past Eagles 25–17",
+    "shortdescription": "Jaxon Smith-Njigba’s 15th touchdown catch broke Doug Baldwin’s team record. Seattle converted five of its last six third downs to turn an eight-point deficit into a road win.",
+    "image": "/images/seahawks-eagles-25-17-smith-njigba-touchdown-record.webp",
+    "slug": "seahawks-eagles-25-17-smith-njigba-touchdown-record",
+    "date": "2026-12-20",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "Seahawks Beat Eagles 25–17 as Smith-Njigba Sets TD Record",
+    "primaryKeyword": "Seattle Seahawks",
+    "secondaryKeywords": [
+      "Philadelphia Eagles",
+      "Jaxon Smith-Njigba",
+      "Sam Darnold",
+      "NFL Week 15"
+    ],
+    "contentLabel": "News",
+    "subcategory": "NFL",
+    "tags": [
+      "Seattle Seahawks",
+      "Philadelphia Eagles",
+      "Jaxon Smith-Njigba",
+      "Sam Darnold",
+      "NFL Week 15"
+    ],
+    "sections": [
+      {
+        "heading": "",
+        "content": [
+          "By the time Jaxon Smith-Njigba caught the pass that broke Seattle’s single-season record for touchdown receptions, the Seahawks had spent nearly three quarters settling for field goals. They still needed another score to beat Philadelphia.",
+          "Cooper Kupp delivered it with 10:07 left Saturday at Lincoln Financial Field. His four-yard catch at the back of the end zone gave Seattle its first lead in a 25–17 win that kept the Seahawks in an NFC wild-card position at 9–5. The Eagles fell to 4–10.",
+          "The two touchdown passes from Sam Darnold came six minutes and 22 seconds apart on the game clock. The first, a 15-yard slant to Smith-Njigba on third-and-seven, finished a drive that showed how Seattle had started to solve Philadelphia’s defense."
+        ]
+      },
+      {
+        "heading": "Five conversions in six chances",
+        "content": [
+          "Seattle converted just one of its first five third downs. On the drive that produced Smith-Njigba’s touchdown, the Seahawks converted three in a row. They finished six for 11, according to the team’s postgame account.",
+          "Subtract that slow start and Seattle picked up a first down or scored on five of its final six third downs. The last of the three on that scoring drive came with Seattle down 17–9. An incompletion there would have left the Seahawks facing fourth down at the Philadelphia 15, well within range of a kicker who had already made three field goals.",
+          "Instead, Smith-Njigba crossed the goal line with 1:29 left in the third quarter. His 15th touchdown reception of the season moved him past Doug Baldwin. A week earlier, three touchdown catches against the New York Giants had pulled him even with Baldwin at 14.",
+          "Darnold missed on the two-point try, leaving the Eagles ahead 17–15. Kupp’s fourth-quarter catch finally put Philadelphia behind."
+        ]
+      },
+      {
+        "heading": "How Philadelphia built an eight-point lead",
+        "content": [
+          "Philadelphia had opened the game with nine first downs and 143 yards on its first two possessions. A Jake Elliott field goal and a 16-yard touchdown run by quarterback Joe Milton III gave the Eagles 10 points from those drives.",
+          "A chance to add to that total slipped away just before halftime. With 1:07 left and Philadelphia leading 10–6, Seattle stopped Milton on fourth-and-one at the Seahawks’ 11.",
+          "The Eagles found a quicker way through after the break. Jason Myers had cut the lead to a point with a 44-yard field goal when Milton found DeVonta Smith on a short throw against a blitz. Smith took it 73 yards for a touchdown. Philadelphia would go scoreless the rest of the way."
+        ]
+      },
+      {
+        "heading": "Seattle runs nearly six minutes off the clock after a sack",
+        "content": [
+          "Trailing 22–17, the Eagles advanced to Seattle’s 33. They needed two yards on fourth down to extend the drive. Byron Murphy II sacked Milton for the second time, and the Philadelphia quarterback left the game with an apparent ankle injury.",
+          "Seattle kept possession for nearly six minutes. Myers finished the drive with a 25-yard kick, his fourth field goal, leaving 1:14 for backup quarterback Tanner McKee to find a touchdown and a two-point conversion.",
+          "McKee got the Eagles across midfield. His last throw came down at the Seattle two-yard line, where Nick Emmanwori intercepted it with four seconds left.",
+          "Darnold finished with 21 completions on 28 attempts for 221 yards and no turnovers. Smith-Njigba caught five passes for 65 yards. The one that put him in the Seattle record book also started a run of 16 unanswered points."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Seattle Seahawks — Week 15 game center and scoring highlights](https://www.seahawks.com/game-day/2026/reg-week15/seahawks-at-eagles/)",
+          "• [Seattle Seahawks — Smith-Njigba passes Doug Baldwin](https://www.seahawks.com/news/jaxon-smith-njigba-breaks-seahawks-single-season-record-for-receiving-touchdowns)",
+          "• [Seattle Seahawks — Third-down results and fourth-quarter possessions](https://www.seahawks.com/news/rapid-reactions-seahawks-mount-second-half-comeback-in-25-17-win-over-eagles)",
+          "• [Field Level Media via Reuters — Scoring sequence and final interception](https://www.reuters.com/sports/nfl/seahawks-overcome-eagles-big-plays-rally-second-half-win--flm-2026-12-20/)",
+          "• [Bleeding Green Nation — Philadelphia’s drive-by-drive account](https://www.bleedinggreennation.com/philadelphia-eagles-scores-results/194225/eagles-vs-seahawks-live-score-updates-highlights-injury-news)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "sports",
     "title": "Arsenal Beat Bournemouth 4–1 as Ødegaard Double Extends Premier League Lead",
     "shortdescription": "Martin Ødegaard scored twice as Arsenal ended a winless run and moved six points clear at the top of the Premier League.",
     "image": "/images/arsenal-bournemouth-4-1-odegaard-premier-league-december-2026.webp",

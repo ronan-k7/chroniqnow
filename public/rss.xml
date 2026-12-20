@@ -5,8 +5,22 @@
     <link>https://www.chroniqnow.com/</link>
     <description>News and analysis across business and economy, U.S. politics, world affairs, health, science, sports, technology and Puerto Rico.</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 17 Dec 2026 04:36:27 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:33:28 GMT</lastBuildDate>
     <atom:link href="https://www.chroniqnow.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>High Rip Current Risk Extends Through Sunday Afternoon on Puerto Rico’s North Coast</title>
+      <link>https://www.chroniqnow.com/puerto-rico/puerto-rico-rip-current-risk-december-20-2026/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/puerto-rico/puerto-rico-rip-current-risk-december-20-2026/</guid>
+      <description>A San Juan weather statement covers exposed northern beaches and Culebra through 6 p.m. Atlantic time on December 20. A wider weekend outlook also flags Vieques.</description>
+      <category>Puerto Rico</category>
+    </item>
+    <item>
+      <title>Smith-Njigba Sets Seahawks Record as Seattle Rallies Past Eagles 25–17</title>
+      <link>https://www.chroniqnow.com/sports/seahawks-eagles-25-17-smith-njigba-touchdown-record/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/sports/seahawks-eagles-25-17-smith-njigba-touchdown-record/</guid>
+      <description>Jaxon Smith-Njigba’s 15th touchdown catch broke Doug Baldwin’s team record. Seattle converted five of its last six third downs to turn an eight-point deficit into a road win.</description>
+      <category>Sports</category>
+    </item>
     <item>
       <title>Australia’s Unemployment Rate Falls to 4.8% as Full-Time Work Shrinks</title>
       <link>https://www.chroniqnow.com/business/australia-unemployment-hours-worked-november-2026/</link>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://www.chroniqnow.com/health/fda-gazyva-systemic-lupus-approval-december-2026/</guid>
       <description>Roche announced US regulatory approval of obinutuzumab for adults with systemic lupus erythematosus receiving standard therapy.</description>
       <category>Health</category>
-    </item>
-    <item>
-      <title>Chuck Schumer Says He Will Not Seek Senate Reelection in 2028</title>
-      <link>https://www.chroniqnow.com/politics/chuck-schumer-will-not-seek-senate-reelection-2028/</link>
-      <guid isPermaLink="true">https://www.chroniqnow.com/politics/chuck-schumer-will-not-seek-senate-reelection-2028/</guid>
-      <description>The New York senator announced his decision on December 6, ahead of the Democrats’ return to control of the Senate in January.</description>
-      <category>U.S. &amp; Politics</category>
-    </item>
-    <item>
-      <title>Puerto Rico’s Main Airport Plans New Shops, Seating and Boarding Bridges</title>
-      <link>https://www.chroniqnow.com/puerto-rico/puerto-rico-san-juan-airport-modernization-plans/</link>
-      <guid isPermaLink="true">https://www.chroniqnow.com/puerto-rico/puerto-rico-san-juan-airport-modernization-plans/</guid>
-      <description>Aerostar Airport Holdings has outlined the next phase of improvements at Luis Muñoz Marín International Airport, including passenger facilities and boarding infrastructure.</description>
-      <category>Puerto Rico</category>
     </item>
   </channel>
 </rss>

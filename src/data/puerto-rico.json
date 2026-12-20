@@ -1,6 +1,68 @@
 [
   {
     "category": "puerto-rico",
+    "title": "High Rip Current Risk Extends Through Sunday Afternoon on Puerto Rico’s North Coast",
+    "shortdescription": "A San Juan weather statement covers exposed northern beaches and Culebra through 6 p.m. Atlantic time on December 20. A wider weekend outlook also flags Vieques.",
+    "image": "/images/puerto-rico-rip-current-risk-december-20-2026.webp",
+    "slug": "puerto-rico-rip-current-risk-december-20-2026",
+    "date": "2026-12-20",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "Puerto Rico Rip Current Risk Through Sunday, December 20",
+    "primaryKeyword": "Puerto Rico rip currents",
+    "secondaryKeywords": [
+      "San Juan",
+      "Culebra",
+      "Vieques",
+      "National Weather Service"
+    ],
+    "contentLabel": "News",
+    "subcategory": "Coastal weather",
+    "tags": [
+      "Puerto Rico rip currents",
+      "San Juan",
+      "Culebra",
+      "Vieques",
+      "National Weather Service"
+    ],
+    "sections": [
+      {
+        "heading": "",
+        "content": [
+          "A sunny afternoon in San Juan could come with dangerous swimming conditions on Sunday, December 20. The National Weather Service placed exposed beaches along Puerto Rico’s northern coast and on Culebra at high risk of life-threatening rip currents through 6 p.m. Atlantic Standard Time.",
+          "The forecast office in San Juan issued the statement at 7:53 p.m. Saturday. It covers the San Juan area and stretches west and east along the north coast. The same notice includes St. Croix in the U.S. Virgin Islands.",
+          "For families deciding whether to swim, the most useful part of Sunday’s forecast is the beach alert. Primera Hora reported that forecasters expected a warm, mostly dry day on land. Offshore, a swell arriving from the northeast was expected to keep the sea hazardous through Sunday."
+        ]
+      },
+      {
+        "heading": "Why Vieques appears in one forecast and Culebra in both",
+        "content": [
+          "The San Juan office published two descriptions of the weekend risk. Its regional outlook on December 19 identified beaches along Puerto Rico’s western, northern and eastern coasts, as well as Vieques, Culebra and all the U.S. Virgin Islands.",
+          "The Saturday evening statement gives a more specific set of locations and a deadline. It names Culebra alongside the exposed northern beaches of the main island. Vieques appears in the wider outlook. Someone heading to Vieques should check the local forecast instead of applying the San Juan statement’s 6 p.m. end time to that island.",
+          "The distinction also matters for anyone planning a late swim. The time on a weather statement tells readers how long the forecast covers. Conditions can still vary along a beach after that time, especially near structures or gaps in a sandbar."
+        ]
+      },
+      {
+        "heading": "Where water can pull a swimmer offshore",
+        "content": [
+          "As waves break along a beach, water moving back toward the sea can concentrate in a narrow channel. The San Juan office identifies breaks in sandbars and areas beside piers and jetties as places where these currents often form.",
+          "A swimmer caught in one may find that swimming hard toward the beach brings the shore no closer. NOAA explains that a current can move faster than even an Olympic swimmer. Trying to overpower it can leave a person too tired to stay afloat.",
+          "For a beach under a high-risk alert, the safest choice is to stay out of the water. Check the latest local notices, read posted signs and follow lifeguard instructions. Keep small children within arm’s reach at the shoreline.",
+          "Anyone swept away from shore should stay calm, float and call for help. The weather service advises swimmers who can do so to swim parallel to the beach until clear of the current, then angle back toward land. Avoid fighting the flow head-on."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [National Weather Service San Juan — Local alerts and regional outlook, updated live](https://beta.weather.gov/forecast/county/72127/)",
+          "• [Primera Hora — December 19 forecast for the weekend on land and at sea](https://www.primerahora.com/noticias/el-tiempo/notas/a-punto-de-cambiar-el-panorama-del-tiempo-en-puerto-rico/)",
+          "• [NOAA National Ocean Service — Rip currents and how to escape them](https://oceanservice.noaa.gov/facts/ripcurrent.html)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "puerto-rico",
     "title": "LUMA’s January Estimates Put Puerto Rico Power Bills $38.73 Apart",
     "shortdescription": "For a household using 800 kWh a month, LUMA calculated outcomes ranging from a $6.98 cut to a $31.75 increase. Puerto Rico’s Energy Bureau will decide which costs customers pay.",
     "image": "/images/luma-puerto-rico-electric-bills-january-2027.webp",

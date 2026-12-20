@@ -1,58 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://www.chroniqnow.com/business/australia-unemployment-hours-worked-november-2026/</loc>
+    <loc>https://www.chroniqnow.com/puerto-rico/puerto-rico-rip-current-risk-december-20-2026/</loc>
     <news:news>
       <news:publication>
         <news:name>Chroniq Now</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17</news:publication_date>
-      <news:title>Australia’s Unemployment Rate Falls to 4.8% as Full-Time Work Shrinks</news:title>
+      <news:publication_date>2026-12-20</news:publication_date>
+      <news:title>High Rip Current Risk Extends Through Sunday Afternoon on Puerto Rico’s North Coast</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://www.chroniqnow.com/world/new-zealand-gdp-services-september-quarter-2026/</loc>
+    <loc>https://www.chroniqnow.com/sports/seahawks-eagles-25-17-smith-njigba-touchdown-record/</loc>
     <news:news>
       <news:publication>
         <news:name>Chroniq Now</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17</news:publication_date>
-      <news:title>New Zealand Economy Grows 0.3% as Services Offset a Drop in Construction</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.chroniqnow.com/business/us-producer-prices-gasoline-retail-margins-november-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Chroniq Now</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>U.S. Producer Prices Fell 0.1% in November as Gasoline Prices Dropped 15.6%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.chroniqnow.com/puerto-rico/luma-puerto-rico-electric-bills-january-2027/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Chroniq Now</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>LUMA’s January Estimates Put Puerto Rico Power Bills $38.73 Apart</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.chroniqnow.com/world/japan-november-trade-deficit-imports-exports-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Chroniq Now</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Japan’s Trade Deficit Hits ¥1.22 Trillion as Imports Rise 27.5%</news:title>
+      <news:publication_date>2026-12-20</news:publication_date>
+      <news:title>Smith-Njigba Sets Seahawks Record as Seattle Rallies Past Eagles 25–17</news:title>
     </news:news>
   </url>
 </urlset>
