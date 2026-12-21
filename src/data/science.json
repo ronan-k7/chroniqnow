@@ -1,6 +1,76 @@
 [
   {
     "category": "science",
+    "title": "San Juan Gets 106 More Minutes of Daylight Than New York on the Winter Solstice",
+    "shortdescription": "On December 21, daylight lasts just over 11 hours in San Juan and about nine hours and 15 minutes in New York. A one-meter pole would cast a shadow more than twice as long in New York at solar noon.",
+    "image": "/images/winter-solstice-san-juan-new-york-daylight-2026.webp",
+    "slug": "winter-solstice-san-juan-new-york-daylight-2026",
+    "date": "2026-12-21",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "Winter Solstice 2026: San Juan vs. New York Daylight",
+    "primaryKeyword": "Winter solstice 2026",
+    "secondaryKeywords": [
+      "San Juan",
+      "New York City",
+      "Daylight hours",
+      "Solar noon"
+    ],
+    "contentLabel": "News",
+    "subcategory": "Astronomy",
+    "tags": [
+      "Winter solstice 2026",
+      "San Juan",
+      "New York City",
+      "Daylight hours",
+      "Solar noon"
+    ],
+    "sections": [
+      {
+        "heading": "",
+        "content": [
+          "At 4:50 p.m. in San Juan on Monday, December 21, the Northern Hemisphere reaches the winter solstice. A little more than an hour of sunlight will remain in Puerto Rico’s capital. In New York, where the clock will read 3:50 p.m. at that same instant, sunset will be about 41 minutes away.",
+          "The U.S. Naval Observatory places the solstice at 20:50 Universal Time. For anyone comparing the shortest day of the year in the two cities, the more revealing numbers come from the hours on either side of noon."
+        ]
+      },
+      {
+        "heading": "One day, two very different arcs",
+        "content": [
+          "Timeanddate’s tables give San Juan 11 hours, one minute and 22 seconds of daylight on Monday. New York gets nine hours, 15 minutes and 17 seconds. Subtract the second interval from the first and the difference comes to one hour, 46 minutes and five seconds.",
+          "Comparing the lengths of the days avoids a trap in the clock readings. San Juan’s sunset at 5:53 p.m. looks 82 minutes later than New York’s at 4:31 p.m. But Puerto Rico is an hour ahead of New York in December. Put both sunsets on the same clock and only about 22 minutes separate them.",
+          "Most of San Juan’s advantage comes in the morning. Its 6:51 a.m. sunrise is 5:51 a.m. in New York, where the Sun will take another hour and 25 minutes to appear. The published clock times round to whole minutes, so adding the morning and evening gaps gives a slightly different result from subtracting the more precise day lengths."
+        ]
+      },
+      {
+        "heading": "A shadow tells the story",
+        "content": [
+          "The Sun climbs to about 48 degrees above the horizon in San Juan at solar noon. In New York it reaches only about 26 degrees. The lower angle makes a striking difference even for someone who never sees sunrise.",
+          "Consider a vertical pole one meter tall on level ground in direct sunlight. Using the solar elevations in the two tables, its shadow at local solar noon would measure about 90 centimeters in San Juan and just over two meters in New York. Those estimates come from dividing the pole’s height by the tangent of the Sun’s elevation.",
+          "Earth’s tilt points the Northern Hemisphere away from the Sun in December. Farther north, the Sun traces a lower, shorter path above the horizon. San Juan, closer to the equator, loses about two hours and 13 minutes of daylight between the June and December solstices. New York loses about five hours and 50 minutes."
+        ]
+      },
+      {
+        "heading": "Why the evenings have already started getting longer",
+        "content": [
+          "New York’s sunset on December 7 was around 4:28 p.m., three minutes earlier than Monday’s. Sunrise, meanwhile, moved from 7:06 to 7:16 a.m. The later start cost more daylight than the evening gained.",
+          "The Naval Observatory explains that the interval between successive solar noons varies slightly over the year. In late December it runs nearly half a minute longer than 24 hours. That gradual shift pushes both sunrise and sunset later on the clock even as the total amount of daylight reaches its minimum.",
+          "In San Juan the first gains will be small enough to miss. By Christmas Day, the tables show 11 hours, one minute and 33 seconds between sunrise and sunset. That is just 11 seconds more than on Monday."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [U.S. Naval Observatory — December solstice in Universal Time](https://aa.usno.navy.mil/calculated/seasons?dst=false&tz=0&tz_label=true&tz_sign=1&year=2026)",
+          "• [Timeanddate — San Juan daylight and solar elevation, rolling calendar, consulted December 21](https://www.timeanddate.com/astronomy/puerto-rico/san-juan)",
+          "• [Timeanddate — December 2026 sunrise and sunset table for New York](https://www.timeanddate.com/sun/usa/new-york?month=12&year=2026)",
+          "• [U.S. Naval Observatory — Why the earliest sunset comes before the solstice](https://aa.usno.navy.mil/faq/eqtime)",
+          "• [Associated Press via NBC New York — The shortest day of 2026](https://www.nbcnewyork.com/news/national-international/winter-solstice-2026-shortest-day-of-the-year/6586285/)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "science",
     "title": "NASA Restores Engineering Data Transmission From Voyager 1",
     "shortdescription": "Voyager 1 has resumed transmitting spacecraft health data, but scientific observations remain suspended while engineers investigate the malfunction.",
     "image": "/images/nasa-voyager-1-engineering-data-restored-december-2026.webp",

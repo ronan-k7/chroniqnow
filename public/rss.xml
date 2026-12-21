@@ -5,8 +5,22 @@
     <link>https://www.chroniqnow.com/</link>
     <description>News and analysis across business and economy, U.S. politics, world affairs, health, science, sports, technology and Puerto Rico.</description>
     <language>en-US</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:33:28 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:33:44 GMT</lastBuildDate>
     <atom:link href="https://www.chroniqnow.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Puerto Rico Begins Two Days of Mourning for José Serrano</title>
+      <link>https://www.chroniqnow.com/puerto-rico/puerto-rico-mourning-jose-serrano-december-2026/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/puerto-rico/puerto-rico-mourning-jose-serrano-december-2026/</guid>
+      <description>Flags at government offices will fly at half-staff on December 21 and 22 as the Bronx bids farewell to the Mayagüez-born congressman.</description>
+      <category>Puerto Rico</category>
+    </item>
+    <item>
+      <title>San Juan Gets 106 More Minutes of Daylight Than New York on the Winter Solstice</title>
+      <link>https://www.chroniqnow.com/science/winter-solstice-san-juan-new-york-daylight-2026/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/science/winter-solstice-san-juan-new-york-daylight-2026/</guid>
+      <description>On December 21, daylight lasts just over 11 hours in San Juan and about nine hours and 15 minutes in New York. A one-meter pole would cast a shadow more than twice as long in New York at solar noon.</description>
+      <category>Science</category>
+    </item>
     <item>
       <title>High Rip Current Risk Extends Through Sunday Afternoon on Puerto Rico’s North Coast</title>
       <link>https://www.chroniqnow.com/puerto-rico/puerto-rico-rip-current-risk-december-20-2026/</link>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://www.chroniqnow.com/world/uk-under-16-social-media-ban-may-2027-start-date/</guid>
       <description>The British government says covered social media services will need to prevent access by children under 16 from May 26, 2027.</description>
       <category>World</category>
-    </item>
-    <item>
-      <title>Standard Chartered Restores Mobile Banking as Some Web Services Remain Disrupted</title>
-      <link>https://www.chroniqnow.com/business/standard-chartered-mobile-banking-restored-december-2026/</link>
-      <guid isPermaLink="true">https://www.chroniqnow.com/business/standard-chartered-mobile-banking-restored-december-2026/</guid>
-      <description>The London-based bank resumed app services in multiple markets after precautionary security upgrades, while some internet banking remained unavailable.</description>
-      <category>Business &amp; Economy</category>
-    </item>
-    <item>
-      <title>FDA Approves Gazyva for Adults With Moderate-to-Severe Systemic Lupus</title>
-      <link>https://www.chroniqnow.com/health/fda-gazyva-systemic-lupus-approval-december-2026/</link>
-      <guid isPermaLink="true">https://www.chroniqnow.com/health/fda-gazyva-systemic-lupus-approval-december-2026/</guid>
-      <description>Roche announced US regulatory approval of obinutuzumab for adults with systemic lupus erythematosus receiving standard therapy.</description>
-      <category>Health</category>
     </item>
   </channel>
 </rss>

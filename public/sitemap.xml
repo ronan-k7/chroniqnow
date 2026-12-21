@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.chroniqnow.com/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://www.chroniqnow.com/about/</loc>
@@ -53,7 +53,7 @@
   </url>
   <url>
     <loc>https://www.chroniqnow.com/puerto-rico/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://www.chroniqnow.com/right-of-reply-policy/</loc>
@@ -61,7 +61,7 @@
   </url>
   <url>
     <loc>https://www.chroniqnow.com/science/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://www.chroniqnow.com/source-methodology/</loc>
@@ -82,6 +82,18 @@
   <url>
     <loc>https://www.chroniqnow.com/world/</loc>
     <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.chroniqnow.com/puerto-rico/puerto-rico-mourning-jose-serrano-december-2026/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.chroniqnow.com/science/winter-solstice-san-juan-new-york-daylight-2026/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.chroniqnow.com/puerto-rico/puerto-rico-rip-current-risk-december-20-2026/</loc>
