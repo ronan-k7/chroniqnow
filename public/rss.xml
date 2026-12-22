@@ -5,8 +5,22 @@
     <link>https://www.chroniqnow.com/</link>
     <description>News and analysis across business and economy, U.S. politics, world affairs, health, science, sports, technology and Puerto Rico.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:33:44 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:58:36 GMT</lastBuildDate>
     <atom:link href="https://www.chroniqnow.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Australia’s Central Bank Sees Signs Five Rate Hikes Are Slowing Demand</title>
+      <link>https://www.chroniqnow.com/business/australia-rba-december-minutes-mortgage-payments-2026/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/business/australia-rba-december-minutes-mortgage-payments-2026/</guid>
+      <description>December minutes show why the Reserve Bank of Australia held rates at 4.85% as scheduled mortgage payments climbed above their 2024 peak.</description>
+      <category>Business &amp; Economy</category>
+    </item>
+    <item>
+      <title>South Korea Raises 2027 Growth Forecast to 3.9% and Targets Gaps in Pay and Credit</title>
+      <link>https://www.chroniqnow.com/world/south-korea-2027-growth-forecast-jobs-credit-plan/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/world/south-korea-2027-growth-forecast-jobs-credit-plan/</guid>
+      <description>Seoul plans jobs and training for at least 2.39 million people as officials seek to spread the benefits of a chip export boom.</description>
+      <category>World</category>
+    </item>
     <item>
       <title>Puerto Rico Begins Two Days of Mourning for José Serrano</title>
       <link>https://www.chroniqnow.com/puerto-rico/puerto-rico-mourning-jose-serrano-december-2026/</link>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://www.chroniqnow.com/sports/stephen-curry-47-points-warriors-pelicans-december-7-2026/</guid>
       <description>Golden State beat New Orleans by one point on December 7 as Stephen Curry returned from injury with a season-high scoring performance.</description>
       <category>Sports</category>
-    </item>
-    <item>
-      <title>Nvidia, Microsoft and OpenAI Back AI Agent Interoperability Initiative</title>
-      <link>https://www.chroniqnow.com/technology/nvidia-microsoft-openai-ai-agent-interoperability-consortium/</link>
-      <guid isPermaLink="true">https://www.chroniqnow.com/technology/nvidia-microsoft-openai-ai-agent-interoperability-consortium/</guid>
-      <description>A new industry initiative aims to let artificial intelligence agents exchange selected information and work across different platforms.</description>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>UK Sets May 2027 Start Date for Under-16 Social Media Restrictions</title>
-      <link>https://www.chroniqnow.com/world/uk-under-16-social-media-ban-may-2027-start-date/</link>
-      <guid isPermaLink="true">https://www.chroniqnow.com/world/uk-under-16-social-media-ban-may-2027-start-date/</guid>
-      <description>The British government says covered social media services will need to prevent access by children under 16 from May 26, 2027.</description>
-      <category>World</category>
     </item>
   </channel>
 </rss>

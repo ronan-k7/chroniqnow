@@ -1,6 +1,73 @@
 [
   {
     "category": "business",
+    "title": "Australia’s Central Bank Sees Signs Five Rate Hikes Are Slowing Demand",
+    "shortdescription": "December minutes show why the Reserve Bank of Australia held rates at 4.85% as scheduled mortgage payments climbed above their 2024 peak.",
+    "image": "/images/australia-rba-december-minutes-mortgage-payments-2026.webp",
+    "slug": "australia-rba-december-minutes-mortgage-payments-2026",
+    "date": "2026-12-22",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "RBA Minutes Show Why Australia Held Rates at 4.85%",
+    "primaryKeyword": "RBA December minutes",
+    "secondaryKeywords": [
+      "Australia",
+      "Mortgage payments",
+      "Interest rates"
+    ],
+    "contentLabel": "News",
+    "subcategory": "Monetary policy",
+    "tags": [
+      "RBA December minutes",
+      "Australia",
+      "Mortgage payments",
+      "Interest rates"
+    ],
+    "sections": [
+      {
+        "heading": "",
+        "content": [
+          "Australian households are devoting a larger share of their disposable income to scheduled mortgage payments than they did at the 2024 peak. At the same time, borrowers are putting less money toward paying down their loans ahead of schedule.",
+          "Those two trends helped explain why the Reserve Bank of Australia was prepared to wait after five interest rate increases this year. Minutes released Tuesday, December 22, show the board saw evidence that higher borrowing costs were already curbing demand for housing while some of the effects on the wider economy had yet to arrive.",
+          "The nine members voted unanimously on December 8 to keep the cash rate target at 4.85%. A month earlier, six had backed a quarter-point increase, according to Reuters. The new minutes show what brought members together in December and where they still saw room for the economy to surprise them."
+        ]
+      },
+      {
+        "heading": "Less room for extra mortgage payments",
+        "content": [
+          "Scheduled repayments had risen to a little over 10% of household disposable income, the bank said. That put the share above its 2024 high. Additional payments, measured against the same pool of income, had slipped below their long-run average.",
+          "The denominator matters. The bank compares repayments with income across the household sector, including households without mortgages. A family with a large outstanding loan could be spending a much bigger share of its own take-home income on the monthly bill.",
+          "The distinction between required and voluntary payments also helps explain why a rate increase can take time to show up at the shops. Consider a household that usually pays an extra A$200 each month. If its required payment rises by A$150, it can cut the extra payment to A$50 and keep its total monthly outlay unchanged.",
+          "That family would still be getting ahead on the loan, just more slowly. A second increase of the same size would leave only A$50 of extra payments to trim. The remaining A$100 would have to come from elsewhere in the household budget."
+        ]
+      },
+      {
+        "heading": "What the board knew on December 8",
+        "content": [
+          "Members saw two ways the slowdown could gather pace. A deeper housing downturn could weigh more heavily on spending than the bank expected. Employers could also be pulling back faster than recent forecasts allowed. Continued investment by businesses offered some protection against both risks.",
+          "The next labor report came nine days after the vote. On December 17, the Australian Bureau of Statistics reported that employment rose by about 18,000 in November, yet total hours worked fell 0.2%. The increase in part-time employment more than offset a fall in full-time work.",
+          "That report helps explain the difficulty of judging demand for workers from a single number. More people had jobs, but employers used fewer hours of labor overall."
+        ]
+      },
+      {
+        "heading": "Why a pause could last",
+        "content": [
+          "The board also considered what would happen if companies tried to rebuild profit margins by passing higher costs on to customers. A fresh rise in oil prices could add to those pressures. Either development could keep inflation above the bank’s 2% to 3% target range for longer.",
+          "Members thought they would probably need to keep borrowing costs high enough to restrain spending for some time. They left open the direction of the next move. The question for the board is how much more of the slowdown is already built into the repayments households now have to make."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Reserve Bank of Australia — December 8 meeting minutes released December 22](https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html)",
+          "• [Reuters — The December pause and November vote](https://www.reuters.com/world/asia-pacific/australias-central-bank-says-policy-needs-stay-restrictive-time-2026-12-22/)",
+          "• [Australian Bureau of Statistics — November employment and hours worked, released December 17](https://www.abs.gov.au/media-centre/media-releases/unemployment-rate-falls-48)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "business",
     "title": "Australia’s Unemployment Rate Falls to 4.8% as Full-Time Work Shrinks",
     "shortdescription": "Australia added 17,900 people in work in November. A shift toward part-time work left the country working fewer hours overall.",
     "image": "/images/australia-unemployment-hours-worked-november-2026.webp",

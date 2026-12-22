@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.chroniqnow.com/business/australia-rba-december-minutes-mortgage-payments-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Chroniq Now</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Australia’s Central Bank Sees Signs Five Rate Hikes Are Slowing Demand</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.chroniqnow.com/world/south-korea-2027-growth-forecast-jobs-credit-plan/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Chroniq Now</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>South Korea Raises 2027 Growth Forecast to 3.9% and Targets Gaps in Pay and Credit</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.chroniqnow.com/puerto-rico/puerto-rico-mourning-jose-serrano-december-2026/</loc>
     <news:news>
       <news:publication>
@@ -20,28 +42,6 @@
       </news:publication>
       <news:publication_date>2026-12-21</news:publication_date>
       <news:title>San Juan Gets 106 More Minutes of Daylight Than New York on the Winter Solstice</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.chroniqnow.com/puerto-rico/puerto-rico-rip-current-risk-december-20-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Chroniq Now</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20</news:publication_date>
-      <news:title>High Rip Current Risk Extends Through Sunday Afternoon on Puerto Rico’s North Coast</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.chroniqnow.com/sports/seahawks-eagles-25-17-smith-njigba-touchdown-record/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Chroniq Now</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20</news:publication_date>
-      <news:title>Smith-Njigba Sets Seahawks Record as Seattle Rallies Past Eagles 25–17</news:title>
     </news:news>
   </url>
 </urlset>

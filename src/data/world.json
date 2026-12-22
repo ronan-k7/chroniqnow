@@ -1,6 +1,73 @@
 [
   {
     "category": "world",
+    "title": "South Korea Raises 2027 Growth Forecast to 3.9% and Targets Gaps in Pay and Credit",
+    "shortdescription": "Seoul plans jobs and training for at least 2.39 million people as officials seek to spread the benefits of a chip export boom.",
+    "image": "/images/south-korea-2027-growth-forecast-jobs-credit-plan.webp",
+    "slug": "south-korea-2027-growth-forecast-jobs-credit-plan",
+    "date": "2026-12-22",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "South Korea Lifts 2027 Growth Forecast to 3.9% on Chip Demand",
+    "primaryKeyword": "South Korea economy",
+    "secondaryKeywords": [
+      "Semiconductor exports",
+      "Employment",
+      "Household credit"
+    ],
+    "contentLabel": "News",
+    "subcategory": "Asia Pacific",
+    "tags": [
+      "South Korea economy",
+      "Semiconductor exports",
+      "Employment",
+      "Household credit"
+    ],
+    "sections": [
+      {
+        "heading": "",
+        "content": [
+          "South Korea raised its 2027 economic growth forecast by 1.7 percentage points on Tuesday, December 22, as demand for chips used in artificial intelligence systems lifted its export outlook. The government also laid out plans to get more people into work and help small businesses repay overdue loans.",
+          "The finance ministry expects the economy to expand 3.9% next year, up from the 2.2% it projected in July. It raised its estimate for 2026 from 3% to 3.8%, Reuters reported.",
+          "That second revision changes how the first one reads. In July the ministry expected growth to slow by 0.8 percentage points between this year and next. It now expects a slight acceleration of 0.1 point. Much of the strength it sees ahead is already evident in this year’s figures."
+        ]
+      },
+      {
+        "heading": "Who benefits from the export boom?",
+        "content": [
+          "South Korean exports have passed $1 trillion this year, according to Yonhap News Agency. The ministry expects investment and exports to keep growing with demand for semiconductors. It expects a more gradual recovery in domestic demand as some of those gains reach other businesses.",
+          "The government’s plan draws attention to a pay divide that predates the latest surge in chip orders. In June 2025, nonregular employees at businesses with fewer than 300 workers earned 41.5% of what regular employees at larger companies made, Yonhap reported.",
+          "The comparison captures two differences at once, the size of the employer and the terms of employment. It cannot show how much of the pay gap would disappear if a worker moved to a permanent job at the same small company.",
+          "The government is also contending with high oil prices and higher borrowing costs. For a shopkeeper carrying debt, both can raise expenses well before stronger orders at an export factory bring more customers through the door."
+        ]
+      },
+      {
+        "heading": "What the 2.39 million figure counts",
+        "content": [
+          "The employment package sets aside 11.5 trillion won for jobs and training next year. The government aims to reach at least 2.39 million people, an increase of at least half a million from this year.",
+          "Public sector jobs account for 1.5 million of the planned places. The remaining 890,000 or more include both private sector employment and training. People returning to the workforce after retirement and young people struggling to find work are among the groups the ministry wants to reach.",
+          "The distinction makes a difference when assessing the program. A person entering training counts toward the participation target before finding a job. A separate count of placements and how long those jobs last would show how many people secured steady work."
+        ]
+      },
+      {
+        "heading": "Two different numbers for credit relief",
+        "content": [
+          "The ministry plans to spend 3.7 trillion won to support financial assistance worth 31 trillion won. The larger figure includes lending, interest subsidies and changes to existing debts. Counting both amounts as new government spending would overstate the cost.",
+          "One proposal would buy and restructure 5.4 trillion won in overdue loans owed by 135,000 small business owners and self-employed people affected by the pandemic. That works out to an average outstanding balance of 40 million won per borrower. The amount each borrower might ultimately have to repay depends on the restructuring terms.",
+          "The plan also calls for 218,000 publicly supported homes in 2027, with nearly half reserved for vulnerable groups. Housing, credit and employment give households three ways to judge the government’s forecast against their own circumstances, from the rent they pay to the wages they can earn."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Yonhap News Agency — Employment targets, wage differences and credit measures in the 2027 plan](https://en.yna.co.kr/view/AEN20261222001300320)",
+          "• [Reuters — Finance ministry forecasts for 2026 and 2027 and the July comparison](https://www.reuters.com/world/asia-pacific/south-korea-sees-stronger-economic-growth-next-year-aims-target-inequality-2026-12-22/)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "world",
     "title": "New Zealand Economy Grows 0.3% as Services Offset a Drop in Construction",
     "shortdescription": "Eight of the nine industries that expanded were in services. Stats NZ also revised away the modest growth it had reported for the June quarter.",
     "image": "/images/new-zealand-gdp-services-september-quarter-2026.webp",
