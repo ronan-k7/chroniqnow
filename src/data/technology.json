@@ -1,6 +1,74 @@
 [
   {
     "category": "technology",
+    "title": "SK hynix Starts HBM4E Production as Samsung Questions What Counts as Mass Production",
+    "shortdescription": "SK hynix is making 32GB memory stacks for AI processors. The first units will help customers test their systems, leaving the timing of large orders open.",
+    "image": "/images/sk-hynix-hbm4e-production-customer-testing.webp",
+    "slug": "sk-hynix-hbm4e-production-customer-testing",
+    "date": "2026-12-28",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "SK hynix HBM4E Production Raises Questions About Shipments",
+    "primaryKeyword": "SK hynix HBM4E",
+    "secondaryKeywords": [
+      "Samsung Electronics",
+      "AI accelerators",
+      "High-bandwidth memory"
+    ],
+    "contentLabel": "News",
+    "subcategory": "Semiconductors",
+    "tags": [
+      "SK hynix HBM4E",
+      "Samsung Electronics",
+      "AI accelerators",
+      "High-bandwidth memory"
+    ],
+    "sections": [
+      {
+        "heading": "",
+        "content": [
+          "SK hynix says it has begun mass production of its next generation of memory for artificial intelligence processors. The first customers have a more immediate use for the chips than filling data centers. They need to find out how the memory performs inside their own systems.",
+          "That distinction is at the center of a dispute with Samsung Electronics. Shanghai Metals Market reported on December 28, citing South Korean coverage, that Samsung challenged its rival’s claim to have reached mass production first. Samsung drew a line between making units for customer tests and manufacturing against orders.",
+          "In its December 27 announcement, SK hynix said starting early would let several customers evaluate production-grade chips and give engineers time to adjust system performance ahead of product launches. The company gave no date for large-scale deliveries."
+        ]
+      },
+      {
+        "heading": "Why the smaller stack came first",
+        "content": [
+          "The chip entering production holds 32 gigabytes of high-bandwidth memory, or HBM. It has eight layers of memory above a base chip. In June, SK hynix had already begun sending customers samples of a taller version with 12 layers and 48 gigabytes of capacity.",
+          "The smaller version came first on the production line because customers were showing more interest in the eight-layer design, according to SK hynix. The company said it had prepared both versions in parallel as buyers reconsidered how much memory to put in each stack.",
+          "The specifications use two units that look almost identical on a product sheet. Each layer holds 32 gigabits, written as 32 Gb. Eight layers hold 256 gigabits. Divide by eight bits per byte and the finished stack holds 32 gigabytes, written as 32 GB.",
+          "That arithmetic also shows what a system designer gives up by choosing the shorter version. It would take three of the 32 GB units to match the capacity of two 48 GB units. Both arrangements hold 96 GB, but they occupy different numbers of positions alongside the processor."
+        ]
+      },
+      {
+        "heading": "What the speed claim measures",
+        "content": [
+          "SK hynix reports a transfer rate above 16 gigabits per second per pin. That figure describes the rate at a single connection. The 32 GB on the product label tells a buyer how much data fits in one stack. Neither number alone tells a customer how quickly an AI model will finish a task.",
+          "The company also claims a gain of more than 20% in power efficiency over the previous HBM4 generation. A buyer trying to estimate electricity costs would still need to measure the processor, memory and other hardware together while running the intended workload."
+        ]
+      },
+      {
+        "heading": "What customers still have to decide",
+        "content": [
+          "Qualification is the stage at which a buyer checks that a component meets the requirements of its own product. With several buyers evaluating the same memory, one system could be ready for orders while another still needs engineering work.",
+          "M.S. Song, an analyst at Omdia, told Reuters that the initial production appeared geared toward commercial samples. Song linked the timing of larger volumes to a later version of Nvidia’s Rubin Ultra platform.",
+          "That leaves two dates worth distinguishing for buyers following the rivalry. SK hynix has put a date on its announcement that the factory is making the eight-layer product. It has yet to say when customers will receive it in volume."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [SK hynix — December 27 announcement and eight-layer HBM4E specifications](https://news.skhynix.com/en/mass-production-hbm4e/)",
+          "• [Reuters — Omdia’s assessment of initial production and delivery timing](https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/)",
+          "• [Shanghai Metals Market — December 28 account of Samsung’s response](https://news.metal.com/newscontent/7PZQ6AF32AVEXNU6RHPNUNITUI7224HREEAXAVI-sk-hynix-says-hbm4e-mass-production-has-begun-samsung-disputes-the-definition)",
+          "• [SmartBiz — December 28 coverage of the competition for customer approval, in Korean](https://www.smartbizn.com/news/articleView.html?idxno=163562)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "technology",
     "title": "Deloitte Confirms Cybersecurity Incident Affecting US Employee Payroll Data",
     "shortdescription": "Deloitte says some internal personnel payroll information was affected, but the firm says client systems and client information were not involved.",
     "image": "/images/deloitte-us-employee-payroll-data-cybersecurity-incident-december-2026.webp",

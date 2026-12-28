@@ -5,8 +5,22 @@
     <link>https://www.chroniqnow.com/</link>
     <description>News and analysis across business and economy, U.S. politics, world affairs, health, science, sports, technology and Puerto Rico.</description>
     <language>en-US</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:58:36 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:49:13 GMT</lastBuildDate>
     <atom:link href="https://www.chroniqnow.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Hatillo Expects More Than 80,000 Visitors for Its Festival de las Máscaras</title>
+      <link>https://www.chroniqnow.com/puerto-rico/hatillo-festival-mascaras-parade-route-2026/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/puerto-rico/hatillo-festival-mascaras-parade-route-2026/</guid>
+      <description>Thirty-five new groups have joined the December 28 celebration. The parade starts in the neighborhoods before making its way to the town square.</description>
+      <category>Puerto Rico</category>
+    </item>
+    <item>
+      <title>SK hynix Starts HBM4E Production as Samsung Questions What Counts as Mass Production</title>
+      <link>https://www.chroniqnow.com/technology/sk-hynix-hbm4e-production-customer-testing/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/technology/sk-hynix-hbm4e-production-customer-testing/</guid>
+      <description>SK hynix is making 32GB memory stacks for AI processors. The first units will help customers test their systems, leaving the timing of large orders open.</description>
+      <category>Technology</category>
+    </item>
     <item>
       <title>Australia’s Central Bank Sees Signs Five Rate Hikes Are Slowing Demand</title>
       <link>https://www.chroniqnow.com/business/australia-rba-december-minutes-mortgage-payments-2026/</link>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://www.chroniqnow.com/puerto-rico/university-puerto-rico-faculty-paper-grades-collective-bargaining/</guid>
       <description>The faculty union has authorized a conditional shift to paper grade submissions over alleged delays in negotiating its first collective agreement.</description>
       <category>Puerto Rico</category>
-    </item>
-    <item>
-      <title>NASA Unveils First Images From Nancy Grace Roman Space Telescope</title>
-      <link>https://www.chroniqnow.com/science/nasa-roman-space-telescope-first-images-december-2026/</link>
-      <guid isPermaLink="true">https://www.chroniqnow.com/science/nasa-roman-space-telescope-first-images-december-2026/</guid>
-      <description>NASA released seven early views from its Roman telescope on December 7, demonstrating its wide-field infrared imaging capability.</description>
-      <category>Science</category>
-    </item>
-    <item>
-      <title>Stephen Curry Scores 47 in Return as Warriors Edge Pelicans 120–119</title>
-      <link>https://www.chroniqnow.com/sports/stephen-curry-47-points-warriors-pelicans-december-7-2026/</link>
-      <guid isPermaLink="true">https://www.chroniqnow.com/sports/stephen-curry-47-points-warriors-pelicans-december-7-2026/</guid>
-      <description>Golden State beat New Orleans by one point on December 7 as Stephen Curry returned from injury with a season-high scoring performance.</description>
-      <category>Sports</category>
     </item>
   </channel>
 </rss>
