@@ -1,6 +1,73 @@
 [
   {
     "category": "puerto-rico",
+    "title": "Jaime López Díaz Takes Over PREPA on January 7. Who Will Run the Grid?",
+    "shortdescription": "LUMA still handles outages during the court-supervised handover. Puerto Rico’s incoming utility chief faces a separate challenge over the authority’s debt.",
+    "image": "/images/prepa-jaime-lopez-luma-grid-transition.webp",
+    "slug": "prepa-jaime-lopez-luma-grid-transition",
+    "date": "2026-12-29",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "PREPA Leadership Change and LUMA’s Role in Puerto Rico",
+    "primaryKeyword": "PREPA",
+    "secondaryKeywords": [
+      "Jaime López Díaz",
+      "LUMA Energy",
+      "Puerto Rico Energy Bureau"
+    ],
+    "contentLabel": "News",
+    "subcategory": "Energy",
+    "tags": [
+      "PREPA",
+      "Jaime López Díaz",
+      "LUMA Energy",
+      "Puerto Rico Energy Bureau"
+    ],
+    "sections": [
+      {
+        "heading": "",
+        "content": [
+          "A Puerto Rico household that loses power on January 7 will still have the same place to report the outage under the island’s current transition plan. That Thursday, Jaime López Díaz is scheduled to take charge of the Puerto Rico Electric Power Authority. LUMA Energy remains responsible for running the grid while its replacement is arranged.",
+          "The distinction matters because the island has a firm date for a change at the top of its public utility. Residents looking for a date when a different company will answer their service calls have a separate timetable to follow.",
+          "In an interview reported by El Nuevo Día ahead of the handover, López Díaz identified the authority’s finances as a priority. He returns to an institution approaching a decade in debt restructuring just as Puerto Rico prepares to choose who will operate its transmission lines and local distribution network."
+        ]
+      },
+      {
+        "heading": "A second handover for López Díaz",
+        "content": [
+          "López Díaz was PREPA’s deputy executive director during preparations for LUMA to take over operations in 2020 and 2021. This time he will be on the public authority’s side of the table as the company prepares to leave. PREPA’s governing board voted unanimously to appoint him following a transition with interim chief Fernando Osorio Caño.",
+          "The equipment itself stays in public hands. Under the operating arrangement described by Puerto Rico’s Public-Private Partnerships Authority, a contractor runs and maintains the network. Changing the head of the public owner leaves that division of labor in place."
+        ]
+      },
+      {
+        "heading": "Why LUMA still answers outage calls",
+        "content": [
+          "On November 25, Puerto Rico’s Supreme Court invalidated the 2022 agreement extending LUMA’s contract. The judgment became final on December 11 when the justices denied reconsideration. One part of the operating contract survived the ruling. Article 16 provides for the transfer of responsibilities.",
+          "The Court of First Instance held its first hearing on that transfer on December 15. The partnerships authority says LUMA continues to handle outages and claims during the transition. Customers can also take complaints to the Department of Consumer Affairs or the Puerto Rico Energy Bureau.",
+          "For a household following the search for a successor, the first dates to watch are the deadlines for companies to show their qualifications and submit proposals. Even a successful bid would leave the practical work of transferring grid operations to the selected company."
+        ]
+      },
+      {
+        "heading": "Where a change in rates would show up",
+        "content": [
+          "The Financial Oversight and Management Board has warned that uncertainty over the successor could disrupt maintenance and the use of federal disaster recovery funds. For López Díaz, that puts the work of financing repairs alongside the longer effort to resolve PREPA’s debts.",
+          "Customers looking for a change in the price of electricity should watch a different public record. The Energy Bureau sets rates through public proceedings. Neither the January 7 appointment nor the court ruling establishes a new price per kilowatt-hour."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [El Nuevo Día — López Díaz on PREPA’s finances and the operator search](https://www.elnuevodia.com/noticias/locales/notas/la-salida-de-luma-y-la-quiebra-los-retos-que-enfrentara-jaime-lopez-al-regresar-a-la-aee/)",
+          "• [El Nuevo Día — Board vote, previous role and January 7 start date](https://www.elnuevodia.com/noticias/locales/notas/ratifican-a-jaime-lopez-diaz-como-nuevo-director-ejecutivo-de-la-aee/)",
+          "• [Puerto Rico Public-Private Partnerships Authority — Court timeline, outages and rates](https://www.p3.pr.gov/td-transition-faq)",
+          "• [Public-Private Partnerships Authority — Operator selection and transition calendar](https://www.p3.pr.gov/td-transition-home)",
+          "• [Financial Oversight and Management Board — Concerns about maintenance and federal funding](https://oversightboard.pr.gov/fomb-statement-pr-supreme-court-decision-on-luma/)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "puerto-rico",
     "title": "Hatillo Expects More Than 80,000 Visitors for Its Festival de las Máscaras",
     "shortdescription": "Thirty-five new groups have joined the December 28 celebration. The parade starts in the neighborhoods before making its way to the town square.",
     "image": "/images/hatillo-festival-mascaras-parade-route-2026.webp",

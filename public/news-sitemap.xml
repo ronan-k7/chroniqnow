@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.chroniqnow.com/puerto-rico/prepa-jaime-lopez-luma-grid-transition/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Chroniq Now</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Jaime López Díaz Takes Over PREPA on January 7. Who Will Run the Grid?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.chroniqnow.com/world/cuba-strikes-rubio-talks-drone-threat/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Chroniq Now</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Trump Says Rubio Has Calls Planned With Cuba as Questions Mount Over Drone Threat</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.chroniqnow.com/puerto-rico/hatillo-festival-mascaras-parade-route-2026/</loc>
     <news:news>
       <news:publication>

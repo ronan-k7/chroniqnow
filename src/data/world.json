@@ -1,6 +1,66 @@
 [
   {
     "category": "world",
+    "title": "Trump Says Rubio Has Calls Planned With Cuba as Questions Mount Over Drone Threat",
+    "shortdescription": "Havana disputed Washington’s account of negotiations after Monday’s strikes. Canada, Brazil and Mexico urged the U.S. to hold off on further military action.",
+    "image": "/images/cuba-strikes-rubio-talks-drone-threat.webp",
+    "slug": "cuba-strikes-rubio-talks-drone-threat",
+    "date": "2026-12-29",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "Cuba Strikes Put US Drone Claims and Rubio Talks in Focus",
+    "primaryKeyword": "US strikes on Cuba",
+    "secondaryKeywords": [
+      "Marco Rubio",
+      "Havana",
+      "Caribbean diplomacy"
+    ],
+    "contentLabel": "News",
+    "subcategory": "Diplomacy",
+    "tags": [
+      "US strikes on Cuba",
+      "Marco Rubio",
+      "Havana",
+      "Caribbean diplomacy"
+    ],
+    "sections": [
+      {
+        "heading": "",
+        "content": [
+          "President Donald Trump said Secretary of State Marco Rubio was scheduled to speak with senior Cuban officials on Tuesday, a day after U.S. aircraft struck Havana. In Washington, the administration faced pressure to explain what evidence it had that Cuban drones could reach the United States.",
+          "The two governments have given sharply different accounts of their contacts. As Trump described plans for phone calls, Cuba’s ambassador to the United Nations, Ernesto Soberón Guzmán, told reporters in New York on Monday that negotiations over the island’s political future were not underway.",
+          "The timing leaves room for both accounts. Soberón was describing the state of negotiations when he spoke. Trump was describing contacts he expected to take place. Neither account establishes that the two sides had agreed on an agenda for Tuesday."
+        ]
+      },
+      {
+        "heading": "What the intelligence reporting says about drones",
+        "content": [
+          "Trump said the U.S. strikes targeted drones and other weapons at Cuban military facilities. Cuban President Miguel Díaz-Canel denied that the country had offensive weapons intended for an attack on the United States.",
+          "Two U.S. officials familiar with the intelligence told Reuters that American agencies had been following Cuba’s military drone program for months, including efforts to obtain parts abroad. In their account, the intelligence suggested the technology was dated and gave no indication that Cuba could mount a drone attack on the United States.",
+          "The distinction between buying parts and being able to carry out an attack goes to the heart of the dispute in Washington. A procurement record can establish what equipment a military is trying to acquire. It tells lawmakers little on its own about the distance an aircraft can fly carrying a weapon or whether it is ready for use.",
+          "Reuters based that account on officials who spoke anonymously. The public statements from Washington and Havana also address different questions. Trump described a threat, while Díaz-Canel spoke about the intended use of Cuba’s weapons."
+        ]
+      },
+      {
+        "heading": "Three governments ask for a pause",
+        "content": [
+          "Canada, Brazil and Mexico issued a joint statement calling for an end to further military action to allow diplomacy to proceed. The foreign ministers also pledged urgent humanitarian help and singled out the need to protect civilians and the infrastructure they depend on.",
+          "Their statement said Cubans should determine their political future free of outside interference. Rubio had called for free elections and argued that the government in Havana itself presented a risk to the United States. Trump left open whether he would accept Díaz-Canel staying in office, Reuters reported.",
+          "In Congress, House Democratic leader Hakeem Jeffries said Democrats would bring forward a war powers resolution next week aimed at barring further hostilities against Cuba. That proposal puts a second question before Washington alongside the debate over Monday’s attack. Lawmakers could be asked to decide whether to restrict another strike while the administration is still pursuing contacts with Havana."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [Reuters — December 29 reporting on the intelligence assessment, planned contacts and Congress](https://www.reuters.com/legal/government/trump-faces-mounting-questions-over-cuba-strikes-us-weighs-next-steps-2026-12-29/)",
+          "• [Antigua News — Cuba’s UN ambassador on the status of negotiations](https://antigua.news/2026/12/28/cuba-un-ambassador-denies-talks-us-trump-rubio)",
+          "• [Global Affairs Canada — Joint statement by Canada, Brazil and Mexico](https://www.canada.ca/en/global-affairs/news/2026/12/joint-statement-by-the-foreign-ministers-of-canada-brazil-and-mexico-on-the-situation-in-cuba.html)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "world",
     "title": "South Korea Raises 2027 Growth Forecast to 3.9% and Targets Gaps in Pay and Credit",
     "shortdescription": "Seoul plans jobs and training for at least 2.39 million people as officials seek to spread the benefits of a chip export boom.",
     "image": "/images/south-korea-2027-growth-forecast-jobs-credit-plan.webp",
