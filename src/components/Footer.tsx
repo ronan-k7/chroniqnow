@@ -24,7 +24,6 @@ const policyLinksTop: FooterLink[] = [
   { href: "/correction-policy", label: "CORRECTIONS POLICY", title: "Corrections Policy" },
   { href: "/source-methodology", label: "SOURCE METHODOLOGY", title: "Source Methodology" },
   { href: "/ownership-and-funding", label: "OWNERSHIP & FUNDING", title: "Ownership & Funding" },
-  { href: "/advertising-and-sponsored-content-policy", label: "ADVERTISING POLICY", title: "Advertising Policy" },
 ];
 
 const policyLinksBottom: FooterLink[] = [

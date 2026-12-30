@@ -101,7 +101,7 @@ export default function AboutPage() {
             </p>
             <div className="mt-6 flex flex-wrap gap-2">
               <span className="rounded-full bg-rose-500/10 text-rose-700 ring-1 ring-rose-500/20 px-3 py-1 text-xs sm:text-[13px] font-medium">Independent</span>
-              <span className="rounded-full bg-sky-500/10 text-sky-700 ring-1 ring-sky-500/20 px-3 py-1 text-xs sm:text-[13px] font-medium">Reader‑supported</span>
+              <span className="rounded-full bg-sky-500/10 text-sky-700 ring-1 ring-sky-500/20 px-3 py-1 text-xs sm:text-[13px] font-medium">Self‑funded</span>
               <span className="rounded-full bg-emerald-500/10 text-emerald-700 ring-1 ring-emerald-500/20 px-3 py-1 text-xs sm:text-[13px] font-medium">No clickbait</span>
               <span className="rounded-full bg-amber-500/10 text-amber-700 ring-1 ring-amber-500/20 px-3 py-1 text-xs sm:text-[13px] font-medium">Corrections visible</span>
             </div>
@@ -160,7 +160,8 @@ export default function AboutPage() {
                         <h3 className="text-lg sm:text-xl font-semibold">Who's pulling the strings?</h3>
                       </div>
                       <p className="mt-3 text-base sm:text-[1.05rem] md:text-lg leading-relaxed text-sky-900/90">
-                        Nobody. We're self-funded and reader-supported. That means no advertisers telling us what to write. No investors demanding we chase cheap clicks. No political donors shaping our coverage. This independence is everything to us. It’s non-negotiable.
+                        Nobody. Chroniq Now is owned and published by Chroniq Now Media LLC, and we&apos;re self-funded. That means no advertisers telling us what to write. No investors demanding we chase cheap clicks. No political donors shaping our coverage. This independence is everything to us. It’s non-negotiable. Read more about our{" "}
+                        <Link href="/ownership-and-funding" className="font-medium underline underline-offset-4">ownership and funding</Link>.
                       </p>
                     </div>
 

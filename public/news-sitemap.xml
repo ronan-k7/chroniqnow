@@ -22,26 +22,4 @@
       <news:title>Trump Says Rubio Has Calls Planned With Cuba as Questions Mount Over Drone Threat</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.chroniqnow.com/puerto-rico/hatillo-festival-mascaras-parade-route-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Chroniq Now</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28</news:publication_date>
-      <news:title>Hatillo Expects More Than 80,000 Visitors for Its Festival de las Máscaras</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.chroniqnow.com/technology/sk-hynix-hbm4e-production-customer-testing/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Chroniq Now</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28</news:publication_date>
-      <news:title>SK hynix Starts HBM4E Production as Samsung Questions What Counts as Mass Production</news:title>
-    </news:news>
-  </url>
 </urlset>

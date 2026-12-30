@@ -9,7 +9,7 @@ export const dynamic = "force-static";
 export const metadata: Metadata = {
   title: "Our Ownership & Funding – Chroniq Now",
   description:
-    "Chroniq Now’s ownership and funding policy: how editorial decisions are protected, how the newsroom is funded, and our commitment to transparency.",
+    "Chroniq Now is a self-funded publication owned by Chroniq Now Media LLC. How we are funded and how editorial decisions are protected.",
   alternates: { canonical: "https://www.chroniqnow.com/ownership-and-funding" },
   openGraph: {
     title: "Our Ownership & Funding",
@@ -40,7 +40,7 @@ export default function OwnershipFundingPage() {
           url: "https://www.chroniqnow.com/ownership-and-funding",
           name: "Our Ownership & Funding",
           description:
-            "Chroniq Now’s ownership and funding policy: how editorial decisions are protected, how the newsroom is funded, and our commitment to transparency.",
+            "Chroniq Now is a self-funded publication owned by Chroniq Now Media LLC. How we are funded and how editorial decisions are protected.",
           publisher: { "@id": "https://www.chroniqnow.com/#newsorg" },
         })}
       </Script>
@@ -55,7 +55,7 @@ export default function OwnershipFundingPage() {
               Our Ownership & Funding
             </h1>
             <p className="mt-4 max-w-3xl text-pretty text-neutral-700 text-base sm:text-lg md:text-[1.15rem] leading-relaxed">
-              This page clarifies who controls editorial decisions at Chroniq Now, how commercial support is maintained separate from reporting, and how the newsroom handles conflicts and material relationships.
+              Chroniq Now is a self-funded publication owned by Chroniq Now Media LLC. This page explains who owns it, how it is funded, and how editorial decisions are protected.
             </p>
           </div>
         </header>
@@ -64,9 +64,18 @@ export default function OwnershipFundingPage() {
           <article className="mx-auto w-full max-w-6xl">
             <section className="rounded-2xl border border-neutral-200 bg-white p-6 sm:p-8 space-y-6">
               <div>
-                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight">What This Page Covers</h2>
+                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight">Who Owns Chroniq Now</h2>
                 <p className="mt-4 text-base sm:text-[1.05rem] md:text-lg leading-relaxed text-neutral-800">
-                  Chroniq Now publishes as an independent digital newsroom operated by a distributed editorial team. This page explains editorial control, commercial support, and conflict disclosures.
+                  Chroniq Now is owned and published by Chroniq Now Media LLC. It operates as an independent digital newsroom run by a distributed editorial team.
+                </p>
+              </div>
+
+              <div className="my-8 h-px w-full bg-neutral-200" />
+
+              <div>
+                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight">How Chroniq Now Is Funded</h2>
+                <p className="mt-4 text-base sm:text-[1.05rem] md:text-lg leading-relaxed text-neutral-800">
+                  Chroniq Now is a self-funded publication. Our loyalty is to our readers, not to political parties, campaigns, or corporate interests.
                 </p>
               </div>
 
@@ -75,16 +84,7 @@ export default function OwnershipFundingPage() {
               <div>
                 <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight">Editorial Control and Decision‑Making</h2>
                 <p className="mt-4 text-base sm:text-[1.05rem] md:text-lg leading-relaxed text-neutral-800">
-                  Editorial judgments are made by editors and reporters. Coverage decisions, headlines, and publication timing are not sold to advertisers, sponsors, or political actors. A business relationship does not create a right to favorable coverage.
-                </p>
-              </div>
-
-              <div className="my-8 h-px w-full bg-neutral-200" />
-
-              <div>
-                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight">How Chroniq Now May Be Funded</h2>
-                <p className="mt-4 text-base sm:text-[1.05rem] md:text-lg leading-relaxed text-neutral-800">
-                  Chroniq Now may generate revenue through advertising, sponsorships, licensing, and other publishing‑related commercial arrangements. Any revenue stream remains structurally separate from editorial decision‑making.
+                  Editorial judgments are made by editors and reporters. Coverage decisions, headlines, and publication timing are not for sale. A business relationship does not create a right to favorable coverage.
                 </p>
               </div>
 
@@ -100,9 +100,9 @@ export default function OwnershipFundingPage() {
               <div className="my-8 h-px w-full bg-neutral-200" />
 
               <div>
-                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight">Commercial Support Does Not Buy Coverage</h2>
+                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight">Coverage Cannot Be Bought</h2>
                 <p className="mt-4 text-base sm:text-[1.05rem] md:text-lg leading-relaxed text-neutral-800">
-                  Advertising or sponsorship does not guarantee coverage, shape a reporter's conclusions, or entitle a commercial party to veto criticism. Paid content is labelled clearly.
+                  No person or organization can buy coverage, shape a reporter&apos;s conclusions, or veto criticism.
                 </p>
               </div>
 
@@ -118,9 +118,9 @@ export default function OwnershipFundingPage() {
               <div className="my-8 h-px w-full bg-neutral-200" />
 
               <div>
-                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight">Changes to Ownership or Material Support</h2>
+                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight">Changes to Ownership or Funding</h2>
                 <p className="mt-4 text-base sm:text-[1.05rem] md:text-lg leading-relaxed text-neutral-800">
-                  If Chroniq Now undergoes a material ownership change or funding arrangement that affects editorial independence, this page will be updated accordingly.
+                  If the ownership of Chroniq Now or the way it is funded changes in a material way, this page will be updated.
                 </p>
               </div>
 

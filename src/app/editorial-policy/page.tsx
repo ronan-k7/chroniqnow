@@ -28,7 +28,6 @@ export default function EditorialPolicyPage() {
         <h2 className="text-xl font-bold sm:text-2xl">How article labels work</h2>
         <p className="mt-4 leading-relaxed text-neutral-700">The article type should be visible near the headline and should match the nature of the work. Changing a label does not resolve unsupported factual claims.</p>
         <dl className="mt-5 grid gap-4 sm:grid-cols-2">{labels.map((item) => <div key={item.label} className="rounded-xl border border-neutral-200 bg-neutral-50 p-4"><dt className="font-bold text-red-800">{item.label}</dt><dd className="mt-2 text-sm leading-relaxed text-neutral-700">{item.meaning}</dd></div>)}</dl>
-        <p className="mt-5 leading-relaxed text-neutral-700">Paid or sponsored material requires a separate prominent disclosure under our <Link href="/advertising-and-sponsored-content-policy/" className="font-medium text-red-800 underline">advertising and sponsored content policy</Link>.</p>
       </section>
       <section className="rounded-2xl border border-neutral-200 p-5 sm:p-8">
         <h2 className="text-xl font-bold sm:text-2xl">Sources, allegations and replies</h2>
@@ -49,7 +48,7 @@ export default function EditorialPolicyPage() {
       </section>
       <section className="rounded-2xl border border-neutral-200 p-5 sm:p-8">
         <h2 className="text-xl font-bold sm:text-2xl">Independence</h2>
-        <p className="mt-4 leading-relaxed text-neutral-700">Our loyalty is to you, our reader. Period. We are a self-funded collective, which means we don&apos;t answer to advertisers, corporate interests, or political parties. Our reporting is never for sale. Our writers don&apos;t take freebies, and they aren&apos;t allowed to cover subjects where they have a personal or financial conflict of interest.</p>
+        <p className="mt-4 leading-relaxed text-neutral-700">Our loyalty is to you, our reader. Period. We are a self-funded publication, which means we don&apos;t answer to advertisers, corporate interests, or political parties. Our reporting is never for sale. Our writers don&apos;t take freebies, and they aren&apos;t allowed to cover subjects where they have a personal or financial conflict of interest.</p>
         <p className="mt-4 leading-relaxed text-neutral-700">See our <Link href="/ownership-and-funding/" className="font-medium text-red-800 underline">ownership and funding page</Link>. Send editorial questions or conflict-of-interest concerns to <a href={`mailto:${publisher.contactEmail}`} className="break-words font-medium text-red-800 underline">{publisher.contactEmail}</a>.</p>
       </section>
     </PublisherPage>

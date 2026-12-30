@@ -2,6 +2,9 @@ RewriteEngine On
 # Withdrawn report. Keep the URL crawlable so clients can observe 410.
 RewriteRule ^politics/kennedy-cancels-preventive-health-panel-meeting(?:/index\.html|/)?$ - [G,L,NC]
 
+# Removed advertising policy page
+RewriteRule ^advertising-and-sponsored-content-policy(?:/index\.html|/)?$ - [G,L,NC]
+
 # Redirect HTTP to HTTPS and non-WWW to WWW in one step
 RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^chroniqnow\.com$ [NC]
