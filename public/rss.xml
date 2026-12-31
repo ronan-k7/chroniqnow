@@ -5,8 +5,22 @@
     <link>https://www.chroniqnow.com/</link>
     <description>News and analysis across business and economy, U.S. politics, world affairs, health, science, sports, technology and Puerto Rico.</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:37:59 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:03:40 GMT</lastBuildDate>
     <atom:link href="https://www.chroniqnow.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>China’s Factories Pick Up Production as New Orders Weaken in December</title>
+      <link>https://www.chroniqnow.com/business/china-december-2026-factory-pmi-output-orders/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/business/china-december-2026-factory-pmi-output-orders/</guid>
+      <description>China’s manufacturing PMI rose to 49.5 in December. The gap between output and orders widened, and large factories reported a recovery that smaller firms missed.</description>
+      <category>Business &amp; Economy</category>
+    </item>
+    <item>
+      <title>Puerto Rico Rings In 2027 With Three Free Concerts Starting at 7 p.m.</title>
+      <link>https://www.chroniqnow.com/puerto-rico/puerto-rico-new-years-eve-2026-free-concerts-tv/</link>
+      <guid isPermaLink="true">https://www.chroniqnow.com/puerto-rico/puerto-rico-new-years-eve-2026-free-concerts-tv/</guid>
+      <description>Wisin plays San Juan, Jowell &amp; Randy head to San Germán and Elvis Crespo takes the stage in Barranquitas. Two TV broadcasts begin an hour before San Juan’s.</description>
+      <category>Puerto Rico</category>
+    </item>
     <item>
       <title>Jaime López Díaz Takes Over PREPA on January 7. Who Will Run the Grid?</title>
       <link>https://www.chroniqnow.com/puerto-rico/prepa-jaime-lopez-luma-grid-transition/</link>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://www.chroniqnow.com/world/germany-afd-ulrich-siegmund-saxony-anhalt-premier-december-2026/</guid>
       <description>The state parliament elected the Alternative for Germany politician on December 8 in a major shift in German regional politics.</description>
       <category>World</category>
-    </item>
-    <item>
-      <title>Tesla and SpaceX End Merger Talks After Valuation Disagreement</title>
-      <link>https://www.chroniqnow.com/business/tesla-spacex-merger-talks-end-valuation-disagreement-december-2026/</link>
-      <guid isPermaLink="true">https://www.chroniqnow.com/business/tesla-spacex-merger-talks-end-valuation-disagreement-december-2026/</guid>
-      <description>Tesla and SpaceX abandoned their merger discussions on December 7 after failing to agree on valuation, triggering a sharp stock-market reaction.</description>
-      <category>Business &amp; Economy</category>
-    </item>
-    <item>
-      <title>Cogent Says FDA Safety Requirement May Delay Decision on Blood Disorder Drug</title>
-      <link>https://www.chroniqnow.com/health/cogent-bezuclastinib-fda-rems-decision-delay-december-2026/</link>
-      <guid isPermaLink="true">https://www.chroniqnow.com/health/cogent-bezuclastinib-fda-rems-decision-delay-december-2026/</guid>
-      <description>Cogent Biosciences says the FDA has requested a risk-management program for bezuclastinib in non-advanced systemic mastocytosis.</description>
-      <category>Health</category>
     </item>
   </channel>
 </rss>

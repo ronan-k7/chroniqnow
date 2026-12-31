@@ -1,6 +1,72 @@
 [
   {
     "category": "business",
+    "title": "China’s Factories Pick Up Production as New Orders Weaken in December",
+    "shortdescription": "China’s manufacturing PMI rose to 49.5 in December. The gap between output and orders widened, and large factories reported a recovery that smaller firms missed.",
+    "image": "/images/china-december-2026-factory-pmi-output-orders.webp",
+    "slug": "china-december-2026-factory-pmi-output-orders",
+    "date": "2026-12-31",
+    "author": "Chroniq Now Editorial Desk",
+    "articleType": "longform",
+    "seoTitle": "China December Factory PMI Rises to 49.5 as Orders Weaken",
+    "primaryKeyword": "China manufacturing PMI",
+    "secondaryKeywords": [
+      "Factory output",
+      "New orders",
+      "China National Bureau of Statistics"
+    ],
+    "contentLabel": "News",
+    "subcategory": "Global Economy",
+    "tags": [
+      "China manufacturing PMI",
+      "Factory output",
+      "New orders",
+      "China National Bureau of Statistics"
+    ],
+    "sections": [
+      {
+        "heading": "",
+        "content": [
+          "Chinese factories ended 2026 with production growing at its fastest pace since September even as new orders fell for a third month. The split left manufacturers facing a question going into January. How long can they keep raising output if customers are placing fewer orders?",
+          "China’s National Bureau of Statistics reported Thursday that its manufacturing purchasing managers’ index rose to 49.5 in December from 49.4 in November. The result matched the median forecast in a Reuters poll. It also meant the index spent the entire fourth quarter below 50, the dividing line between expansion and contraction.",
+          "The strongest improvement came at large companies. Their index climbed 1.2 points to 50.8, crossing into expansion. Among mid-sized manufacturers the index dropped 1.7 points to 48.1. Small firms recorded the weakest reading at 47.0, down 0.8 point."
+        ]
+      },
+      {
+        "heading": "The gap between the factory floor and the order book",
+        "content": [
+          "In October, the first month of the downturn, the indexes for production and new orders were both 49.8. By November, production had climbed to 50.5 while orders slipped to 49.4. In December, production rose again to 51.2 and orders edged down to 49.3.",
+          "That put the two measures 1.9 points apart in December, up from 1.1 points in November, according to a comparison of the bureau’s monthly figures. A manufacturer can keep a line running by filling orders booked weeks earlier. Whether it can maintain that pace depends in part on how quickly new work replaces the jobs it completes.",
+          "The figures measure how widespread a change is among the factories surveyed. They cannot tell a buyer how many goods went unsold. A factory reporting a modest increase in production and one reporting a surge both count as increases in the survey."
+        ]
+      },
+      {
+        "heading": "Why a jump in production barely moved the headline",
+        "content": [
+          "The bureau surveys 3,200 manufacturers across 31 industry groups. In the calculation of the headline index, new orders carry the most weight at 30%, followed by production at 25%. Employment, supplier delivery times and stocks of raw materials account for the rest.",
+          "Using the bureau’s published weights, the 0.7-point rise in production alone added about 0.18 point to the overall index. Declines in orders, employment and raw material inventories together took away about 0.07 point. Faster supplier deliveries trimmed the gain a little further because the bureau reverses that measure when combining the five components.",
+          "The result was a small improvement even as three of the five measures deteriorated. Employment stood at 48.2 and raw material inventories at 47.6. Both had already been below 50 in November."
+        ]
+      },
+      {
+        "heading": "Services and construction move in opposite directions",
+        "content": [
+          "Outside manufacturing, the combined business activity index reached exactly 50 in December. Services returned to growth at 50.2, while construction fell further into contraction at 48.8.",
+          "Even within services, the national figure concealed a sharp divide. Telecommunications and broadcasting services, banking and insurance each recorded readings above 55. Retailers and restaurants remained below 50, leaving two of the most direct measures of everyday consumer spending on the weaker side of the survey."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "content": [
+          "• [National Bureau of Statistics of China — December survey tables, sample and index weights](https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html)",
+          "• [Reuters — December factory results and economist forecasts](https://www.reuters.com/world/chinas-factory-sector-extends-contraction-december-pmi-shows-2026-12-31/)",
+          "• [Xinhua — December non-manufacturing activity](https://english.news.cn/20261231/8ba37f168dd0481bbe0976aac1b1390c/c.html)"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "business",
     "title": "Australia’s Central Bank Sees Signs Five Rate Hikes Are Slowing Demand",
     "shortdescription": "December minutes show why the Reserve Bank of Australia held rates at 4.85% as scheduled mortgage payments climbed above their 2024 peak.",
     "image": "/images/australia-rba-december-minutes-mortgage-payments-2026.webp",
